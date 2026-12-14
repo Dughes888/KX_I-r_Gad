@@ -1,0 +1,795 @@
+### by soclibdictator ###
+#new shit  
+operations = {
+	DKB_rally_monarchists = {
+		icon = GFX_decision_generic_army_support
+		allowed = { always = no }
+				
+		visible = {
+			hidden_trigger = {
+				FROM = {
+					any_unit_leader = { 
+						OR = {
+							RUS_is_irrelevant_monarchist_officer = yes
+							AND = {
+								has_trait = RUS_sidelined
+								has_trait = RUS_drozdovsky_officer
+							}
+						}
+					}
+				}
+			}
+		}
+		
+		cancel_if_not_visible = yes
+		
+		custom_cost_text = CP_20
+		custom_cost_trigger = {
+			command_power > 19.99
+		}
+		fire_only_once = yes
+		days_remove = 120
+		
+		
+		cancel_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision cancel DKB_rally_monarchists"			
+			hidden_effect = { 
+				add_command_power = 20
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKB_rally_monarchists"			
+			hidden_effect = { 
+				add_command_power = -20
+			}
+		}
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKB_rally_monarchists"
+			FROM = {
+				every_unit_leader = {
+					limit = { 
+						has_trait = RUS_sidelined
+						has_trait = RUS_drozdovsky_officer
+					}
+					set_nationality = ROOT
+				}
+			}
+			FROM = {
+				random_unit_leader = {
+					limit = { 
+						RUS_is_irrelevant_monarchist_officer = yes 
+						NOT = {
+							AND = {
+								has_trait = RUS_sidelined
+								has_trait = RUS_drozdovsky_officer
+							}
+						}
+					}
+					unit_leader_event = dkbpol.29
+				}
+			}			
+		}
+	}
+}
+DKU_expansion = {
+	DKU_attack_russia = {
+		icon = hol_draw_up_staff_plans
+
+		available = {
+			is_subject = no
+			OR = {
+				is_owner_neighbor_of = FROM
+				any_allied_country = { is_owner_neighbor_of = FROM }
+			}
+			if = {
+				limit = { FROM = { tag = TRM } }
+				OR = {
+					195 = { is_owned_and_controlled_by = ROOT }
+					195 = { is_owned_and_controlled_by = TRM }
+					219 = { is_owned_and_controlled_by = ROOT }
+					219 = { is_owned_and_controlled_by = TRM }
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = DKB_no_caucasus_wars }
+				}
+				237 = { is_owned_and_controlled_by_ROOT_or_ally = yes }
+				234 = { is_owned_and_controlled_by_ROOT_or_ally = yes }
+			}
+			if = {
+				limit = { has_country_flag = DKB_no_ambition }
+				TRM = { has_war_with = FROM }
+			}
+		}
+		
+		visible = {
+			can_declare_war_on = FROM
+		}
+
+		targets = { RUS RVA RRF WRA TRM ORE }
+		target_root_trigger = {
+			OR = {
+				has_completed_focus = DKB_The_Cossack_Council
+				has_completed_focus = DKB_Invite_Exiled_Politicians
+				has_completed_focus = DKB_Confront_The_Bear
+				has_completed_focus = DKB_raze_russia
+				has_completed_focus = DKB_together_for_land
+				has_completed_focus = DKB_Slay_the_Dragon
+				has_completed_focus = DKB_Republic_Will_Die
+				has_country_flag = DKB_can_intervene_in_rcw
+			}		
+		}
+		target_trigger = {
+			can_declare_war_on = FROM
+			if = {
+				limit = { FROM = { tag = ORE } }
+				ORE = { has_country_flag = RUS_can_integrate }
+			}
+		}
+
+		cost = 10
+		days_remove = 14
+		fire_only_once = yes
+		war_with_target_on_remove = yes
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					FROM = { default_attack_AI_trigger_FROM = yes }
+					dont_start_major_faction_wars = yes
+					ROOT_is_threatened_cautious = yes
+					is_in_faction_with = GER
+				}
+			}
+			modifier = { # the best chance
+				add = 1000
+				russian_civil_war = yes
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKU_attack_russia target: [From.GetName]"
+			set_country_flag = { flag = imminent_war days = 20 value = 1 }
+			setup_decision_attack_AI = yes
+			if = {
+				limit = { 
+					NOT = { has_country_flag = RUS_can_integrate }
+				}
+				set_country_flag = RUS_can_integrate
+				for_each_scope_loop = {
+					array = RUS.RUS_starting_states_array
+					add_claim_by = ROOT
+				}
+			}
+		}
+	
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKU_attack_russia target: [From.GetName]"
+			clear_decision_attack_AI = yes
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+	DKU_attack_caucasus_country = {
+		icon = hol_draw_up_staff_plans
+		allowed = { always = no }
+		available = {
+			is_subject = no
+			OR = {
+				is_owner_neighbor_of = FROM
+				any_allied_country = { is_owner_neighbor_of = FROM }
+			}
+			if = {
+				limit = { UCH_is_uch_member_tag = yes }
+				FROM = { UCH_is_uch_member_tag = no }
+			}
+			if = {
+				limit = { DKB_bogaevsky_in_power = yes }
+				has_completed_focus = DKB_Invite_Exiled_Politicians
+			}
+			if = {
+				limit = { DKB_germans_in_power = yes }
+				has_completed_focus = DKB_preparing_to_invade_shit
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				FROM = { 
+					OR = {
+						is_in_faction_with = ROOT
+						exists = no
+						is_subject_of = ROOT
+					}
+				}
+				is_in_faction_with = ORE
+			}
+		}
+		visible = {
+			is_subject = no
+			FROM = {
+				exists = yes
+				has_capitulated = no
+				NOT = {
+					has_war_with = ROOT
+					is_subject_of = ROOT
+					is_ally_of_ROOT = yes
+				}
+			}
+		}
+		cost = 10
+		days_remove = 14
+		fire_only_once = yes
+		war_with_target_on_remove = yes
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				OR = {
+					FROM = { default_attack_AI_trigger_FROM = yes }
+					dont_start_major_faction_wars = yes
+					ROOT_is_threatened_cautious = yes
+					AND = {
+						FROM = { is_guaranteed_by = GER }
+						NOT = { owns_state = 219 }
+					}
+				}
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKU_attack_caucasus_country target: [From.GetName]"
+			set_country_flag = { flag = imminent_war days = 20 value = 1 }
+			setup_decision_attack_AI = yes
+			if = {
+				limit = { 
+					FROM = { tag = KUB }
+					has_socialist_government = yes
+				}
+				FROM = {
+					country_event = {
+						id = dkbfor.9
+						days = 2
+					}
+				}
+			}
+			else_if = {
+				limit = { 
+					has_socialist_government = yes
+					FROM = {
+						tag = MTR 
+						has_socialist_government = no 
+					}
+				}
+				FROM = { 
+					country_event = {
+						id = dkbfor.15
+						days = 2
+					}
+				}
+			}
+			else = {
+				FROM = {
+					country_event = {
+						id = dkbfor.1
+						days = 2
+					}
+				}
+			}			
+		}
+
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKU_attack_caucasus_country target: [From.GetName]"
+			clear_decision_attack_AI = yes
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+	
+	DKB_demand_tsargrad = {
+		icon = hol_draw_up_staff_plans
+
+		available = {
+			is_subject = no
+			OR = {
+				is_owner_neighbor_of = FROM
+				any_allied_country = { is_owner_neighbor_of = FROM }
+			}
+		}
+
+		visible = {
+			can_declare_war_on = FROM
+		}
+		cancel_trigger = {
+			FROM = { 
+				OR = {
+					is_in_faction_with = ROOT
+					exists = no
+					is_subject_of = ROOT
+				}
+			}
+		}
+			
+		targets = { 265.OWNER }
+		target_root_trigger = {
+			has_completed_focus = DKB_claim_tsargrad
+		}
+		target_trigger = {
+			can_declare_war_on = FROM
+			FROM = { owns_state = 265 }
+		}
+
+		cost = 10
+		days_remove = 14
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				enemies_strength_ratio > 0.8
+			}
+			modifier = {
+				factor = 0
+				surrender_progress > 0
+			}
+			modifier = {
+				factor = 0
+				OR = {
+					alliance_strength_ratio < 0.5
+					surrender_progress > 0
+				}
+			}
+			modifier = {
+				factor = 0
+				strength_ratio = { tag = FROM ratio < 0.8 }
+			}
+			modifier = {
+				factor = 0
+				FROM = {
+					is_in_faction = yes
+					var:FROM.faction_leader = {
+						strength_ratio = {
+							tag = ROOT
+							ratio > 0.7
+						}
+					}
+				}
+			}
+			modifier = {
+				factor = 0
+				FROM = {
+					is_subject = yes
+					overlord = {
+						strength_ratio = {
+							tag = ROOT
+							ratio > 0.7
+						}
+					}
+				}
+				}
+			modifier = {
+				factor = 0
+				has_country_flag = imminent_war
+			}
+			modifier = {
+				add = 100
+				russian_civil_war = yes
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKB_demand_tsargrad target: [From.GetName]"
+			set_country_flag = { flag = imminent_war days = 20 value = 1 }
+			setup_decision_attack_AI = yes
+			FROM = {
+				country_event = {
+					id = dkbfor.100
+					days = 2
+				}
+			}
+		}
+
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKB_demand_tsargrad target: [From.GetName]"
+			clear_decision_attack_AI = yes
+		}
+	}
+	DKB_SOV_Attack_Europe = {
+		name = LAT_SOV_Attack_Europe
+		icon = hol_draw_up_staff_plans
+
+		allowed = { original_tag = DKB }
+
+		available = {
+			OR = {
+				is_neighbor_of = FROM
+				any_allied_country = { is_neighbor_of = FROM }
+				any_subject_country = { is_neighbor_of = FROM }
+			}
+		}
+
+		visible = {
+			is_subject = no
+			can_declare_war_on = FROM
+		}
+
+		target_array = global.european_tags_array
+		target_root_trigger = {
+			has_completed_focus = DKB_SOV_invasion_of_europe
+		}
+		target_trigger = {
+			can_declare_war_on = FROM
+		}
+
+		cost = 10
+		days_remove = 20
+		fire_only_once = yes
+		cancel_if_not_visible = yes
+		war_with_target_on_remove = yes
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				ROOT_is_threatened_cautious = yes
+			}
+			modifier = {
+				factor = 0
+				FROM = { default_attack_AI_trigger_FROM = yes }
+			}
+		}
+
+		cancel_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision cancelled DKB_SOV_Attack_Europe target: [From.GetName]"
+			clear_decision_attack_AI = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKB_SOV_Attack_Europe target: [From.GetName]"
+			FROM = { country_event = kr.political.30 } #warning event
+			setup_decision_attack_AI = yes
+		}
+
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKB_SOV_Attack_Europe target: [From.GetName]"
+			clear_decision_attack_AI = yes
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+	DKB_SOV_Attack_Asia = {
+		name = LAT_SOV_Attack_Asia
+		icon = hol_draw_up_staff_plans
+
+		allowed = {
+			original_tag = DKB
+		}
+
+		available = {
+			OR = {
+				is_neighbor_of = FROM
+				any_allied_country = { is_neighbor_of = FROM }
+				any_subject_country = { is_neighbor_of = FROM }
+			}
+		}
+
+		visible = {
+			is_subject = no
+			can_declare_war_on = FROM
+		}
+
+		target_array = global.asian_tags_array
+		target_root_trigger = {
+			has_completed_focus = DKB_SOV_invasion_of_asia
+		}
+		target_trigger = {
+			can_declare_war_on = FROM
+		}
+
+		cost = 10
+		days_remove = 20
+		fire_only_once = yes
+		cancel_if_not_visible = yes
+		war_with_target_on_remove = yes
+
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				ROOT_is_threatened_cautious = yes
+			}
+			modifier = {
+				factor = 0
+				FROM = { default_attack_AI_trigger_FROM = yes }
+			}
+		}
+
+		cancel_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision cancelled DKB_SOV_Attack_Asia target: [From.GetName]"
+			clear_decision_attack_AI = yes
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKB_SOV_Attack_Asia target: [From.GetName]"
+			FROM = { country_event = kr.political.30 } #warning event
+			setup_decision_attack_AI = yes
+		}
+
+		remove_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKB_SOV_Attack_Asia target: [From.GetName]"
+			clear_decision_attack_AI = yes
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+}
+	
+DKB_coring_shit = {
+	DKB_proclaim_union = {
+		icon = GFX_decision_generic_nationalism
+		available = {
+			234 = { is_owned_and_controlled_by = ROOT }
+			237 = { is_owned_and_controlled_by = ROOT }
+		}
+		visible = {
+			NOT = { 
+				has_cosmetic_tag = DKB_don_caucasus 
+				has_cosmetic_tag = DKB_seu 
+			}
+			OR = {
+				has_country_leader = { name = "Afrikan Bogaevskiy" ruling_only = yes }
+				has_country_leader = { name = "Pyotr Krasnov" ruling_only = yes }
+				has_country_leader = { name = "Adrian Guselschikov" ruling_only = yes }
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision remove DKB_proclaim_union target: [From.GetName]"
+			if = {
+				limit = { has_country_leader = { name = "Pyotr Krasnov" ruling_only = yes } }
+				set_cosmetic_tag = DKB_don_caucasus
+			}
+			else = {
+				set_cosmetic_tag = DKB_seu
+			}
+		}
+	}
+	DKU_move_to_moscow = {
+		icon = GFX_decision_generic_nationalism
+		priority = 1000
+		available = {
+			has_full_control_of_state = 219
+			}
+		visible = {
+			has_full_control_of_state = 219
+			OR = { 
+			has_cosmetic_tag = DKB_RUS
+			has_cosmetic_tag = DKB_soviet_union
+			has_cosmetic_tag = DKB_vlasov_RUS
+			has_cosmetic_tag = DKB_RUS_christian_state
+			has_cosmetic_tag = DKB_RUS_christian_state_alt
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		complete_effect = {
+			country_event = dkb.211
+		}
+	}
+		
+	DKU_move_to_petrograd = {
+		icon = GFX_decision_generic_nationalism
+		priority = 1000
+		available = {
+			has_full_control_of_state = 195
+			}
+		visible = {
+			has_full_control_of_state = 195
+			OR = { 
+			has_cosmetic_tag = DKB_RUS_empire
+			has_cosmetic_tag = DKB_RUS_regency_empire
+			has_cosmetic_tag = DKB_tsar_willy
+			has_cosmetic_tag = DKB_vlasov_RUS
+			has_cosmetic_tag = DKB_RUS
+			}
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 1000
+		}
+		
+		complete_effect = {
+			country_event = dkb.212
+		}
+	}
+	#German
+	DKU_Leeb_Victory = {
+		icon = GFX_decision_generic_nationalism
+		priority = 1000
+		available = {
+			has_full_control_of_state = 64
+			}
+		visible = {
+			has_full_control_of_state = 64
+			has_country_flag = DKB_leeb_gaming_begins
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 100
+		}
+		
+		complete_effect = {
+			set_cosmetic_tag = DKB_Leeb_Germany
+			set_capital = { state = 64 }
+			hidden_effect = {
+			every_owned_state = {
+					limit = {
+						is_core_of = GER
+					}
+					add_core_of = DKB
+				}
+				every_owned_state = {
+					limit = {
+						is_core_of = RUS
+					}
+					remove_core_of = DKB
+				}
+			}
+		}
+	}
+		
+	DKU_Give_Transamur_to_Siberia = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		priority = 1000
+		available = {
+			has_full_control_of_state = 408
+			TRM = {
+				exists = no
+			}
+		}
+		visible = {
+			has_full_control_of_state = 408
+			has_country_flag = DKB_leeb_gaming_begins
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		complete_effect = {
+			every_owned_state = {
+				limit = {
+					is_not_claim_or_core_of_ROOT = yes
+					is_core_of = TRM
+				}
+				add_core_of = SIB
+				SIB = {
+					transfer_state = PREV
+				}
+			}
+		}
+	}
+		
+	DKU_Reward_the_Russians = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+		priority = 1000
+		available = {
+			has_cosmetic_tag = DKB_Leeb_Germany
+			has_war = no
+		}
+		visible = {
+			has_cosmetic_tag = DKB_Leeb_Germany
+		}
+		cost = 10
+		fire_only_once = yes
+
+		ai_will_do = {
+			factor = 100
+		}
+		
+		complete_effect = {
+			every_owned_state = {
+				limit = {
+					OR = {
+					is_core_of = RUS
+					is_core_of = KUB
+					is_core_of = MTR
+					is_core_of = GEO
+					is_core_of = AZE
+					is_core_of = KLY
+					is_core_of = ARM
+					}
+					
+				}
+				add_core_of = SIB
+				SIB = {
+					transfer_state = PREV
+					set_cosmetic_tag = SIB_auto_RUS
+					set_capital = { state = 219 }
+					transfer_state = 245
+					transfer_state = 238
+					transfer_state = 218
+					transfer_state = 1263
+					transfer_state = 1264
+					transfer_state = 1226
+					add_state_core = 218
+					add_state_core = 245
+					add_state_core = 238
+					add_state_core = 1263
+					add_state_core = 1264
+					add_state_core = 1226
+				}
+			}
+		}
+	}
+}	
+foreign_politics = {
+	DKB_join_reichspakt = {
+		name = GEO_join_reichspakt_decision
+		icon = generic_agreement
+		allowed = { always = no } # Activated by focus DKB_the_dream_is_dead
+
+		available = {
+			at_peace_or_same_enemies_as_FROM = yes
+		}
+
+		visible = {
+			is_subject = no
+			is_in_faction = no
+			FROM = {
+				is_faction_leader = yes
+				NOT = { has_war_with = ROOT }
+			}
+			has_socialist_government = no
+			NOT = { 
+				has_completed_focus = DKB_distance_ourselves_from_germany
+				has_global_flag = GER_withdrew_from_caucasus 
+			}
+		}
+
+		fire_only_once = yes
+		cost = 0
+		
+		ai_will_do = {
+			factor = 1000
+			modifier = {
+				factor = 0
+				has_game_rule = { rule = DKB_foreign_policy option = DKB_PATH_NEUTRALITY }
+			}
+		}
+
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DKB_join_reichspakt target: [From.GetName]"
+			FROM = { country_event = sic.34 }
+		}
+	}
+}

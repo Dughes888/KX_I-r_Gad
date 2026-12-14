@@ -1,0 +1,738 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_idea_CAT_Lluis_Companys_i_Jover_hog_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Lluis_Companys_i_Jover.png"
+	}
+	spriteType = {
+		name = "GFX_idea_CAT_Francesc_Cambo_i_Batlle_hog_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Francesc_Cambo_i_Batlle.png"
+	}
+	spriteType = {
+		name = "GFX_idea_CAT_Andreu_Nin_i_Perez_hog_tot"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Andreu_Nin_i_Perez.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_CAT_Juan_Garcia_Oliver_hog_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Juan_Garcia_Oliver.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Tomas_Bilbao_Hospitalet_hog_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Tomas_Bilbao_Hospitalet.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Luis_Araquistain_eco_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Luis_Araquistan.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Jose_Antonio_de_Aguirre_y_Lecube_hog_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Antonio_de_Aguirre_y_Lecube.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Jesus_Hernandez_y_Tomas_hog_tot"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jesus_Hernandez_y_Tomas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Elias_Gallastegi_Uriarte_hog_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Elias Gallastegi_Uriarte.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Ignacio_Hidalgo_de_Cisneros_sec_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Ignacio_Hidalgo_de_Cisneros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Jose_Luis_Arrese_Magra_sec_pau"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Luis_Arrese_Magra.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Esteban_Bilbao_eco_pau"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Esteban_Bilbao.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Heliodoro_de_la_Torre_sec_rso"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Heliodoro_de_la_Torre.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Dolores_Ibaurri_Gomez_sec_tot"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Dolores_Ibaurri_Gomez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Vicente_Uribe_Galdeano_eco_tot"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Vicente_Uribe_Galdeano.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Ramon_Gonzalez_Pena_eco_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Ramon_Gonzalez_Pena.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Antonio_Ortega_Gutierrez_sec_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Antonio_Ortega_Gutierrez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Anacleto_Ortueta_for_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Anacleto_Ortueta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Elbira_Zipitria_for_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Elbira_Zipitria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Jesus_Maria_de_Leizaola_for_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jesus_Maria_de_Leizaola.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Francisco_Javier_de_Landaburu_eco_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Francisco_Javier_de_Landaburu.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Julian_Zugazagoitia_Mendieta_hog_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Julian_Zugazagoitia_Mendieta.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Kepa_Ordoki_hog_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Kepa_Ordoki.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Pablo_Beldarrain_Olalde_hog_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Pablo_Beldarrain_Olalde.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Comadante_Otxabina_sec_tot"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Comadante_Otxabina.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Jean_Ybarnegaray_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Jean_Ybarnegaray.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Jesus_Monzon_eco_tot"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Jesus_Monzon.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Julian_Zugazagoitia_Mendieta_sec_rso"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Julian_Zugazagoitia_Mendieta.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Odon_Apraiz_sec_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Odon_Apraiz.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Pello_Irujo_for_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Pello_Irujo.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Gonzalo_Nardiz_eco_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Gonzalo_Nardiz.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Toribio_Echevarria_eco_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Toribio_Echevarria.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Juan_de_los_Toys_hog_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Juan_de_los_Toys.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Anacleto_Ortueta_hog_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Anacleto_Ortueta.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Ambrose_Martin_for_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Ambrose_Martin.png"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Manuel_Sota_hog_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Manuel_Sota.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Lezo_Urreiztieta_eco_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Lezo_Urreiztieta.png"
+	}		
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Polixene_Trabudua_sec_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Polixene_Trabudua.png"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Jose_Maria_Arizmendiarrieta_hog_sco"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Jose_Arizmendiarrieta.png"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_BAS_candido_saseta_hog_sco"
+		texturefile = "gfx/interface/ministers/BAS/BAS_candido_saseta.png"
+	}	
+		
+	spriteType = {
+		name = "GFX_idea_BAS_Santiago_Meabe_hog_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Santiago_Meabe.png"
+	}	
+		
+	spriteType = {
+		name = "GFX_idea_BAS_santiago_aznar_sarachanga_hog_rso"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Santiago_Aznar.png"
+	}	
+		
+	spriteType = {
+		name = "GFX_idea_BAS_Maria_Rosa_Urraca_Pastor_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Maria_Urraca_Pastor.png"
+	}	
+		
+	spriteType = {
+		name = "GFX_idea_BAS_Rafael_Aizpun_hog_mli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Rafael_Aizpun.png"
+	}	
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Mixel_Labeguerie_hog_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Mixel_Labeguerie.png"
+	}	
+		
+	spriteType = {
+		name = "GFX_idea_BAS_Luis_Arana_Goiri_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Luis_Arana.png"
+	}	
+	spriteType = {
+		name = "GFX_idea_BAS_Mariano_Anso_hog_sli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Mariano_Anso_Zungarren.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Alfredo_Espinosa_Orive_hog_sli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Alfredo_Espinosa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Jesus_Larranaga_hog_tot"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Jesus_Larranaga.png"
+	}
+			
+	spriteType = {
+		name = "GFX_idea_BAS_Manuel_de_Irujo_y_Ollo_hog_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Manuel_de_Irujo_y_Ollo.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Tomas_Conde_de_Redezno_hog_pau"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Tomas_Conde_de_Redezno.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Niceto_Alcala_Zamora_hog_sco"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Niceto_Alcala_Zamora.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Angel_Pestana_hog_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Angel_Pestana.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Julian_Besteiro_Fernandez_hog_rso"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Julian_Besteiro_Fernandez.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Manuel_Azana_Diaz_hog_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Manuel_Azana_Diaz.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Juan_Pich_y_Pon_hog_mli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Juan_Pich_y_Pon.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Alejandro_Lerroux_Garcia_hog_mli"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Alejandro_Lerroux_Garcia.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Jose_Maria_Albinana_y_Sanz_hog_pau"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Maria_Albinana_y_Sanz.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Ramiro_de_Maeztu_hog_npo"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Ramiro_de_Maeztu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Jose_Calvo_Sotelo_hog_npo"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Jose_Calvo_Sotelo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Joaquim_Bau_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Joaquim_Bau.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Clara_Campoamor_hog_mli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Clara_Campoamor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Blas_Infante_hog_rso"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Blas_Infante.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Alfredo_Espinosa_Orive_hog_sli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Alfredo_Espinosa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Victoria_Kent_hog_sli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Victoria_Kent.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Alvaro_de_Albornoz_Liminiana_hog_rso"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Alvaro_de_Albornoz_Liminiana.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Miguel_Cabanellas_Ferrer_hog_mli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Miguel_Cabanellas_Ferrer.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Jose_Villaverde_hog_syn"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Jose_Villaverde.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Salvador_Segui_hog_syn"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Salvador_Segui.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Severiano_Aznar_hog_sco"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Severiano_Aznar.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Francisco_Palau_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Francisco_Palau.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_SPR_Jose_Martinez_de_Velasco_hog_sco"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Jose_Martinez_de_Velasco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Eduard_Aunos_Perez_hog_npo"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Eduard_Aunos_Perez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Alvaro_de_Figueroa_hog_sco"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Alvaro_de_Figueroa.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Julio_Mangada_hog_rso"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Julio_Mangada.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Maria_Urraca_Pastor_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Maria_Urraca_Pastor.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Sofia_Casanova_hog_npo"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Sofia_Casanova.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Luis_Lucia_Lucia_hog_ade"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Luis_Lucia_Lucia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Manuel_Gimenez_hog_ade"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Manuel_Gimenez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Miguel_Maura_Gamazo_hog_sco"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Miguel_Maura_Gamazo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Gonzalo_Queipo_de_Llano_hog_sco"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Gonzalo_Queipo_de_Llano.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Augusto_Barcia_Trelles_hog_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Augusto_Barcia_Trelles.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Jose_Giral_Pereira_hog_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Jose_Giral_Pereira.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Bibiano_Fernandez_Ossorio_hog_sde"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Bibiano_Fernandez_Ossorio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Joaquin_Julio_Maurin_hog_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Joaquin_Julio_Maurin.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Lucia_Sanchez_Saornil_hog_syn"
+		texturefile = "gfx/interface/ministers/CNT/CNT_Lucia_Sanchez_Saornil.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Severiano_Martinez_Anido_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Severiano_Martinez_Anido.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Wenceslao_Benitez_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Wenceslao_Benitez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_SPR_Damaso_Berenguer_hog_pau"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Damaso_Berenguer.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Astrea_Barrios_Garcia_Sanz_for_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Astrea_Barrios_Garcia.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Luis_Arana_for_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Luis_Arana.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Manu_Robles_Arangiz_eco_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Manu_Robles_Arangiz.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Manu_Robles_Arangiz_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Manu_Robles_Arangiz.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_BAS_Zeferino_Jemein_sec_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Zeferino_Jemein.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Manuel_Fal_Conde_hog_npo"
+		texturefile = "gfx/interface/ministers/CAR/CAR_Manuel_Fal_Conde.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Jaime_del_Burgo_hog_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Jaime_del_Burgo.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Marcelino_Oreja_hog_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Marcelino_Oreja.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Antonio_de_Lizarza_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Antonio_de_Lizarza.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Joaquim_Bau_hog_pau"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Joaquim_Bau.png"
+	}
+	
+	spriteType = {
+		name = "GFX_idea_BAS_Agustin_Telleria_hog_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Agustin_Telleria.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Jesus_Cora_y_Lira_hog_pau"
+		texturefile = "gfx/interface/ministers/CAR/CAR_Jesus_Cora_y_Lira.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Mariano_Zufia_Urrizalqui_hog_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Mariano_Zufia_Urrizalqui.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Mariano_Zufia_Urrizalqui_hog_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Mariano_Zufia_Urrizalqui.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Jose_Maria_Zavala_eco_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Jose_Maria_Zavala.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Ramon_Masso_sec_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Ramon_Masso.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Carles_Feliu_for_rso"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Carles_Feliu.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Juan_Jose_Pradera_eco_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Juan_Jose_Pradera.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Alberto_Ruiz_sec_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Alberto_Ruiz.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Antonio_Maria_de_Oriol_for_npo"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Antonio_Maria_de_Oriol.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Xaime_Quintanilla_sec_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xaime_Quintanilla.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Julian_Elorza_Aizpuru_for_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Julian_Elorza_Aizpuru.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Joaquin_Beunza_eco_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Joaquin_Beunza.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Beningo_Oreja_Elosegui_sec_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Beningo_Oreja_Elosegui.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Ricardo_Oreja_hog_ade"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Ricardo_Oreja_Elosegui.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Anastasi_Agerre_sec_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Anastasi_Agerre.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Julia_Iruretagoyena_eco_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Julia_Iruretagoyena.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Ramon_Agesta_for_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Ramon_Agesta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Rafael_Gomez_Jauregi_hog_syn"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Rafael_Gomez_Jauregi.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Serafin_Huder_hog_sli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Serafin_Huder.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Rafael_Aizpun_for_mli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Rafael_Aizpun.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Juan_Echepare_eco_sli"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Juan_Echepare.png"
+	}
+	spriteType = {
+		name = "GFX_idea_BAS_Felix_Susaeta_sec_sde"
+		texturefile = "gfx/interface/ministers/BAS/BAS_Felix_Susaeta.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Xaime_Quintanilla_sec_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xaime_Quintanilla.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Iglesia_sec_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Iglesia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Monero_sec_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Monero.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Esperanza_Rodriguez_sec_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Esperanza_Rodriguez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Santiago_Alvarez_sec_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Santiago_Alvarez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Fermin_Bouza_sec_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Fermin_Bouza.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Alejandro_Rodriguez_sec_sde"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Alejandro_Rodriguez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Bibiano_Fernandez_sec_sli"
+		texturefile = "gfx/interface/ministers/SPR/SPR_Bibiano_Fernandez_Ossorio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Suarez_sec_mli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Suarez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Perille_sec_sco"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xose_Perille.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Vicente_Risco_sec_npo"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Vicente_Risco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Parente_sec_pau"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xose_Parente.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Manuel_Beiras_for_pau"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Manuel_Beiras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Arturo_Noguerol_for_ade"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Arturo_Noguerol.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Xaquin_Lorenzo_for_sco"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xaquin_Lorenzo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Pineiro_for_mli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Pineiro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Salvador_de_Madariaga_for_sli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Salvador_Madariaga.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Cabanillas_for_sde"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Cabanillas.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Martinez_for_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Martinez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Xesus_Ferro_eco_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xesus_Ferro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ramon_Beade_eco_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ramon_Beade.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Lopez_eco_sli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Lopez_Bouza.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Alexandre_Boveda_eco_mli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Alexandre_Boveda.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Florentino_Lopez_eco_sco"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Florentino_Lopez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Leandro_Pita_eco_sli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Leandro_Pita.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Manuel_Banet_eco_pau"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Manuel_Banet.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Pasin_eco_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Romiro_Pasin.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Amada_Garcia_eco_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Amada_Garcia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Alejandro_Raimundez_eco_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Alejandro_Raimundez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Monzo_eco_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Monzo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Humberto_Solleiro_eco_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Humberto_Solleiro.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Manuel_Antonio_for_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Manuel_Antonio.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Pilar_Franco_for_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Pilar_Franco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Castroviejo_for_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Castroviejo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Julio_Aneiros_for_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Julio_Aneiros.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Maximino_Castineiras_for_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Maximino_Castineiras.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Santiago_Montero_hog_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Santiago_Montero.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Raimundo_Garcia_hog_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Raimundo_Garcia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Vicente_Risco_hog_npo"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Vicente_Risco.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Juan_Garcia_hog_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Garcia.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Luis_Soto_hog_tot"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Luis_Soto.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Sebastiana_Vitales_hog_syn"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Sebastiana_Vitales.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Jose_Fernandez_hog_pau"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Jose_Fernandez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Rodrigo_Sanz_hog_ade"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Rodrigo_Sanz.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Armando_Cotalero_hog_sco"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Armando_Cotalero.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Ricardo_Carballo_hog_mli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Ricardo_Carballo.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Santiago_Casares_hog_sli"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Santiago_Casares.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Amador_Rodriguez_hog_sde"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Amador_Rodriguez.png"
+	}
+	spriteType = {
+		name = "GFX_idea_GLC_Xurxo_Lorenzo_hog_rso"
+		texturefile = "gfx/interface/ministers/GLC/GLC_Xurxo_Lorenzo.png"
+	}
+}

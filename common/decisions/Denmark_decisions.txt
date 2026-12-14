@@ -1,0 +1,41 @@
+political_actions = {
+	DEN_referendum_raise_awareness = {
+		allowed = {
+			original_tag = DEN
+		}
+		available = {
+			original_tag = DEN
+			has_country_flag = den_referendum_underway
+		}
+		visible = {
+			original_tag = DEN
+			has_country_flag = den_referendum_underway
+			has_democratic_government = yes
+			NOT = {
+				has_country_flag = den_hybrid
+			}
+		}
+		cost = 50
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 25
+				has_country_flag = {
+					flag = DEN_awareness_raised
+					value < 2
+				}
+			}
+		}
+		complete_effect = {
+			log = "[GetDateText]: [Root.GetName]: Decision DEN_referendum_raise_awareness"
+			custom_effect_tooltip = den_tt_awareness_been_raised
+			modify_country_flag = {
+				flag = DEN_awareness_raised
+				value = 1
+			}
+		}
+		days_remove = 2
+
+		days_re_enable = 2
+	}
+}

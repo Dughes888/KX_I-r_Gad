@@ -1,0 +1,6370 @@
+###########################
+# Wales Focus Tree		#
+###########################
+# By ZimbabweSaltCo 	#
+###########################
+
+focus_tree = { 
+	id = WAL_wales_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = WAL
+		}
+	}
+
+	default = no
+	reset_on_civilwar = no
+	
+	##############
+	#Syndie Stuff#
+	##############
+	
+	focus = {
+
+		id = WAL_coup_defeated
+		icon = GFX_RUS_Truly_Socialist_Party
+		available = { OR =  { has_country_flag = WAL_socialist has_country_flag = devolved_government } }
+		bypass = { OR =  { has_country_flag = WAL_socialist has_country_flag = devolved_government } }
+		x = 53
+		y = 0
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_coup_defeated"
+			custom_effect_tooltip = unlock_focuses
+		}
+	}
+	
+	focus = {
+
+		id = WAL_syndie_constitution
+		icon = GFX_socialist_constitution
+		
+		prerequisite = { focus = WAL_coup_defeated }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+		}
+	}
+
+	focus = {
+
+		id = WAL_silence_reactionary_voices
+		icon = GFX_goal_WAL_silence_reactionaries
+		
+		prerequisite = { focus = WAL_coup_defeated }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+				}
+	}
+
+	focus = {
+
+		id = WAL_Comb_for_Enemies
+		icon = GFX_goal_COR_Socialist_Knife
+		
+		prerequisite = { focus = WAL_silence_reactionary_voices }
+		available = { 
+			OR = {_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 2
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+				}
+	}
+
+	focus = {
+
+		id = WAL_Foundations_of_a_Peoples_Senedd
+		icon = GFX_goal_KIV_congolese_tuc
+		
+		prerequisite = { focus = WAL_syndie_constitution }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 2
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+				}
+	}
+
+	focus = {
+
+		id = WAL_Reinvigorate_Revolutions_Blood
+		icon = GFX_goal_FIU_syndicalize_unions
+		
+		prerequisite = { focus = WAL_coup_defeated }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+				}
+	}
+
+	focus = {
+
+		id = WAL_Kick_Reconstruction_Off
+		icon = GFX_goal_MEX_Peoples_Mines
+		
+		prerequisite = { focus = WAL_Reinvigorate_Revolutions_Blood }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 2
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_Kick_Reconstruction_Off"
+				}
+	}
+
+	focus = {
+
+		id = WAL_Socialist_Conference
+		icon = GFX_goal_KIV_socialist_democracy
+		
+		prerequisite = { focus = WAL_Kick_Reconstruction_Off }
+		prerequisite = { focus = WAL_Foundations_of_a_Peoples_Senedd }
+		prerequisite = { focus = WAL_Comb_for_Enemies }
+		available = { 
+			OR = {
+			is_subject = no 
+            is_subject_of = ENG
+			}
+		}
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 3
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_constitution"
+				}
+	}
+
+	##Llafurwyr
+	focus = {
+
+		id = WAL_Llafurwyr_Victory
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Revolutionise_Local_Governance
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Llafurwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Constitutional_Place_of_Unions
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Revolutionise_Local_Governance }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Herd_the_Lost_Comrades
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Revolutionise_Local_Governance }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Pluralistic_Socialist_Revelation
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Herd_the_Lost_Comrades }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Develop_Nationalised_Industries
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Llafurwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Persue_Universal_Institutions
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Develop_Nationalised_Industries }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -4
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Practical_Mixed_Socialism
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Persue_Universal_Institutions }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -4
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+	focus = {
+
+		id = WAL_Great_Infastructure_Project
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Develop_Nationalised_Industries }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Aim_High_Build_Higher
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Great_Infastructure_Project }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Economy_Serves_People
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Practical_Mixed_Socialism }
+		prerequisite = { focus = WAL_Aim_High_Build_Higher
+		}
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -3
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Educationary_Emancipation
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Llafurwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Health_Hygine_Happiness
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Educationary_Emancipation }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Practical_Billingualism
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Health_Hygine_Happiness }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Thaw_Political_Suppression
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Educationary_Emancipation }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 4
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Flirt_Progressive_Groups
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Thaw_Political_Suppression }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 4
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+	focus = {
+
+		id = WAL_Carve_Welsh_Identity
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Flirt_Progressive_Groups }
+			prerequisite = { focus = WAL_Practical_Billingualism }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 3
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Natural_Force_of_Welsh_Governance
+		icon = GFX_goal_MEX_Mexican_Democratic_Socialism
+		
+		prerequisite = { focus = WAL_Economy_Serves_People }
+		prerequisite = { focus = WAL_Pluralistic_Socialist_Revelation }
+		prerequisite = { focus = WAL_Carve_Welsh_Identity }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+	##Radicalwyr
+	focus = {
+
+		id = WAL_Radicalwyr_Victory
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Yr_Undeb_Mawr
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Radicalwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Bottom_Up_Leadership
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+		focus = {
+
+		id = WAL_Dissolve_Peoples_Senedd
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Bottom_Up_Leadership }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Elect_Union_Executives
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Dissolve_Peoples_Senedd }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Combat_Nationalisation
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Radicalwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 8
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Workers_Ownership_Everywhere
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Combat_Nationalisation }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 6
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Slash_Bureaucracy
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Combat_Nationalisation }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 6
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Radical_Land_Reform
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Combat_Nationalisation }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 8
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Fraternal_Economic_Spirit
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Radical_Land_Reform }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 8
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Establish_Central_Production_Board
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Slash_Bureaucracy }
+		prerequisite = { focus = WAL_Fraternal_Economic_Spirit }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 7
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Curate_Millitant_Spirit
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Radicalwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 12
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Bury_Degenerated_Larp
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Curate_Millitant_Spirit }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 12
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_New_Syndicalist_Worker
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Bury_Degenerated_Larp }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 12
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Preserve_Mining_Tradition_Without_Torture
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Curate_Millitant_Spirit }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 14
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Ller_Cymry_yn_Rhwngladol
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Preserve_Mining_Tradition_Without_Torture }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 14
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_The_Workers_Realm
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_New_Syndicalist_Worker }
+		prerequisite = { focus = WAL_Ller_Cymry_yn_Rhwngladol }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 13
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_The_Miners_Next_Step
+		icon = GFX_syndicalism
+		
+		prerequisite = { focus = WAL_Establish_Central_Production_Board }
+		prerequisite = { focus = WAL_The_Workers_Realm }
+		prerequisite = { focus = WAL_Elect_Union_Executives }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 10
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	##Becydd
+	focus = {
+
+		id = WAL_Becydd_Victory
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Synthisise_Socialist_Approaches
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Becydd_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -13
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Synthisise_Socialist_Approaches
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Becydd_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -12
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Great_Land_Reform
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Synthisise_Socialist_Approaches }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -14
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Radical_Agricultural_Modernisation
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Great_Land_Reform }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -14
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Socialise_Industries
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Synthisise_Socialist_Approaches }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -12
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Cooperative_Approach
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Socialise_Industries }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -12
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Henffych_i_chi_meibion_sanctaidd,
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Radical_Agricultural_Modernisation }
+		prerequisite = { focus = WAL_Cooperative_Approach }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -13
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Sosialaidd_Ysbrydol
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Becydd_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Realise_Peoples_Democracy
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Sosialaidd_Ysbrydol }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Cymru_ar_Mudiad_Rhwngwladol
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Realise_Peoples_Democracy }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Buddugoliaeth_yn_Erbyn_Cythraul_Cymru
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Cymru_ar_Mudiad_Rhwngwladol }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Or_Calon
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Becydd_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -8
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Kickstart_Linguistic_Renaissance
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Or_Calon }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -8
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Chapel_and_State_in_Step
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Towards_Linguistic_Renaissance }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -8
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_No_Brother_Left_Behind
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Or_Calon }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -6
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Reconcile_Nationalists
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Or_Calon }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -6
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Martyrs_of_Merthyr
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Reconcile_Misguided_Nationalists }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -6
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+		focus = {
+
+		id = WAL_Iaith_Cenedl_Rhyddid
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Chapel_and_State_in_Step}
+		prerequisite = { focus = WAL_An_Open_hand_for_Tomorrows_Welsh_Valleys }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -8
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Iaith_Cenedl_Rhyddid
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Chapel_and_State_in_Step}
+		prerequisite = { focus = WAL_Martyrs_of_Merthyr }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -7
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Sosialaidd_o_dan_ein_Beirdd
+		icon = GFX_goal_KIV_christian_ethics
+		
+		prerequisite = { focus = WAL_Henffych_i_chi_meibion_sanctaidd}
+		prerequisite = { focus = WAL_Buddugoliaeth_yn_Erbyn_Cythraul_Cymru }
+		prerequisite = { focus = WAL_Iaith_Cenedl_Rhyddid }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -10
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	##WSP
+focus = {
+
+		id = WAL_WSP_Victory
+		icon = GFX_goal_MEX_Full_Communist_Orthodoxy
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -9
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+focus = {
+
+		id = WAL_WSP_Victory
+		icon = GFX_goal_SWE_pluralism
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = -18
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+##Totalists
+focus = {
+
+		id = WAL_Siartwyr_Victory
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Socialist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 4
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+focus = {
+
+		id = WAL_The_Welsh_Biff_Boys
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Siartwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+focus = {
+
+		id = WAL_Develop_Security_Apparatus
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Siartwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 21
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Expose_Reactionary_Conspiracy
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Siartwyr_Victory }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 17
+		y = 5
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Crush_Counterrev_Unions
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_The_Welsh_Biff_Boys }
+		prerequisite = { focus = WAL_Develop_Security_Apparatus }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 20
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Found_Mosleyite_Cult
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_The_Welsh_Biff_Boys }
+		prerequisite = { focus = WAL_Expose_Reactionary_Conspiracy }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 18
+		y = 6
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+
+		id = WAL_Llosgir_bont_yr_ydym_wedii_chroesi
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Develop_Security_Apparatus }
+		prerequisite = { focus = WAL_Expose_Reactionary_Conspiracy }
+		prerequisite = { focus = WAL_The_Welsh_Biff_Boys }
+		prerequisite = { focus = WAL_Found_Mosleyite_Cult }
+		prerequisite = { focus = WAL_Crush_Counterrev_Unions }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 7
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Greet_the_People
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Llosgir_bont_yr_ydym_wedii_chroesi }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 8
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Convene_Maximalist_Conference
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Greet_the_People }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Direction_of_Governance
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Convene_Maximalist_Conference }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Slaughter_Devolutionary_Narratives
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Direction_of_Governance }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 10
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Kindling_on_the_Flame
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Slaughter_Devolutionary_Narratives }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Build_Nation_of_Tomorrow
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Greet_the_People }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 17
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_model_cities
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Build_Nation_of_Tomorrow }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 15
+		y = 10
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_modernity_and_ruralism
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_model_cities }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 15
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Reinvigorate_the_South
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Build_Nation_of_Tomorrow }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 17
+		y = 10
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Expert_management
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Reinvigorate_the_South }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 17
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Corporate_Syndicalism
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_modernity_and_ruralism }
+		prerequisite = { focus = WAL_Expert_management }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 16
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Formulate_Cultural_Synthesis
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Greet_the_People }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 21
+		y = 9
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Beyond_Petty_Nationalism
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Formulate_Cultural_Synthesis }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 21
+		y = 10
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Peoples_Panopticon
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Beyond_Petty_Nationalism }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 21
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Unity_of_Thought
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Formulate_Cultural_Synthesis }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 23
+		y = 10
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Cult_of_Masculinity
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Unity_of_Thought }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 23
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Cement_Cultural_Revolution
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Cult_of_Masculinity }
+		prerequisite = { focus = WAL_Peoples_Panopticon }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 22
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Action_Replay
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Cement_Cultural_Revolution }
+		prerequisite = { focus = WAL_Kindling_on_the_Flame }
+		prerequisite = { focus = WAL_Corporate_Syndicalism }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 13
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+	
+	focus = {
+		id = WAL_To_Live_and_March_On
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Action_Replay }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_The_generation_of_martyrs
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Action_Replay }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 21
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_A_Maximalist_Pheonix
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_Action_Replay }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 17
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+	focus = {
+		id = WAL_Tot_Charter_Avenged_Forevermore
+		icon = GFX_HUN_total_recovery
+		
+		prerequisite = { focus = WAL_A_Maximalist_Pheonix }
+		prerequisite = { focus = WAL_The_generation_of_martyrs }
+		prerequisite = { focus = WAL_To_Live_and_March_On }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 19
+		y = 15
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+
+
+
+	
+	focus = {
+
+		id = WAL_place_in_the_world
+		icon = GFX_BBR_internationale_struggle
+		
+		prerequisite = { focus = WAL_power_in_a_union focus = WAL_what_could_have_been focus = WAL_new_republic }
+		available = { is_subject = no }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 11
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 10
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_place_in_the_world"
+			country_event = wales.7
+		}
+	}
+	
+	focus = {
+
+		id = WAL_celtic_brothers
+		icon = GFX_goal_IRE_gaelic_socialism
+		available = { 
+			SCT = { has_socialist_government = yes }
+			IRE = { has_socialist_government = yes }
+			has_country_flag = WAL_celtic_int
+		}
+		bypass = { 
+			SCT = { has_socialist_government = yes }
+			IRE = { has_socialist_government = yes }
+			has_country_flag = WAL_celtic_int
+		}
+		prerequisite = { focus = WAL_place_in_the_world }
+		mutually_exclusive = { focus = WAL_syndie_neutrality focus = WAL_internationale }
+		relative_position_id = WAL_coup_defeated
+
+		x = -3
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_celtic_brothers"
+			custom_effect_tooltip = WAL_allign_with_brothers
+		}
+	}
+	
+	focus = {
+
+		id = WAL_syndie_neutrality
+		icon = GFX_goal_NEE_armed_free_neutrality
+		prerequisite = { focus = WAL_place_in_the_world }
+		available = { has_country_flag = WAL_neutral_int }
+		bypass = { has_country_flag = WAL_neutral_int }
+		mutually_exclusive = { focus = WAL_celtic_brothers focus = WAL_internationale }
+		relative_position_id = WAL_coup_defeated
+		
+		x = 0
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_syndie_neutrality"
+			custom_effect_tooltip = WAL_world_stage_neutrality
+		}
+	}
+	
+	focus = {
+		id = WAL_internationale
+		icon = GFX_BBR_internationale_collaboration
+		prerequisite = { focus = WAL_place_in_the_world }
+		available = { has_country_flag = WAL_french }
+		bypass = { has_country_flag = WAL_french }
+		mutually_exclusive = { focus = WAL_celtic_brothers focus = WAL_syndie_neutrality }
+		relative_position_id = WAL_coup_defeated
+
+		x = 3
+		y = 12
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_internationale"
+			custom_effect_tooltip = WAL_internationale_member
+		}
+	}
+	
+	focus = {
+
+		id = WAL_joint_exercises
+		icon = GFX_HUN_want_to_live_forever
+		
+		prerequisite = { focus = WAL_celtic_brothers }
+		relative_position_id = WAL_coup_defeated
+
+		x = -4
+		y = 13
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 3
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_joint_exercises"
+			add_command_power = 50
+			army_experience = 50
+		}
+	}
+	
+	focus = {
+
+		id = WAL_economic_integration
+		icon = GFX_goal_SKM_Talks_With_Internationale_alt
+		
+		prerequisite = { focus = WAL_celtic_brothers }
+		relative_position_id = WAL_coup_defeated
+
+		x = -2
+		y = 13
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 3
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_economic_integration"
+			122 = { add_extra_state_shared_building_slots = 1 }
+			122 = { add_building_construction = { type =industrial_complex level = 1 instant_build = yes } }
+		}
+	}
+	
+	focus = {
+
+		id = WAL_celtic_tuc
+		icon = GFX_goal_KIV_congolese_tuc
+		
+		prerequisite = { focus = WAL_joint_exercises }
+		prerequisite = { focus = WAL_economic_integration }
+		relative_position_id = WAL_coup_defeated
+
+		x = -3
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_celtic_tuc"
+			SCT = {
+				add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.05
+				}
+				add_popularity = {
+					ideology = syndicalist
+					popularity = 0.05
+				}
+				add_popularity = {
+					ideology = totalist
+					popularity = 0.05
+				}
+			}
+			IRE = {
+				add_popularity = {
+				ideology = radical_socialist
+				popularity = 0.05
+				}
+				add_popularity = {
+					ideology = syndicalist
+					popularity = 0.05
+				}
+				add_popularity = {
+					ideology = totalist
+					popularity = 0.05
+				}
+			}
+		}
+	}
+	
+	focus = {
+		id = WAL_peaceful_coexistence
+		icon = GFX_goal_GUA_Peaceful_Revolution
+		
+		prerequisite = { focus = WAL_syndie_neutrality }
+		relative_position_id = WAL_coup_defeated
+
+		x = 0
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_peaceful_coexistence"
+			add_political_power = 100
+		}
+	}
+	
+	focus = {
+
+		id = WAL_international_volunteers
+		icon = GFX_goal_ALB_People_Army_alt
+		
+		prerequisite = { focus = WAL_internationale }
+		relative_position_id = WAL_coup_defeated
+
+		x = 4
+		y = 13
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 3
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_international_volunteers"
+			add_manpower = 2000
+		}
+	}
+	
+	focus = {
+
+		id = WAL_argie_welsh
+		icon = GFX_goal_ARG_FOP_debacle
+		
+		prerequisite = { focus = WAL_internationale }
+		relative_position_id = WAL_coup_defeated
+
+		x = 2
+		y = 13
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 3
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_argie_welsh"
+			add_opinion_modifier = {
+				target = FOP
+				modifier = FOP_patagonian_welsh
+			}
+		}
+	}
+	
+	focus = {
+
+		id = WAL_shining_example
+		icon = GFX_goal_FRA_syndicalistmilitarism
+		
+		prerequisite = { focus = WAL_international_volunteers focus = WAL_argie_welsh }
+		relative_position_id = WAL_coup_defeated
+
+		x = 3
+		y = 14
+		cost = 5
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_shining_example"
+			add_political_power = 200
+		}
+	}
+	
+	################
+	#Uprising Stuff#
+	################
+	
+	focus = {
+
+		id = WAL_united_front
+		icon = GFX_focus_WLA_united_front
+		available = { 
+			has_country_flag = rebellion_start
+			is_subject = no
+		}
+		bypass = { 
+			has_country_flag = WAL_rebellion_over
+		}
+		x = 14
+		y = -1
+		cost = 0
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_united_front"
+			custom_effect_tooltip = WAL_hasty_deal
+		}
+	}
+	
+	focus = {
+
+		id = WAL_begin_negotiations
+		icon = GFX_RUS_Transitional_Council
+		available = { has_country_flag = WAL_rebellion_over }
+		prerequisite = { focus = WAL_united_front }
+		relative_position_id = WAL_united_front 
+		ai_will_do = {
+			factor = 1000
+		}
+		
+
+		x = 0
+		y = 1
+		cost = 2
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_begin_negotiations"
+			country_event = wales.2
+		}
+	}
+	
+	focus = {
+
+		id = WAL_negotiations_succeed
+		icon = GFX_goal_generic_deal
+		available = {
+			always = no
+		}
+		prerequisite = { focus = WAL_begin_negotiations }
+		mutually_exclusive = { focus = WAL_negotiations_fail }
+		relative_position_id = WAL_united_front
+		
+		x = -1
+		y = 2
+		cost = 0
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_negotiations_succeed"
+			add_political_power = 100
+			set_country_flag = WAL_things_are_pretty_great
+		}
+	}
+	
+	focus = {
+
+		id = WAL_negotiations_fail
+		icon = GFX_goal_ALB_Reaction_Fire
+		available = {
+			always = no
+		}
+		prerequisite = { focus = WAL_begin_negotiations }
+		mutually_exclusive = { focus = WAL_negotiations_succeed }
+		relative_position_id = WAL_united_front
+		
+		x = 1
+		y = 2
+		cost = 0
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_negotiations_fail"
+			add_political_power = -100
+			set_country_flag = WAL_we_are_fucked
+		}
+	}
+	
+	focus = {
+
+		id = WAL_unite_militias
+		icon = GFX_goal_integrate_the_militia
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_united_front }
+		relative_position_id = WAL_united_front
+		
+		x = -2
+		y = 1
+		cost = 1
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_unite_militias"
+			custom_effect_tooltip = WAL_reinforcements_arrive
+			hidden_effect = {
+				load_oob = WAL_united_front_militia
+			}
+		}
+	}
+	
+	focus = {
+
+		id = WAL_defense_army
+		icon = GFX_goal_CRO_defense_powerhouse
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_unite_militias }
+		relative_position_id = WAL_united_front
+		
+		x = -3
+		y = 2
+		cost = 1
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_defense_army"
+			add_command_power = 150
+			army_experience = 100
+		}
+	}
+	
+	focus = {
+
+		id = WAL_fortify_the_border
+		icon = GFX_TRM_Secure_Borders
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_united_front }
+		relative_position_id = WAL_united_front
+		
+		x = 2
+		y = 1
+		cost = 1
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_fortify_the_border"
+			122 = {
+				add_building_construction = {
+					type = bunker
+					province = {
+						all_provinces = yes
+						limit_to_border = yes
+					}
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+	
+	focus = {
+
+		id = WAL_emergency_recruitment
+		icon = GFX_goal_COR_Encourage_Recruits
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_fortify_the_border }
+		relative_position_id = WAL_united_front
+		
+		x = 3
+		y = 2
+		cost = 1
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_emergency_recruitment"
+			increase_conscription = yes
+		}
+	}
+	
+	focus = {
+
+		id = WAL_to_the_battlefield
+		icon = GFX_goal_NFA_military_supremacy
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_defense_army focus = WAL_emergency_recruitment }
+		relative_position_id = WAL_united_front
+		
+		x = -2
+		y = 3
+		cost = 1
+		
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_to_the_battlefield"
+			remove_ideas = WAL_disunited_command
+		}
+	}
+	
+	focus = {
+
+		id = WAL_more_guns
+		icon = GFX_goal_NFA_subsidize_guns
+		available = { 
+			has_country_flag = rebellion_start
+		}
+		prerequisite = { focus = WAL_defense_army focus = WAL_emergency_recruitment }
+		relative_position_id = WAL_begin_negotiations
+		
+		x = 2
+		y = 2
+		cost = 1
+
+		available_if_capitulated = yes
+		
+		ai_will_do = {
+			factor = 100
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_more_guns"
+			122 = {
+				if = {
+					limit = { is_owned_and_controlled_by = WAL }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+				if = {
+					limit = { is_owned_and_controlled_by = WAL }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = {
+						type = arms_factory
+						level = 1
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	##################
+	#Dechrau Democrataid#
+	##################
+	
+	focus = {
+		id = WAL_toriad_wawr
+		icon = GFX_goal_WAL_free_republic
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		relative_position_id = WAL_negotiations_succeed
+		cost = 1
+
+		x = -9
+		y = 1
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 5
+		}
+		
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_toriad_wawr"
+			add_popularity = { ideology = social_conservative popularity = 0.05 }
+			add_popularity = { ideology = market_liberal popularity = 0.05 }
+			add_popularity = { ideology = social_liberal popularity = 0.05 }
+			add_popularity = { ideology = social_democrat popularity = 0.05 }
+		}
+	
+	}
+
+	focus = {
+		id = WAL_Fate_of_Unions
+		icon = GFX_goal_MEX_Enshrine_Rights_Workers_Laborers
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_toriad_wawr }
+		relative_position_id = WAL_toriad_wawr
+
+		x = 2
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_Fate_of_Unions"
+		}
+	}
+
+	focus = {
+		id = WAL_dismantle_militia
+		icon = GFX_goal_COR_Enact_Universal_Disarmament
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_toriad_wawr }
+		relative_position_id = WAL_Fate_of_Unions
+
+		x = -2
+		y = 0
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_dismantle_militia"
+		}
+	}
+
+		focus = {
+		id = WAL_cost_freedom
+		icon = GFX_goal_generic_paperwork
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_toriad_wawr }
+		relative_position_id = WAL_dismantle_militia
+
+		x = -2
+		y = 0
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_cost_freedom"
+		}
+	}
+
+	focus = {
+		id = WAL_country_today
+		icon = GFX_focus_flag_wales
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_Fate_of_Unions }
+		relative_position_id = WAL_Fate_of_Unions
+
+		x = -1
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+	completion_reward = {
+    log = "[GetDateText]: [Root.GetName]: Focus WAL_country_today"
+    country_event = {
+        id = wales.9
+    }
+}
+	}
+
+			focus = {
+		id = WAL_prepare_for_democracy
+		icon = GFX_goal_NIC_Stable_Democracy
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_cost_freedom }
+		relative_position_id = WAL_cost_freedom
+
+		x = 1
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_prepare_for_democracy"
+		}
+	}
+
+					focus = {
+		id = WAL_final_constitution
+		icon = GFX_goal_NFA_A_New_Constitution
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_country_today
+						 focus = WAL_prepare_for_democracy 
+						focus = WAL_dismantle_militia }
+		relative_position_id = WAL_cost_freedom
+
+		x = 2
+		y = 2
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 3
+		}
+
+		completion_reward = {
+			log = "[GetDateText]: [Root.GetName]: Focus WAL_prepare_for_democracy"
+		}
+	}
+	
+	focus = {
+		id = WAL_senedd_election
+		icon = GFX_goal_NFL_restore_democracy
+		available = { has_country_flag = WAL_things_are_pretty_great }
+		prerequisite = { focus = WAL_final_constitution }
+		relative_position_id = WAL_final_constitution
+		completion_reward = {
+
+		WAL = { country_event = wales.20 }
+		}
+		x = 0
+		y = 1
+		cost = 5
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+focus = {
+		id = WAL_Labour_Victory
+		icon = GFX_goal_WAL_labour_victory
+		relative_position_id = WAL_senedd_election
+		x = -5
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+			
+		available = {
+			has_government = social_democrat
+		}
+		bypass = {
+			has_government = social_democrat
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = { set_country_flag = labour_victory
+		}
+	}
+
+focus = {
+		id = WAL_Plaid_Victory
+		icon = GFX_goal_WAL_plaid_victory
+		relative_position_id = WAL_senedd_election
+		x = 1
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+			
+		available = {
+			has_government = social_democrat
+        has_country_leader = { 
+   	 	ruling_only = yes
+    	name = "Gwynfor Evans" 
+}		set_country_flag = plaid_democratic
+		}
+		bypass = {
+			has_government = social_democrat
+		has_country_leader = { 
+   	 	ruling_only = yes
+    	name = "Gwynfor Evans" 
+}
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+			}
+		}
+	
+focus = {
+		id = WAL_Liberal_Victory
+		icon = GFX_goal_WAL_libtard_victory
+		relative_position_id = WAL_senedd_election
+		x = -11
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+		available = {
+			has_government = market_liberal
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+		set_country_flag = liberal_victory
+		custom_effect_tooltip = unlock_focuses
+		}
+	}
+
+	focus = {
+		id = WAL_conservative_victory
+		icon = GFX_goal_WAL_conservative_victory
+		relative_position_id = WAL_UCF_Victory
+		x = -6
+		y = 0
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+		available = {
+			has_government = social_conservative
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+		set_country_flag = tory_victory
+		custom_effect_tooltip = unlock_focuses
+		}
+	}
+
+	focus = {
+		id = WAL_UCF_Victory
+		icon = GFX_goal_WAL_UCF
+		relative_position_id = WAL_senedd_election
+		x = -17
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+		available = {
+			has_government = market_liberal
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+		set_country_flag = ucf_victory
+		custom_effect_tooltip = unlock_focuses
+		}
+	}
+
+	focus = {
+		id = WAL_Plaid_Cenedlaethol_Victory
+		icon = GFX_goal_WAL_cenedlaethol_victory
+		relative_position_id = WAL_senedd_election
+		x = 7
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+		available = {
+			has_government = social_conservative
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = { set_country_flag = pcc_democratic 
+		custom_effect_tooltip = unlock_focuses
+		}
+	}
+
+focus = {
+		id = WAL_Plaid_werin_victory
+		icon = GFX_goal_WAL_plaid_werin_victory
+		relative_position_id = WAL_senedd_election
+		x = 13
+		y = 1
+		cost = 0
+		prerequisite = {
+			focus = WAL_senedd_election
+		}
+		available = {
+			has_government = radical_socialist
+		}
+		ai_will_do = {
+			factor = 100
+		}
+		completion_reward = {
+		set_country_flag = y_glais_democratic
+		custom_effect_tooltip = unlock_focuses
+		}
+	}
+
+##PW DEMOCRATAID
+
+focus = {
+
+	id = WAL_Capel_Socialism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_werin_victory
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Paint_Nationalism_Red
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_werin_victory
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Hambon_Socialism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_werin_victory
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Heard_Valley_Socialists
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = { focus = WAL_Hambon_Socialism }
+
+	prerequisite = { focus = WAL_Capel_Socialism }
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Welsh_Cultural_Renaissance
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = { focus = WAL_Paint_Nationalism_Red }
+
+	prerequisite = { focus = WAL_Capel_Socialism }
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Nationalise_industry_yglais
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Welsh_Cultural_Renaissance
+
+			focus = WAL_Heard_Valley_Socialists
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Heard_Valley_Socialists
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Entrentch_Christian_Humanitarianism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Welsh_Cultural_Renaissance
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Heard_Valley_Socialists
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+}
+
+
+
+focus = {
+
+	id = WAL_Compromised_internationalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Welsh_Cultural_Renaissance
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Heard_Valley_Socialists
+
+		}
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Party_of_Reform
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	mutually_exclusive = { focus = WAL_Revolution_ballot_box }
+
+	x = 1
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Entrentch_Christian_Humanitarianism
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Nationalise_industry_yglais
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Compromised_internationalism
+
+		}
+
+
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Revolution_ballot_box
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_werin_victory
+
+	mutually_exclusive = { focus = WAL_Party_of_Reform }
+
+	x = -1
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Entrentch_Christian_Humanitarianism
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Nationalise_industry_yglais
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Compromised_internationalism
+
+		}
+
+
+
+	available = {has_government = radical_socialist
+
+				has_country_flag = y_glais_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+##PCC DEMOCRATAID
+
+focus = {
+
+	id = WAL_War_on_Materialism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Cenedlaethol_Victory
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Legacy_of_Llyn
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Cenedlaethol_Victory
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Shield_Monoglots
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Cenedlaethol_Victory
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_The_Linguists_Revolution
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Shield_Monoglots
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Legacy_of_Llyn
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_War_on_Materialism
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Christ_and_Nation
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Shield_Monoglots
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Legacy_of_Llyn
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_War_on_Materialism
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Build_Distributist_Economy
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Linguists_Revolution
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Christ_and_Nation
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Preserve_Ruralism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Linguists_Revolution
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Christ_and_Nation
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Shine_a_Light_on_Past
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Linguists_Revolution
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Christ_and_Nation
+
+		}
+
+	available = {has_government = social_conservative
+
+				 has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+
+
+focus = {
+
+	id = WAL_Towards_the_Community_of_Communities
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Cenedlaethol_Victory
+
+	x = 0
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Shine_a_Light_on_Past
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Preserve_Ruralism
+
+		}
+
+	prerequisite = {
+
+			focus = WAL_Build_Distributist_Economy
+
+		}
+
+	available = {has_government = social_conservative
+
+				has_country_flag = pcc_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+
+
+}
+
+
+
+
+
+##Plaid Democrataid
+
+focus = {
+
+	id = WAL_Patriotic_Progressivism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Welsh_Valley_Authority
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Befriend_Unions
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Plaid_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Enccourage_Mechanisation
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Befriend_Unions
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Patriotic_Progressivism
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Welsh_Valley_Authority
+
+		}
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Preserve_Rural_Lifestyle
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Befriend_Unions
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Patriotic_Progressivism
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Welsh_Valley_Authority
+
+		}
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Hollti_Blew
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Enccourage_Mechanisation
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Preserve_Rural_Lifestyle
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Positive_Billingualism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Enccourage_Mechanisation
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Preserve_Rural_Lifestyle
+
+		}
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Internationalist_Spirit
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Enccourage_Mechanisation
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Preserve_Rural_Lifestyle
+
+		}
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_The_Next_Stage_of_Welsh_nationalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Plaid_Victory
+
+	x = 0
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Hollti_Blew
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Positive_Billingualism
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Internationalist_Spirit
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = plaid_democratic}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+##Plaid Llafur
+
+focus = {
+
+	id = WAL_The_Ressurection_of_Parlimentary_Socialism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Labour_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Recconcile_Sensible_Unions
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Labour_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Create_Welsh_Welfare
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Labour_Victory
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Clear_Red_Water
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Ressurection_of_Parlimentary_Socialism
+		}
+
+	prerequisite = { focus = WAL_Recconcile_Sensible_Unions }
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	mutually_exclusive = { focus = WAL_Preserve_Labour_tradition }
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Preserve_Labour_tradition
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Create_Welsh_Welfare
+		}
+	prerequisite = { focus = WAL_The_Ressurection_of_Parlimentary_Socialism }
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	mutually_exclusive = { focus = WAL_Clear_Red_Water }
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Undermine_the_radicals
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Ressurection_of_Parlimentary_Socialism
+
+		}
+
+
+	prerequisite = {
+
+			focus = WAL_Clear_Red_Water
+			focus = WAL_Preserve_Labour_tradition
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Patriotic_Labourism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Clear_Red_Water
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_All_Wales_Unit
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -3
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Patriotic_Labourism
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Forge_New_Tradition
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -1
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Patriotic_Labourism
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Red_Welsh_Way
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = -2
+
+	y = 5
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_All_Wales_Unit
+
+		}
+	prerequisite = { focus = WAL_Forge_New_Tradition }
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_In_Hardies_Footsteps
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Preserve_Labour_tradition
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Strong_Economic_Hand
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 1
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_In_Hardies_Footsteps
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Keep_party_devolved
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 3
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_In_Hardies_Footsteps
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Socialism_and_Liberty_Preserved
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 2
+
+	y = 5
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Strong_Economic_Hand
+
+		}
+
+		prerequisite = {
+
+			focus = WAL_Keep_party_devolved
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_Beyond_Syndicalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 0
+
+	y = 5
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Undermine_the_radicals
+
+		}
+
+
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+focus = {
+
+	id = WAL_The_Titan_of_Welsh_Politics_Forevermore
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Labour_Victory
+
+	x = 0
+
+	y = 6
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_The_Ressurection_of_Parlimentary_Socialism
+
+		}
+
+
+	prerequisite = {
+
+			focus = WAL_Red_Welsh_Way
+
+		}
+	prerequisite = {
+
+			focus = WAL_Socialism_and_Liberty_Preserved
+
+		}
+
+	available = {has_government = social_democrat
+
+				has_country_flag = labour_victory}
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+
+	
+
+}
+
+##Plaid Rhyddfrydol
+
+focus = {
+
+	id = WAL_Deconstruct_socialism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Liberal_Victory
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Reconstruct_the_Tent
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Liberal_Victory
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+focus = {
+
+	id = WAL_Progress_without_the_Boot
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Liberal_Victory
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Welsh_Constitutionalist_party
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Reconstruct_the_Tent
+
+		}
+	prerequisite = {
+
+			focus = WAL_Deconstruct_socialism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Progress_without_the_Boot
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Wales_for_the_Individual
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Reconstruct_the_Tent
+
+		}
+	prerequisite = {
+
+			focus = WAL_Deconstruct_socialism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Progress_without_the_Boot
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Educational_renewal
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Wales_for_the_Individual
+		}
+	prerequisite = {
+
+			focus = WAL_Welsh_Constitutionalist_party
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Decenteralise_governance
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Wales_for_the_Individual
+		}
+	prerequisite = {
+
+			focus = WAL_Welsh_Constitutionalist_party
+
+		}
+
+available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Open_economy
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Wales_for_the_Individual
+		}
+	prerequisite = {
+
+			focus = WAL_Welsh_Constitutionalist_party
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_A_tradition_born_again
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_Liberal_Victory
+
+	x = 0
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Educational_renewal
+		}
+	prerequisite = {
+
+			focus = WAL_Decenteralise_governance
+
+		}
+		prerequisite = {
+
+			focus = WAL_Open_economy
+
+		}
+
+	available = { has_government = market_liberal
+				has_country_flag = liberal_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+##Undeb Cymru Ffydd
+focus = {
+
+	id = WAL_Great_Progressive_project
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_UCF_Victory
+
+		}
+
+available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+
+focus = {
+
+	id = WAL_Trim_the_fat_of_nationalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_UCF_Victory
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Liberate_the_Cymraes
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_UCF_Victory
+
+		}
+
+available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_State_as_a_mediator
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Trim_the_fat_of_nationalism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Great_Progressive_project
+
+		}
+		prerequisite = {
+
+			focus = WAL_Liberate_the_Cymraes
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Usher_in_cultural_golden_age
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Trim_the_fat_of_nationalism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Great_Progressive_project
+
+		}
+		prerequisite = {
+
+			focus = WAL_Liberate_the_Cymraes
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Shape_a_Progressive_block
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Usher_in_cultural_golden_age
+
+		}
+		prerequisite = {
+
+			focus = WAL_State_as_a_mediator
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Interventionism_Preserving_Individualism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Usher_in_cultural_golden_age
+
+		}
+		prerequisite = {
+
+			focus = WAL_State_as_a_mediator
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Democracy_for_All
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Usher_in_cultural_golden_age
+
+		}
+		prerequisite = {
+
+			focus = WAL_State_as_a_mediator
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_A_Tale_of_Two_Lloyd-Georges
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_UCF_Victory
+
+	x = 0
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Shape_a_Progressive_block
+
+		}
+		prerequisite = {
+
+			focus = WAL_Interventionism_Preserving_Individualism
+
+		}
+			prerequisite = {
+
+			focus = WAL_Democracy_for_All
+
+		}
+
+	available = { has_government = social_liberal
+				has_country_flag = ucf_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+#Toriaid
+focus = {
+
+	id = WAL_Restore_righteous_Constitutionalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 0
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_conservative_victory
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_A_question_of_Identity
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = -2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_conservative_victory
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Crush_Syndicalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 2
+
+	y = 1
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_conservative_victory
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Social_Stability
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = -1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_A_question_of_Identity
+
+		}
+		prerequisite = {
+
+			focus = WAL_Restore_righteous_Constitutionalism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Crush_Syndicalism
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Look_above_petty_Nationalism
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 1
+
+	y = 2
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_A_question_of_Identity
+
+		}
+		prerequisite = {
+
+			focus = WAL_Restore_righteous_Constitutionalism
+
+		}
+		prerequisite = {
+
+			focus = WAL_Crush_Syndicalism
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_On_Party_Organisation
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = -2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Social_Stability
+
+		}
+		prerequisite = {
+
+			focus = WAL_Look_above_petty_Nationalism
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Paternal_economics
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 0
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Social_Stability
+
+		}
+		prerequisite = {
+
+			focus = WAL_Look_above_petty_Nationalism
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_Sensible_Linguistic_Policy
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 2
+
+	y = 3
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Social_Stability
+
+		}
+		prerequisite = {
+
+			focus = WAL_Look_above_petty_Nationalism
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+focus = {
+
+	id = WAL_The_Dark_Horse_Lightens
+
+	icon = GFX_goal_WAL_generic
+
+	relative_position_id = WAL_conservative_victory
+
+	x = 0
+
+	y = 4
+
+	cost = 0
+
+	prerequisite = {
+
+			focus = WAL_Paternal_economics
+
+		}
+		prerequisite = {
+
+			focus = WAL_On_Party_Organisation
+
+		}
+			prerequisite = {
+
+			focus = WAL_Sensible_Linguistic_Policy
+
+		}
+
+available = { has_government = social_conservative
+				has_country_flag = tory_victory }
+
+	ai_will_do = {
+
+			factor = 100
+
+		}
+
+	completion_reward = {
+
+	}
+}
+
+}

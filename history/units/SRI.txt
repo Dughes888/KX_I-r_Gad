@@ -1,0 +1,246 @@
+﻿division_template = {
+	name = "Divisione Garibaldi"
+	division_names_group = SRI_INF_01
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 2 y = 0 }
+		infantry = { x = 2 y = 1 }
+		infantry = { x = 2 y = 2 }
+	}
+}
+division_template = {
+	name = "Guardia Rossa"
+	division_names_group = SRI_GAR_01
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 0 y = 2 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 1 y = 2 }
+		militia = { x = 2 y = 0 }
+		militia = { x = 2 y = 1 }
+		militia = { x = 2 y = 2 }
+	}
+}
+division_template = {
+	name = "Divisione Autotrasportabile"
+	division_names_group = SRI_MOT_01
+	regiments = {
+		motorized = { x = 0 y = 0 }
+		motorized = { x = 0 y = 1 }
+		motorized = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Divisione Corazzata"
+	division_names_group = SRI_ARM_01
+	regiments = {
+		light_armor = { x = 0 y = 0 }
+		light_armor = { x = 0 y = 1 }
+		light_armor = { x = 0 y = 2 }
+		motorized = { x = 1 y = 0 }
+		motorized = { x = 1 y = 1 }
+		motorized = { x = 1 y = 2 }
+	}
+}
+division_template = {
+	name = "Divisione Alpina"
+	division_names_group = ITA_MTN_01
+	role = mountaineer
+	regiments = {
+		mountaineers = { x = 0 y = 0 }
+		mountaineers = { x = 0 y = 1 }
+		mountaineers = { x = 0 y = 2 }
+		mountaineers = { x = 1 y = 0 }
+		mountaineers = { x = 1 y = 1 }
+		mountaineers = { x = 1 y = 2 }
+	}
+	support = {
+		engineer = { x = 0 y = 0 }
+		artillery = { x = 0 y = 1 }
+	}
+	priority = 2
+}
+
+units = {
+### Red Guard Militia Units ###
+	division = {# Brigate del popolo
+		name = "Brigate del popolo"
+		location = 6780
+		division_template = "Guardia Rossa"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# Italia Pianura Brigata
+		name = "Italia Pianura Brigata"
+		location = 6780
+		division_template = "Guardia Rossa"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# Piave Brigata
+		name = "Piave Brigata"
+		location = 6790
+		division_template = "Guardia Rossa"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# 'Genoa' Brigata
+		name = "'Genoa' Brigata"
+		location = 6788
+		division_template = "Guardia Rossa"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# 'Parma' Brigata
+		name = "Brigate Mazzini"
+		location = 6790
+		division_template = "Guardia Rossa"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+### Proletaria Brigata
+	division = {# 1st Brigata Garibaldi 'Romagna'
+		#name = "1st Brigata Garibaldi 'Romagna'"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 1
+		}
+		location = 9907
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# 2nd Brigata Garibaldi 'Luigi Clerici'
+		#name = "2nd Brigata Garibaldi 'Luigi Clerici'"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 2
+		}
+		location = 9907
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# Brigate Fiamme Verdi
+		#name = "Brigate Fiamme Verdi"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 6
+		}
+		location = 9907
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# "Red Star" Brigata
+		#name = "'Stella Rossa' Brigata"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 7
+		}
+		location = 6780
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# Justice and Freedom Brigata
+		#name = "Justice and Freedom Brigata"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 8
+		}
+		location = 6780
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# 'Parma' Brigata
+		#name = "'Parma' Brigata"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 9
+		}
+		location = 6780
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	division = {# 'Bologna' Brigata
+		#name = "'Bologna' Brigata"
+		division_name = {
+			is_name_ordered = yes
+			name_order = 10
+		}
+		location = 6606
+		division_template = "Divisione Garibaldi"
+		start_experience_factor = 0.1
+		start_equipment_factor = 1.0
+	}
+	# Armor Division
+	division = {
+		location = 6606
+		division_template = "Divisione Corazzata"
+		start_experience_factor = 0.3
+	}
+	# Alpine Division
+	division = {
+		location = 6780
+		division_template = "Divisione Alpina"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+	division = {
+		location = 6780
+		division_template = "Divisione Alpina"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.9
+	}
+
+}
+
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = infantry_equipment_1
+		}
+		requested_factories = 2
+		progress = 0.82
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = artillery_equipment_1
+		}
+		requested_factories = 2
+		progress = 0.83
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = support_equipment_1
+		}
+		requested_factories = 1
+		progress = 0.44
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = ship_hull_heavy_1
+			creator = "SRI"
+			version_name = "Italia Class"
+		}
+		requested_factories = 4
+		progress = 0.65
+		amount = 2
+	}
+}

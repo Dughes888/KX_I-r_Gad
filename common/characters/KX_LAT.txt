@@ -1,0 +1,34 @@
+characters = {
+
+	LAT_Karlis_Irbitis = {
+		name = LAT_Karlis_Irbitis
+		portraits = {
+			army = {
+				large = GFX_Portrait_LAT_Karlis_Irbitis_Scientist
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+
+	LAT_Valerian_Abakovsky = {
+		name = LAT_Valerian_Abakovsky
+		portraits = {
+			army = {
+				large = GFX_Portrait_LAT_Valerian_Abakovsky_Scientist
+			}
+		}
+
+		scientist = {
+			traits = { }
+			skills = {
+				specialization_land = 2
+			}
+		}
+	}
+}

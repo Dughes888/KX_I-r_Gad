@@ -1,0 +1,1638 @@
+﻿###########################
+# Prewar Events
+###########################
+# By Levi
+###########################
+
+add_namespace = prewar
+
+###########################
+# Switzerland - 1937
+###########################
+
+country_event = { #The 5 year anniversary of the 1932 Geneva Strike SWI
+	id = prewar.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.1" }
+	title = prewar.1.t
+	desc = prewar.1.d
+	picture = GFX_report_event_SWI_strikes
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	trigger = {
+		controls_state = 760
+		is_subject = no
+		NOT = {
+			has_socialist_government = yes
+			has_completed_focus = SWI_peace_at_last
+		}
+		FRA = {
+			exists = yes
+			has_socialist_government = yes
+		}
+	}
+
+	option = {
+		name = prewar.1.a
+
+		add_political_power = -20
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_SWI_1
+		}
+		FRA = {
+			country_event = prewar.2
+		}
+		hidden_effect = {
+			country_event = {
+				id = prewar.3
+				days = 27
+			}
+		}
+	}
+}
+
+country_event = { #The 5 year anniversary of the 1932 Geneva Strike FRA
+	id = prewar.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.2" }
+	title = prewar.1.t
+	desc = prewar.1.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.2.a
+	}
+}
+
+country_event = { #Socialist election victory in the Romandy SWI
+	id = prewar.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.3" }
+	title = prewar.3.t
+	desc = prewar.3.d
+	picture = GFX_report_event_SWI_strikes
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.3.a
+
+		add_stability = -0.06
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_SWI_2
+		}
+		country_event = {
+			id = swiss.166
+			days = 5
+		}
+	}
+}
+country_event = { #Socialist election victory in the Romandy FRA
+	id = prewar.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.4" }
+	title = prewar.4.t
+	desc = prewar.4.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #yes
+		name = prewar.4.a
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_NO_CONCESSION
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_SWI_3
+		}
+		add_political_power = 20
+		SWI = {
+			country_event = {
+				id = prewar.5
+				days = 20
+			}
+		}
+	}
+	option = { #no
+		name = prewar.4.b
+		ai_chance = {
+			factor = 0
+			modifier = {
+				add = 100
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_NO_CONCESSION
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_SWI_3_no
+		}
+		hidden_effect = {
+			SWI = {
+				complete_national_focus = SWI_peace_at_last
+				country_event = {
+					id = swiss.100
+					months = 2
+				}
+			}
+			news_event = {
+				id = worldnews.2
+				days = 1
+			}
+		}
+		add_political_power = -20
+	}
+}
+country_event = { #Syndicalist subversion at work in Romandy !
+	id = prewar.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.5" }
+	title = prewar.5.t
+	desc = prewar.5.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #opress
+		name = prewar.5.a
+		ai_chance = {
+			factor = 35
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_RESIST_FRANCE
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_SWI_4_disband
+		}
+		set_country_flag = SCH_FREOP
+		set_global_flag = can_demand_romandy
+		hidden_effect = {
+			SWI = {
+				country_event = {
+					id = swiss.63
+					days = 5
+				}
+				country_event = {
+					id = swiss.103 # Defuse the crisis if you're slow
+					days = 300
+				}
+			}
+		}
+		add_stability = -0.1
+	}
+	option = { #respect
+		name = prewar.5.b
+		ai_chance = {
+			factor = 65
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_ABANDONED
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_HAUTE_SAVOIE_CONCEDED
+					}
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_SWI_4_respect
+		}
+		add_political_power = -20
+		set_country_flag = SCH_FRERE
+		custom_effect_tooltip = SWI_syndie_advance
+	}
+}
+
+country_event = { #Unrest in Romandy !
+	id = prewar.6
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.6" }
+	title = prewar.6.t
+	desc = prewar.6.d
+	picture = GFX_report_event_SWI_strikes
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SWI
+		has_country_flag = SCH_FREOP
+		is_subject = no
+		NOT = {
+			has_socialist_government = yes
+		}
+		FRA = {
+			exists = yes
+			has_socialist_government = yes
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 5
+	}
+
+	option = {
+		name = prewar.6.a
+
+		add_stability = -0.03
+		add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_SWI_5
+		}
+	}
+}
+
+country_event = { #Geneva and the Swiss French
+	id = prewar.7
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.7" }
+	title = prewar.7.t
+	desc = prewar.7.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #demand
+		name = prewar.7.a
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_NO_CONCESSION
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = FRA_demand_romandy
+		}
+		reverse_add_opinion_modifier = {
+			target = AUS
+			modifier = FRA_demand_romandy
+		}
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_demand_romandy
+		}
+		SWI = {
+			clr_country_flag = SCH_FREOP
+			country_event = {
+				id = prewar.8
+				days = 1
+			}
+		}
+	}
+	option = { #leave
+		name = prewar.7.b
+		ai_chance = {
+			factor = 0
+			modifier = {
+				add = 100
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_NO_CONCESSION
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_romandy_ease
+		}
+		add_political_power = -60
+		SWI = {
+			complete_national_focus = SWI_peace_at_last
+			country_event = {
+				id = swiss.101
+				days = 1
+			}
+		}
+		hidden_effect = {
+			news_event = {
+				id = worldnews.2
+				days = 1
+			}
+			country_event = worldtension.8
+			SWI = {
+				country_event = {
+					id = swiss.100
+					months = 2
+				}
+			}
+		}
+	}
+}
+
+country_event = { # Dissent in the Romandy Province and the French Ultimatum
+	id = prewar.8
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.8" }
+	title = prewar.8.t
+	desc = prewar.8.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #accept
+		name = prewar.8.a
+		ai_chance = {
+			factor = 70
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_ABANDONED
+					}
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = SWI_accept_romandy
+		}
+		reverse_add_opinion_modifier = {
+			target = AUS
+			modifier = SWI_accept_romandy
+		}
+		add_stability = -0.2
+		FRA = {
+			country_event = {
+				id = prewar.15
+				days = 1
+			}
+		}
+	}
+
+	option = { #Seek Foreign Aid
+		name = prewar.8.c
+		ai_chance = {
+			factor = 30
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_HAUTE_SAVOIE_CONCEDED
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_SYNDICALIST
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_TOTALIST
+					}
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = SWI_refuse_romandy
+		}
+		reverse_add_opinion_modifier = {
+			target = ENG
+			modifier = SWI_refuse_romandy
+		}
+		reverse_add_opinion_modifier = {
+			target = AUS
+			modifier = SWI_refuse_romandy_ger
+		}
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = SWI_refuse_romandy_ger
+		}
+		add_political_power = 200
+		country_event = {
+			id = swiss.52
+			days = 1
+		}
+	}
+}
+
+country_event = { #The Commune of France threatens Switzerland!
+	id = prewar.9
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.9" }
+	title = prewar.9.t
+	desc = prewar.9.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { # Help
+		name = prewar.9.a
+		ai_chance = {
+			factor = 35
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_ABANDONED
+					}
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = GER_warning_FRA
+		}
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = GER_warning_SWI
+		}
+		add_political_power = -20
+		give_guarantee = SWI
+		SWI = {
+			country_event = {
+				id = swiss.68
+				days = 1
+			}
+		}
+		FRA = {
+			country_event = {
+				id = prewar.11
+				days = 1
+			}
+		}
+	}
+	option = { # Abandon
+		name = prewar.9.b
+		ai_chance = {
+			factor = 65
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_PEACE
+					}
+				}
+			}
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = SWI_abandon
+		}
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = SWI_abandon_FRA
+		}
+		SWI = {
+			country_event = {
+				id = prewar.10
+				days = 1
+			}
+			set_country_flag = GER_abandon_SWI
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = SWI_failed_once
+					}
+					AUS = {
+						exists = yes
+						has_war = no
+						is_subject = no
+					}
+				}
+				country_event = {
+					id = swiss.59
+					days = 3
+				}
+				set_country_flag = SWI_failed_once
+
+				else = {
+					country_event = {
+						id = swiss.60
+						days = 3
+					}
+				}
+			}
+		}
+		set_country_flag = GER_abandon_SWI
+	}
+}
+
+country_event = { #The German Empire has abandoned us!
+	id = prewar.10
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.10" }
+	title = prewar.10.t
+	desc = prewar.10.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #damn them
+		name = prewar.10.a
+		add_stability = -0.01
+	}
+}
+
+country_event = { #The Germans send an ultimatum!
+	id = prewar.11
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.11" }
+	title = prewar.11.t
+	desc = prewar.11.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #back down
+		name = prewar.11.a
+		ai_chance = {
+			base = 100
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+				}
+			}
+		}
+
+		add_stability = -0.06
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = FRA_SWI_back_down
+		}
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_SWI_back_down
+		}
+		GER = {
+			country_event = {
+				id = prewar.12
+				days = 1
+			}
+		}
+		SWI = {
+			country_event = {
+				id = prewar.14
+				days = 1
+			}
+			hidden_effect = {
+				news_event = {
+					id = worldnews.2
+					days = 1
+				}
+				country_event = worldtension.8
+				SWI = {
+					country_event = {
+						id = swiss.100
+						months = 2
+					}
+				}
+			}
+		}
+	}
+	option = { #ignore ultimatum
+		name = prewar.11.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 100
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+				}
+			}
+		}
+
+		add_stability = 0.06
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = FRA_SWI_ignore_ultimatum
+		}
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = FRA_SWI_ignore_ultimatum
+		}
+		GER = {
+			country_event = {
+				id = prewar.13
+				days = 1
+			}
+		}
+	}
+}
+
+country_event = { #The Commune of France Backs Down!
+	id = prewar.12
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.12" }
+	title = prewar.12.t
+	desc = prewar.12.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.12.a
+		add_political_power = 100
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = SWI_FRA_victory
+		}
+	}
+}
+
+country_event = { #The French Ignore our Ultimatum
+	id = prewar.13
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.13" }
+	title = prewar.13.t
+	desc = prewar.13.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #war
+		name = prewar.13.a
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+		give_guarantee = SWI
+		SWI = {
+			add_to_war = {
+				targeted_alliance = ROOT
+				enemy = FRA
+			}
+			country_event = {
+				id = swiss.66
+				days = 1
+			}
+		}
+		every_country = {
+			limit = {
+				is_in_europe = yes
+				is_ally_with = ROOT
+			}
+			SWI = { give_military_access = PREV }
+			give_military_access = SWI
+		}
+		add_political_power = -20
+		hidden_effect = {
+			news_event = {
+				id = worldnews.121
+				days = 1
+			}
+			country_event = worldtension.8
+		}
+	}
+}
+country_event = { #Commune of France abandons its claims!
+	id = prewar.14
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.14" }
+	title = prewar.14.t
+	desc = prewar.14.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.14.a
+		add_political_power = 200
+		if = {
+			limit = {
+				has_completed_focus = SWI_german_aid
+			}
+			reverse_add_opinion_modifier = {
+				target = GER
+				modifier = SWI_GER_gratitude
+			}
+		}
+		if = {
+			limit = {
+				has_completed_focus = SWI_austrian_assisstance
+			}
+			reverse_add_opinion_modifier = {
+				target = AUS
+				modifier = SWI_GER_gratitude
+			}
+		}
+	}
+}
+country_event = { #The Swiss Federation Accepts
+	id = prewar.15
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.15" }
+	title = prewar.15.t
+	desc = prewar.15.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #Cool
+		name = prewar.15.a
+		ai_chance = {
+			factor = 90
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_SYNDICALIST
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_TOTALIST
+					}
+				}
+			}
+		}
+
+		add_stability = 0.1
+		transfer_state = 943
+		remove_opinion_modifier = {
+			target = SWI
+			modifier = SWI_savoie_occupation
+		}
+		if = {
+			limit = {
+				SWI = { has_completed_focus = SWI_enemies_on_all_sides }
+			}
+			SWI = {
+				remove_ideas = SWI_geneva_memories
+				remove_ideas = SWI_geneva_memories2
+				country_event = {
+					id = swiss.171
+					days = 2
+				}
+			}
+			else = {
+				hidden_effect = {
+					SWI = {
+						complete_national_focus = SWI_peace_at_last
+						country_event = {
+							id = swiss.100
+							months = 2
+						}
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				GER = {
+					NOT = {
+						has_war_with = FRA
+					}
+				}
+			}
+			GER = {
+				country_event = {
+					id = prewar.16
+					days = 7
+				}
+			}
+		}
+		hidden_effect = {
+			load_oob = romandy
+		}
+		custom_effect_tooltip = romandydivs_tt
+		hidden_effect = {
+			news_event = {
+				id = worldnews.2
+				days = 1
+			}
+			country_event = worldtension.8
+		}
+	}
+
+	option = { # How about more
+		name = prewar.15.b
+		ai_chance = {
+			factor = 10
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_HAUTE_SAVOIE_CONCEDED
+				}
+			}
+		}
+		trigger = {
+			SWI = {
+				NOT = { has_completed_focus = SWI_enemies_on_all_sides }
+			}
+		}
+
+		SWI = {
+			country_event = {
+				id = swiss.64
+				days = 1
+			}
+		}
+	}
+}
+country_event = { #The Swiss cave in
+	id = prewar.16
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.16" }
+	title = prewar.16.t
+	desc = prewar.16.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.16.a
+		add_manpower = 15000
+	}
+}
+
+country_event = { #The Swiss Federation Refuses
+	id = prewar.17
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.17" }
+	title = prewar.17.t
+	desc = prewar.17.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #wait
+		name = prewar.17.a
+		ai_chance = {
+			factor = 25
+		}
+
+		add_stability = -0.04
+	}
+	option = { #war
+		name = prewar.17.b
+		ai_chance = {
+			factor = 75
+		}
+
+		add_political_power = 60
+		declare_war_on = {
+			target = SWI
+			type = annex_everything
+		}
+	}
+}
+
+country_event = { #Romandy war ITA
+	id = prewar.18
+	title = prewar.18.t
+	desc = prewar.18.d
+	picture = GFX_report_event_SWI_diplomacy2
+	
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		is_subject = no
+		has_war = no
+		FRA = {
+			has_war_with = SWI
+		}
+		SWI = { 
+			is_in_faction = no 
+			is_subject = no
+		}
+	}
+	
+	mean_time_to_happen = {
+		days = 10
+	}
+	option = { #Join SWI
+		name = prewar.18.a
+		ai_chance = {
+			factor = 25
+		}
+		add_political_power = 50
+		declare_war_on = {
+			target = FRA type = annex_everything
+		}
+		if = {
+			limit = {
+				SWI = {
+					is_in_faction = no
+				}
+			}
+			create_faction_from_template = { 
+				template = faction_template_regional   
+				name = anti_FRA_block
+				icon = GFX_faction_anti_french
+			}			
+
+			add_to_faction = SWI
+		}		
+		add_named_threat = {
+			threat = 2 name = SWI_FRA_war
+		}
+	}
+	option = { #decline
+		name = prewar.18.b
+		ai_chance = {
+			factor = 75
+		}
+		reverse_add_opinion_modifier = {
+			target = SWI modifier = SWI_abandon
+		}
+		add_political_power = -50
+	}
+}
+
+country_event = { #Romandy war GER peace
+	id = prewar.19
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.19" }
+	title = prewar.19.t
+	desc = prewar.19.d
+	picture = GFX_report_event_GER_Haute_Savoie
+
+	fire_only_once = yes
+
+	trigger = {
+		SWI = {
+			has_war_with = FRA
+		}
+		tag = GER
+		has_war = no
+		is_subject = no
+		controls_state = 64
+		controls_state = 28
+		NOT = {
+			has_country_flag = GER_abandon_SWI
+		}
+		NOT = {
+			is_in_faction_with = SWI
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+
+	option = { #help
+		name = prewar.19.a
+		ai_chance = {
+			factor = 0
+		}
+
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+		every_other_country = {
+			limit = {
+				is_in_faction_with = FRA
+			}
+			country_event = swiss.75
+		}
+		SWI = {
+			country_event = swiss.74
+		}
+		AUS = {
+			if = {
+				limit = {
+					has_war_with = FRA
+					has_war_together_with = SWI
+				}
+				country_event = swiss.74
+			}
+		}
+	}
+	option = { #refuse
+		name = prewar.19.b
+		ai_chance = {
+			factor = 100
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = SWI_abandon
+		}
+		add_political_power = -100
+	}
+}
+
+country_event = { #Romandy war GER
+	id = prewar.20
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.20" }
+	title = prewar.19.t
+	desc = prewar.19.d
+	picture = GFX_report_event_GER_Haute_Savoie
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		is_subject = no
+		has_war = yes
+		NOT = {
+			has_war_with = FRA
+			has_country_flag = GER_abandon_SWI
+		}
+		SWI = {
+			has_war_with = FRA
+		}
+		controls_state = 64
+		controls_state = 28
+		NOT = {
+			is_in_faction_with = SWI
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+
+	option = { #help
+		name = prewar.19.a
+		ai_chance = {
+			factor = 0
+		}
+
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+		every_other_country = {
+			limit = {
+				is_in_faction_with = FRA
+			}
+			country_event = swiss.75
+		}
+		SWI = {
+			country_event = swiss.74
+		}
+		AUS = {
+			if = {
+				limit = {
+					has_war_with = FRA
+					has_war_together_with = SWI
+				}
+				country_event = swiss.74
+			}
+		}
+	}
+	option = { #refuse
+		name = prewar.19.b
+		ai_chance = {
+			factor = 100
+		}
+
+		reverse_add_opinion_modifier = {
+			target = SWI
+			modifier = SWI_abandon
+		}
+		add_political_power = -100
+	}
+}
+
+country_event = { #French-speaking Socialists call for union with Commune of France
+	id = prewar.21
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.21" }
+	title = prewar.21.t
+	desc = prewar.21.d
+	picture = GFX_report_event_SWI_strikes
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = SWI
+		has_country_flag = SCH_FRERE
+		controls_state = 760
+		country_exists = FRA
+		NOT = {
+			has_war_with = FRA
+		}
+	}
+
+	mean_time_to_happen = {
+		days = 10
+	}
+
+	option = {
+		name = prewar.21.a
+
+		add_political_power = -40
+		country_event = {
+			id = prewar.22
+			days = 25
+		}
+	}
+}
+
+country_event = { #Socialists are trying to take control over Romandy !
+	id = prewar.22
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.22" }
+	title = prewar.22.t
+	desc = prewar.22.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = { #revolution
+		name = prewar.22.a
+		ai_chance = {
+			factor = 40
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_HAUTE_SAVOIE_CONCEDED
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_SYNDICALIST
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_BEND_TO_FRANCE_TOTALIST
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_PEACE
+					}
+				}
+			}
+		}
+
+		add_stability = -0.2
+		add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_demand_romandy2
+		}
+		add_manpower = -7000
+		country_event = {
+			id = prewar.24
+			days = 1
+		}
+		FRA = {
+			country_event = {
+				id = prewar.23
+				days = 1
+			}
+		}
+		FRA = {
+			transfer_state = 760
+			transfer_state = 943
+			remove_opinion_modifier = {
+				target = SWI
+				modifier = SWI_savoie_occupation
+			}
+		}
+		SWI = {
+			remove_ideas = SWI_geneva_memories
+			remove_ideas = SWI_geneva_memories2
+		}
+	}
+	option = { #crush
+		name = prewar.22.b
+		ai_chance = {
+			factor = 35
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_RESIST_FRANCE
+				}
+			}
+		}
+
+		add_stability = -0.1
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_demand_romandy
+		}
+		FRA = {
+			country_event = {
+				id = prewar.25
+				days = 1
+			}
+		}
+	}
+	option = { # the revolution spreads east
+		name = prewar.22.c
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				OR = {
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_HAUTE_SAVOIE_CONCEDED
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_RESIST_FRANCE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_GERMAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_WAR
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_AUSTRIAN_ALLY_PEACE
+					}
+					has_game_rule = {
+						rule = SWI_savoyard_crisis
+						option = SWI_SAVOYARD_CRISIS_ABANDONED
+					}
+				}
+			}
+		}
+
+		add_stability = -0.2
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = FRA_demand_romandy
+		}
+		FRA = {
+			country_event = {
+				id = swiss.61
+				days = 1
+			}
+		}
+		country_event = {
+			id = swiss.62
+			days = 1
+		}
+	}
+}
+
+country_event = { #Annexation of Romandy !
+	id = prewar.23
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.23" }
+	title = prewar.23.t
+	desc = prewar.23.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.23.a
+		add_political_power = 100
+		hidden_effect = {
+			load_oob = romandy
+		}
+		custom_effect_tooltip = romandydivs_tt
+	}
+}
+
+country_event = { #Commune of France have occupied the Romandy!
+	id = prewar.24
+	title = prewar.24.t
+	desc = prewar.24.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	immediate = {
+		log = "[GetDateText]: [Root.GetName]: event prewar.24"
+		hidden_effect = {
+			complete_national_focus = SWI_enemies_on_all_sides
+		}
+	}
+
+	option = { #bear it
+		name = prewar.24.a
+		ai_chance = {
+			factor = 99
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_RESIST_FRANCE
+				}
+			}
+		}
+
+		add_political_power = -100
+		hidden_effect = {
+			news_event = {
+				id = worldnews.122
+				days = 1
+			}
+			country_event = worldtension.8
+		}
+	}
+	option = { #war
+		name = prewar.24.b
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = SWI_savoyard_crisis
+					option = SWI_SAVOYARD_CRISIS_ABANDONED
+				}
+			}
+		}
+
+		add_political_power = -50
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+		hidden_effect = {
+			news_event = {
+				id = worldnews.121
+				days = 1
+			}
+			country_event = worldtension.8
+		}
+	}
+}
+
+country_event = { #White terror in Switzerland
+	id = prewar.25
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.25" }
+	title = prewar.25.t
+	desc = prewar.25.d
+	picture = GFX_report_event_SWI_strikes
+
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.25.a
+		set_global_flag = can_demand_romandy
+		hidden_effect = {
+			SWI = {
+				country_event = {
+					id = swiss.63
+					days = 5
+				}
+				country_event = {
+					id = swiss.103 # Defuse the crisis if you're slow
+					days = 300
+				}
+			}
+		}
+		custom_effect_tooltip = SWI_white
+	}
+}
+####Bussche-Haddenhausen + Germaine Berton
+
+country_event = { #The Assassination of Hilmar von dem Bussche-Haddenhausen
+	id = prewar.26
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.26" }
+	title = prewar.26.t
+	desc = prewar.26.d
+	picture = GFX_report_event_GER_Hilmar_Bussche_Haddenhausen
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = { 
+		NOT = { has_war_with = FRA } 
+		FRA = { exists = yes }
+	}
+
+	option = {
+		name = prewar.26.a
+		add_manpower = -1
+		add_political_power = -15
+		FRA = {
+			country_event = {
+				id = prewar.27
+				days = 2
+			}
+		}
+	}
+}
+
+country_event = { #The Case of Germaine Berton
+	id = prewar.27
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.27" }
+	title = prewar.27.t
+	desc = prewar.27.d
+	picture = GFX_report_event_GER_Germaine_Berton
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.27.a
+		add_war_support = 0.01
+		hidden_effect = {
+			GER = {
+				country_event = {
+					id = prewar.28
+					days = 3
+				}
+			}
+		}
+	}
+	option = {
+		name = prewar.27.b
+		add_stability = 0.01
+		hidden_effect = {
+			GER = {
+				country_event = {
+					id = prewar.28
+					days = 3
+				}
+			}
+		}
+	}
+}
+
+country_event = { #Silence
+	id = prewar.28
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.28" }
+	title = prewar.28.t
+	desc = prewar.28.d
+	picture = GFX_report_event_GER_Berton_Cartoon
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = prewar.28.a
+		add_war_support = 0.01
+		add_opinion_modifier = { target = FRA modifier = GER_FRA_assassination }
+	}
+}
+
+#################################
+# Armed unrests in Lothringen and subsequent military maneuvers
+#################################
+
+country_event = { #Armed incidents in Lothringen
+	id = prewar.31
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.31" }
+	title = prewar.31.t
+	desc = prewar.31.d
+	picture = GFX_report_event_GER_Alsace_Uprising
+
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = { 
+		NOT = { has_war_with = FRA } 
+		FRA = { exists = yes }
+	}
+
+	option = {
+		name = prewar.31.a
+		add_manpower = -4600
+		add_political_power = -40
+		reverse_add_opinion_modifier = {
+			target = FRA
+			modifier = loth_1
+		}
+		FRA = { country_event = prewar.34 }
+	}
+}
+
+country_event = { #Armed incidents in Lothringen FRA
+	id = prewar.34
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.34" }
+	title = prewar.34.t
+	desc = prewar.34.d
+	picture = GFX_report_event_GER_Alsace_Uprising
+
+	is_triggered_only = yes
+
+	option = { #denounce
+		name = prewar.34.a
+		add_manpower = 14200
+		add_political_power = 20
+		reverse_add_opinion_modifier = {
+			target = GER
+			modifier = loth_3
+		}
+	}
+}
+
+####
+##############################
+#### Alsace-Lorraine
+##############################
+####
+
+country_event = { #Alsace-Lorraine or war!
+	id = prewar.55
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.55" }
+	title = prewar.55.t
+	desc = prewar.55.d
+	picture = GFX_report_event_GER_AL
+
+	is_triggered_only = yes
+
+	option = { #war
+		name = prewar.55.a
+		add_political_power = 100
+		FRA = {
+			country_event = {
+				id = prewar.56
+				days = 1
+			}
+		}
+		hidden_effect = {
+			news_event = {
+				id = worldnews.175
+			}
+		}
+	}
+}
+
+country_event = { #The Germans Refuse
+	id = prewar.56
+	immediate = { log = "[GetDateText]: [Root.GetName]: event prewar.56" }
+	title = prewar.56.t
+	desc = prewar.56.d
+	picture = GFX_report_event_GER_AL
+
+	is_triggered_only = yes
+
+	option = { #war
+		name = prewar.56.a
+		add_manpower = 50000
+		declare_war_on = {
+			target = GER
+			type = annex_everything
+		}
+	}
+}

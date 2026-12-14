@@ -1,0 +1,3095 @@
+SpriteTypes = {
+	SpriteType = {
+		name = "GFX_goal_SPR_Accion_Popular"
+		texturefile = "gfx/interface/goals/SPR_Accion_Popular.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_izquierda_republicana"
+		texturefile = "gfx/interface/goals/SPR_izquierda_republicana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Derecha_Liberal_Republicana"
+		texturefile = "gfx/interface/goals/SPR_Derecha_Liberal_Republicana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_radint"
+		texturefile = "gfx/interface/goals/SPR_radint.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Republicanism"
+		texturefile = "gfx/interface/goals/BAS_Republicanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Irredentism"
+		texturefile = "gfx/interface/goals/BAS_Irredentism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_absolute_monarchy"
+		texturefile = "gfx/interface/goals/SPR_absolute_monarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_dc_wreath"
+		texturefile = "gfx/interface/goals/SPR_dc_wreath.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_francoism"
+		texturefile = "gfx/interface/goals/SPR_francoism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_question_of_monarchy"
+		texturefile = "gfx/interface/goals/SPR_question_of_monarchy.png"
+	}
+	#PNE Tree
+	SpriteType = {
+		name = "GFX_goal_SPR_pne_elected"
+		texturefile = "gfx/interface/goals/SPR_pne_elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_stranger_in_strange_system"
+		texturefile = "gfx/interface/goals/SPR_stranger_in_strange_system.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_hs_services"
+		texturefile = "gfx/interface/goals/SPR_hs_services.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Street_Brawl_Democracy"
+		texturefile = "gfx/interface/goals/SPR_Street_Brawl_Democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Burning_Heart_of_the_Countryside"
+		texturefile = "gfx/interface/goals/SPR_Burning_Heart_of_the_Countryside.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_A_New_Patriotic_Union"
+		texturefile = "gfx/interface/goals/SPR_A_New_Patriotic_Union.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Spain_is_One_Not_Many"
+		texturefile = "gfx/interface/goals/SPR_Spain_is_One_Not_Many.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Intimidate_the_Rabid_Leftists"
+		texturefile = "gfx/interface/goals/SPR_Intimidate_the_Rabid_Leftists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_hispanic_supremacy"
+		texturefile = "gfx/interface/goals/SPR_hispanic_supremacy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Education_Belongs_to_Everyone"
+		texturefile = "gfx/interface/goals/SPR_Education_Belongs_to_Everyone.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Defanged_Legionarism"
+		texturefile = "gfx/interface/goals/SPR_Defanged_Legionarism.png"
+	}
+	#PSOE Tree
+	SpriteType = {
+		name = "GFX_goal_SPR_psoe_elected"
+		texturefile = "gfx/interface/goals/SPR_psoe_elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_workers_rights"
+		texturefile = "gfx/interface/goals/SPR_workers_rights.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Elder_Takes_Its_Place"
+		texturefile = "gfx/interface/goals/SPR_The_Elder_Takes_Its_Place.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Towards_a_Socialist_Spain"
+		texturefile = "gfx/interface/goals/SPR_Towards_a_Socialist_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Concessions_to_Syndicalists"
+		texturefile = "gfx/interface/goals/SPR_Concessions_to_Syndicalists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Marginalize_Bolsheviks"
+		texturefile = "gfx/interface/goals/SPR_Marginalize_Bolsheviks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Unleash_the_Unions"
+		texturefile = "gfx/interface/goals/SPR_Unleash_the_Unions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Socialist_Spain"
+		texturefile = "gfx/interface/goals/SPR_Socialist_Spain.png"
+	}
+	#PS Tree
+	SpriteType = {
+		name = "GFX_goal_SPR_pselected"
+		texturefile = "gfx/interface/goals/SPR_pselected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_conmonspain"
+		texturefile = "gfx/interface/goals/SPR_conmonspain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_monarchistquestion"
+		texturefile = "gfx/interface/goals/SPR_monarchistquestion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_absolute_spain"
+		texturefile = "gfx/interface/goals/SPR_absolute_spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_absolutecrosslesssapin"
+		texturefile = "gfx/interface/goals/SPR_absolutecrosslesssapin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_churchburn"
+		texturefile = "gfx/interface/goals/SPR_churchburn.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Communalize_Every_Aspect_of_Spanish_Life"
+		texturefile = "gfx/interface/goals/SPR_Communalize_Every_Aspect_of_Spanish_Life.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_From_Corrupt_Oligarchs_to_Direct_Democracy"
+		texturefile = "gfx/interface/goals/SPR_From_Corrupt_Oligarchs_to_Direct_Democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Set_the_Peninsula_Free_of_Castilian_Dominance"
+		texturefile = "gfx/interface/goals/SPR_Set_the_Peninsula_Free_of_Castilian_Dominance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Liberate_the_Minds_of_the_People"
+		texturefile = "gfx/interface/goals/SPR_Liberate_the_Minds_of_the_People.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Delegitimize_the_Terrorists"
+		texturefile = "gfx/interface/goals/SPR_Delegitimize_the_Terrorists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Break_Down_the_Gender_Divide"
+		texturefile = "gfx/interface/goals/SPR_Break_Down_the_Gender_Divide.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_syndieking"
+		texturefile = "gfx/interface/goals/SPR_syndieking.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Achieving_the_Impossible"
+		texturefile = "gfx/interface/goals/SPR_Achieving_the_Impossible.png"
+	}
+	#PR Tree
+	SpriteType = {
+		name = "GFX_goal_SPR_PLM"
+		texturefile = "gfx/interface/goals/SPR_PLM.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_reeducate_the_monarchists"
+		texturefile = "gfx/interface/goals/SPR_reeducate_the_monarchists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_support_small_business"
+		texturefile = "gfx/interface/goals/SPR_support_small_business.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Mistakes_of_the_Past"
+		texturefile = "gfx/interface/goals/SPR_Mistakes_of_the_Past.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Towards_a_New_Identity"
+		texturefile = "gfx/interface/goals/SPR_Towards_a_New_Identity.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Fuck_Change"
+		texturefile = "gfx/interface/goals/SPR_Fuck_Change.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Return_to_Lerrouxism"
+		texturefile = "gfx/interface/goals/SPR_Return_to_Lerrouxism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Stamp_on_Catalans"
+		texturefile = "gfx/interface/goals/SPR_Stamp_on_Catalans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Moderated_Regionalism"
+		texturefile = "gfx/interface/goals/SPR_Moderated_Regionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Populist_Spain"
+		texturefile = "gfx/interface/goals/SPR_Populist_Spain.png"
+	}
+	#UE Tree
+	SpriteType = {
+		name = "GFX_goal_SPR_republican_union"
+		texturefile = "gfx/interface/goals/SPR_republican_union.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Denounce_Lerrouxism"
+		texturefile = "gfx/interface/goals/SPR_Denounce_Lerrouxism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_True_Heirs_of_the_Jacobins"
+		texturefile = "gfx/interface/goals/SPR_True_Heirs_of_the_Jacobins.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Set_a_Proper_Course"
+		texturefile = "gfx/interface/goals/SPR_Set_a_Proper_Course.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Raze_the_Church_Dominance"
+		texturefile = "gfx/interface/goals/SPR_Raze_the_Church_Dominance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Radicalism_Without_Rabid_Antiregionalism"
+		texturefile = "gfx/interface/goals/SPR_Radicalism_Without_Rabid_Antiregionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Reel_in_Blasquismo"
+		texturefile = "gfx/interface/goals/SPR_Reel_in_Blasquismo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Radicalism_with_Restraint"
+		texturefile = "gfx/interface/goals/SPR_The_Radicalism_with_Restraint.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Defenders_of_Democracy"
+		texturefile = "gfx/interface/goals/SPR_The_Defenders_of_Democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Radical_Spain"
+		texturefile = "gfx/interface/goals/SPR_Radical_Spain.png"
+	}
+	
+	##############
+	# Intro Tree #
+	##############
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_Crossroads_of_Chaos"
+		texturefile = "gfx/interface/goals/SPR_Crossroads_of_Chaos.png"
+	}
+	
+	### Pro Kingdom ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_Past_Glories"
+		texturefile = "gfx/interface/goals/SPR_Past_Glories.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_An_Unlikely_Alliance"
+		texturefile = "gfx/interface/goals/SPR_An_Unlikely_Alliance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Favor_Unions"
+		texturefile = "gfx/interface/goals/SPR_Favor_Unions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Olive_Branch_To_The_Right"
+		texturefile = "gfx/interface/goals/SPR_Olive_Branch_To_The_Right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Ability_Of_The_Workers"
+		texturefile = "gfx/interface/goals/SPR_The_Ability_Of_The_Workers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_United_For_Spain"
+		texturefile = "gfx/interface/goals/SPR_United_For_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Promote_Leftist_Unity"
+		texturefile = "gfx/interface/goals/SPR_Promote_Leftist_Unity.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Walk_The_Storm_Alone"
+		texturefile = "gfx/interface/goals/SPR_Walk_The_Storm_Alone.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Compromise_After_Compromise"
+		texturefile = "gfx/interface/goals/SPR_Compromise_After_Compromise.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Deals_With_The_CNTFAI"
+		texturefile = "gfx/interface/goals/SPR_Deals_With_The_CNTFAI.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Carlist_Truce"
+		texturefile = "gfx/interface/goals/SPR_Carlist_Truce.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_a_plea_for_the_nationalist"
+		texturefile = "gfx/interface/goals/SPR_a_plea_for_the_nationalist.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Promises_Of_Stability"
+		texturefile = "gfx/interface/goals/SPR_Promises_Of_Stability.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Strongarm_Reform"
+		texturefile = "gfx/interface/goals/SPR_Strongarm_Reform.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Religious_Pleas"
+		texturefile = "gfx/interface/goals/SPR_Religious_Pleas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Increase_Police_Funding"
+		texturefile = "gfx/interface/goals/SPR_Increase_Police_Funding.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Popular_Nationalism"
+		texturefile = "gfx/interface/goals/SPR_Popular_Nationalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Prepare_Elections"
+		texturefile = "gfx/interface/goals/SPR_Prepare_Elections.png"
+	}
+	
+	### Pro Republic ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_Future_Promises"
+		texturefile = "gfx/interface/goals/SPR_Future_Promises.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Fight_Fire_With_Fire"
+		texturefile = "gfx/interface/goals/SPR_Fight_Fire_With_Fire.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_La_Sublevacion"
+		texturefile = "gfx/interface/goals/SPR_La_Sublevacion.png"
+	}
+	
+	## Left Republic ##
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_Fury_Of_The_Spanish_Worker"
+		texturefile = "gfx/interface/goals/SPR_Fury_Of_The_Spanish_Worker.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Send_The_Boat_Sinking"
+		texturefile = "gfx/interface/goals/SPR_Send_The_Boat_Sinking.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Popular_Front"
+		texturefile = "gfx/interface/goals/SPR_The_Popular_Front.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Dye_Republicanism_Red"
+		texturefile = "gfx/interface/goals/SPR_Dye_Republicanism_Red.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Shadow_Government"
+		texturefile = "gfx/interface/goals/SPR_The_Shadow_Government.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Answer_Mother_Anarchy"
+		texturefile = "gfx/interface/goals/SPR_Answer_Mother_Anarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_A_Meeting_In_Paris"
+		texturefile = "gfx/interface/goals/SPR_A_Meeting_In_Paris.png"
+	}
+	
+	## Right Republic ##
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_A_Future_From_A_Golden_Past"
+		texturefile = "gfx/interface/goals/SPR_A_Future_From_A_Golden_Past.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Portugal_Support"
+		texturefile = "gfx/interface/goals/SPR_Portugal_Support.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Better_Dead_Than_Red"
+		texturefile = "gfx/interface/goals/SPR_Better_Dead_Than_Red.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Give_The_Treintists_Hell"
+		texturefile = "gfx/interface/goals/SPR_Give_The_Treintists_Hell.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Men_In_The_Inside"
+		texturefile = "gfx/interface/goals/SPR_Men_In_The_Inside.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Weaponize_Guardia_Civil"
+		texturefile = "gfx/interface/goals/SPR_Weaponize_Guardia_Civil.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_African_Plot"
+		texturefile = "gfx/interface/goals/SPR_The_African_Plot.png"
+	}
+	
+	### Black Monday Intro Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_the_darkest_monday"
+		texturefile = "gfx/interface/goals/SPR_the_darkest_monday.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_devalue_currency_left"
+		texturefile = "gfx/interface/goals/SPR_devalue_currency_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_devalue_currency"
+		texturefile = "gfx/interface/goals/SPR_devalue_currency.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_devalue_currency_right"
+		texturefile = "gfx/interface/goals/SPR_devalue_currency_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_emergency_measures_left"
+		texturefile = "gfx/interface/goals/SPR_emergency_measures_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_emergency_measures"
+		texturefile = "gfx/interface/goals/SPR_emergency_measures.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_emergency_measures_right"
+		texturefile = "gfx/interface/goals/SPR_emergency_measures_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_turn_towards_the_new_world_left"
+		texturefile = "gfx/interface/goals/SPR_turn_towards_the_new_world_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_turn_towards_the_new_world"
+		texturefile = "gfx/interface/goals/SPR_turn_towards_the_new_world.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_turn_towards_the_new_world_right"
+		texturefile = "gfx/interface/goals/SPR_turn_towards_the_new_world_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_public_works_focus_left"
+		texturefile = "gfx/interface/goals/SPR_public_works_focus_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_public_works_focus"
+		texturefile = "gfx/interface/goals/SPR_public_works_focus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_public_works_focus_right"
+		texturefile = "gfx/interface/goals/SPR_public_works_focus_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_spend_more_get_less_left"
+		texturefile = "gfx/interface/goals/SPR_spend_more_get_less_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_spend_more_get_less"
+		texturefile = "gfx/interface/goals/SPR_spend_more_get_less.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_spend_more_get_less_right"
+		texturefile = "gfx/interface/goals/SPR_spend_more_get_less_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_tourism_industry_left"
+		texturefile = "gfx/interface/goals/SPR_tourism_industry_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_tourism_industry"
+		texturefile = "gfx/interface/goals/SPR_tourism_industry.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_tourism_industry_right"
+		texturefile = "gfx/interface/goals/SPR_tourism_industry_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_fate_of_the_gold_reserves_left"
+		texturefile = "gfx/interface/goals/SPR_the_fate_of_the_gold_reserves_left.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_fate_of_the_gold_reserves"
+		texturefile = "gfx/interface/goals/SPR_the_fate_of_the_gold_reserves.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_a_fragile_yet_stable_market"
+		texturefile = "gfx/interface/goals/SPR_a_fragile_yet_stable_market.png"
+	}
+	### Industry, Research, and Ag Tree ###
+	SpriteType = {
+		name = "GFX_goal_SPR_the_spanish_industrial_potential"
+		texturefile = "gfx/interface/goals/SPR_the_spanish_industrial_potential.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_recover_black_monday"
+		texturefile = "gfx/interface/goals/SPR_recover_black_monday.png"
+	}
+	## Industry ##
+	SpriteType = {
+		name = "GFX_goal_SPR_restart_the_industrial_engine"
+		texturefile = "gfx/interface/goals/SPR_restart_the_industrial_engine.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_new_industry"
+		texturefile = "gfx/interface/goals/SPR_new_industry.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_expand_mines_1"
+		texturefile = "gfx/interface/goals/SPR_expand_mines_1.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_trade_focus"
+		texturefile = "gfx/interface/goals/SPR_trade_focus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_banking_focus"
+		texturefile = "gfx/interface/goals/SPR_banking_focus.png"
+	}
+	## Ag Tree ##
+	SpriteType = {
+		name = "GFX_goal_SPR_agrarian_reform"
+		texturefile = "gfx/interface/goals/SPR_agrarian_reform.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_new_initiatives"
+		texturefile = "gfx/interface/goals/SPR_new_initiatives.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_peasant_coop_focus"
+		texturefile = "gfx/interface/goals/SPR_peasant_coop_focus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_caciquismo_beaten"
+		texturefile = "gfx/interface/goals/SPR_caciquismo_beaten.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_factories_and_farmers"
+		texturefile = "gfx/interface/goals/SPR_factories_and_farmers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_chemist_calls_out_towards_the_farmer"
+		texturefile = "gfx/interface/goals/SPR_the_chemist_calls_out_towards_the_farmer.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_mass_production_of_farming_equipment"
+		texturefile = "gfx/interface/goals/SPR_mass_production_of_farming_equipment.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_richest_soil_in_europe"
+		texturefile = "gfx/interface/goals/SPR_the_richest_soil_in_europe.png"
+	}
+	## Research Tree ##
+	SpriteType = {
+		name = "GFX_goal_SPR_university"
+		texturefile = "gfx/interface/goals/SPR_university.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_experimental_education"
+		texturefile = "gfx/interface/goals/SPR_experimental_education.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_education_from_the_rural_areas_to_the_capital"
+		texturefile = "gfx/interface/goals/SPR_education_from_the_rural_areas_to_the_capital.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_four_horsemen"
+		texturefile = "gfx/interface/goals/SPR_the_four_horsemen.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_united_minds"
+		texturefile = "gfx/interface/goals/SPR_united_minds.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_science_of_the_high_seas"
+		texturefile = "gfx/interface/goals/SPR_science_of_the_high_seas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_center_of_military_progress"
+		texturefile = "gfx/interface/goals/SPR_the_center_of_military_progress.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_to_conquer_the_heavens"
+		texturefile = "gfx/interface/goals/SPR_to_conquer_the_heavens.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_to_split_an_atom"
+		texturefile = "gfx/interface/goals/SPR_to_split_an_atom.png"
+	}
+	### SPR Stable Kingdom Tree ###
+	SpriteType = {
+		name = "GFX_goal_SPR_post_civil_war"
+		texturefile = "gfx/interface/goals/SPR_post_civil_war.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_consolidate_spain"
+		texturefile = "gfx/interface/goals/SPR_consolidate_spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_replace_alfonso"
+		texturefile = "gfx/interface/goals/SPR_replace_alfonso.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_arrest_leaders"
+		texturefile = "gfx/interface/goals/SPR_arrest_leaders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_new_constitution"
+		texturefile = "gfx/interface/goals/SPR_new_constitution.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_psoe_question"
+		texturefile = "gfx/interface/goals/SPR_psoe_question.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_unity_at_last"
+		texturefile = "gfx/interface/goals/SPR_unity_at_last.png"
+	}
+	### SPR Foreign Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_place_in_the_world"
+		texturefile = "gfx/interface/goals/SPR_place_in_the_world.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Return_To_The_World_Stage"
+		texturefile = "gfx/interface/goals/SPR_Return_To_The_World_Stage.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_defenders_of_catholicism"
+		texturefile = "gfx/interface/goals/SPR_defenders_of_catholicism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_join_germany"
+		texturefile = "gfx/interface/goals/SPR_join_germany.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_join_entente"
+		texturefile = "gfx/interface/goals/SPR_join_entente.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_anti_syndicalist_rhetoric_PS"
+		texturefile = "gfx/interface/goals/SPR_anti_syndicalist_rhetoric_PS.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_kill_fake_jacobins"
+		texturefile = "gfx/interface/goals/SPR_kill_fake_jacobins.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Protect_Latin_America"
+		texturefile = "gfx/interface/goals/SPR_Protect_Latin_America.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_True_Interests_of_the_Downtrodden"
+		texturefile = "gfx/interface/goals/SPR_True_Interests_of_the_Downtrodden.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_radicalism_unleashed"
+		texturefile = "gfx/interface/goals/SPR_radicalism_unleashed.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Economic_Freedom"
+		texturefile = "gfx/interface/goals/SPR_Economic_Freedom.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Restore_Faith_in_Democracy"
+		texturefile = "gfx/interface/goals/SPR_Restore_Faith_in_Democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Resurgence_of_Radicalism"
+		texturefile = "gfx/interface/goals/SPR_Resurgence_of_Radicalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_impossible_position"
+		texturefile = "gfx/interface/goals/SPR_the_impossible_position.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_the_unholy_alliance"
+		texturefile = "gfx/interface/goals/SPR_the_unholy_alliance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_kill_fake_syndies"
+		texturefile = "gfx/interface/goals/SPR_kill_fake_syndies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_armed_neutrality"
+		texturefile = "gfx/interface/goals/SPR_armed_neutrality.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Allign_With_Moderate_Leftists"
+		texturefile = "gfx/interface/goals/SPR_Allign_With_Moderate_Leftists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_kill_portugal"
+		texturefile = "gfx/interface/goals/SPR_kill_portugal.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_Sprit_Of_Evolution_Not_Revolution"
+		texturefile = "gfx/interface/goals/SPR_The_Sprit_Of_Evolution_Not_Revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_focus_on_africa"
+		texturefile = "gfx/interface/goals/SPR_focus_on_africa.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_SOI_Faction"
+		texturefile = "gfx/interface/goals/SPR_SOI_Faction.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_search_for_allies"
+		texturefile = "gfx/interface/goals/SPR_search_for_allies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_second_weltkrieg"
+		texturefile = "gfx/interface/goals/SPR_second_weltkrieg.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_crusade_begins_anew"
+		texturefile = "gfx/interface/goals/SPR_The_crusade_begins_anew.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Unchallenged_might_of_bourbon_throne"
+		texturefile = "gfx/interface/goals/SPR_Unchallenged_might_of_bourbon_throne.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Unification_or_death_for_carlism"
+		texturefile = "gfx/interface/goals/SPR_Unification_or_death_for_carlism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Unity_of_sacred_spain"
+		texturefile = "gfx/interface/goals/SPR_Unity_of_sacred_spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Absolute_monarchy"
+		texturefile = "gfx/interface/goals/SPR_Absolute_monarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Absorb_redeemable_republicans"
+		texturefile = "gfx/interface/goals/SPR_Absorb_redeemable_republicans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Catholic_rule_to_reverse_decadence"
+		texturefile = "gfx/interface/goals/SPR_Catholic_rule_to_reverse_decadence.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Catholic_state_unions"
+		texturefile = "gfx/interface/goals/SPR_Catholic_state_unions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Caudillos_idealism"
+		texturefile = "gfx/interface/goals/SPR_Caudillos_idealism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Dilemma_of_regional_identities"
+		texturefile = "gfx/interface/goals/SPR_Dilemma_of_regional_identities.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Dismantle_militias"
+		texturefile = "gfx/interface/goals/SPR_Dismantle_militias.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Embodiment_of_spain_destiny"
+		texturefile = "gfx/interface/goals/SPR_Embodiment_of_spain_destiny.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Father_of_the_Raza_flock"
+		texturefile = "gfx/interface/goals/SPR_Father_of_the_Raza_flock.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Greenshirt_supremacy"
+		texturefile = "gfx/interface/goals/SPR_Greenshirt_supremacy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Heavenly_city"
+		texturefile = "gfx/interface/goals/SPR_Heavenly_city.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Honest_apolitical_men"
+		texturefile = "gfx/interface/goals/SPR_Honest_apolitical_men.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_iron_fisted_liberals"
+		texturefile = "gfx/interface/goals/SPR_iron_fisted_liberals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Isabelline_african_dreams"
+		texturefile = "gfx/interface/goals/SPR_Isabelline_african_dreams.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Leridanist_model"
+		texturefile = "gfx/interface/goals/SPR_Leridanist_model.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Man_of_the_people_or_money"
+		texturefile = "gfx/interface/goals/SPR_Man_of_the_people_or_money.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_military_and_monarchy_symbiosis"
+		texturefile = "gfx/interface/goals/SPR_military_and_monarchy_symbiosis.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Nation_forged_by_military"
+		texturefile = "gfx/interface/goals/SPR_Nation_forged_by_military.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_New_party_politics_mentality"
+		texturefile = "gfx/interface/goals/SPR_New_party_politics_mentality.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_No_bleeding_hearts"
+		texturefile = "gfx/interface/goals/SPR_No_bleeding_hearts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_One_big_catholic_union"
+		texturefile = "gfx/interface/goals/SPR_One_big_catholic_union.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Only_check_to_church_power"
+		texturefile = "gfx/interface/goals/SPR_Only_check_to_church_power.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_organic_democracy_over_liberals"
+		texturefile = "gfx/interface/goals/SPR_organic_democracy_over_liberals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Peace_through_backroom_deals"
+		texturefile = "gfx/interface/goals/SPR_Peace_through_backroom_deals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_pyrenees_to_promontory"
+		texturefile = "gfx/interface/goals/SPR_pyrenees_to_promontory.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Rally_under_the_monarchist_union"
+		texturefile = "gfx/interface/goals/SPR_Rally_under_the_monarchist_union.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Salt_lands_of_separatists"
+		texturefile = "gfx/interface/goals/SPR_Salt_lands_of_separatists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Sheltering_the_economy"
+		texturefile = "gfx/interface/goals/SPR_Sheltering_the_economy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Socialist_snakes"
+		texturefile = "gfx/interface/goals/SPR_Socialist_snakes.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Strangle_crimson_menace"
+		texturefile = "gfx/interface/goals/SPR_Strangle_crimson_menace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Strengths_of_the_propagandists"
+		texturefile = "gfx/interface/goals/SPR_Strengths_of_the_propagandists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Albinana_iron_surgeon"
+		texturefile = "gfx/interface/goals/SPR_Albinana_iron_surgeon.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_autonomy_with_umbilical_cord"
+		texturefile = "gfx/interface/goals/SPR_autonomy_with_umbilical_cord.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_catholic_state_unions_jaime"
+		texturefile = "gfx/interface/goals/SPR_catholic_state_unions_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_confed_of_agrarian_parties"
+		texturefile = "gfx/interface/goals/SPR_confed_of_agrarian_parties.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_costaist_agrarianism"
+		texturefile = "gfx/interface/goals/SPR_costaist_agrarianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_democratic_wolves"
+		texturefile = "gfx/interface/goals/SPR_democratic_wolves.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Greenshirt_supremacy_jaime"
+		texturefile = "gfx/interface/goals/SPR_Greenshirt_supremacy_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Inspiration_from_second_home"
+		texturefile = "gfx/interface/goals/SPR_Inspiration_from_second_home.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_liquidate_liberals"
+		texturefile = "gfx/interface/goals/SPR_liquidate_liberals.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_mystical_totalitarianism"
+		texturefile = "gfx/interface/goals/SPR_mystical_totalitarianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Nationalism_from_traditionalism"
+		texturefile = "gfx/interface/goals/SPR_Nationalism_from_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_new_party_politics_mentality_jaime"
+		texturefile = "gfx/interface/goals/SPR_new_party_politics_mentality_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_no_bleeding_hearts_jaime"
+		texturefile = "gfx/interface/goals/SPR_no_bleeding_hearts_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_noble_and_faithful_regionalism"
+		texturefile = "gfx/interface/goals/SPR_noble_and_faithful_regionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_One_big_catholic_union_albinana"
+		texturefile = "gfx/interface/goals/SPR_One_big_catholic_union_albinana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_organic_democracy_over_liberals_jaime"
+		texturefile = "gfx/interface/goals/SPR_organic_democracy_over_liberals_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_pacifist_overhaul"
+		texturefile = "gfx/interface/goals/SPR_pacifist_overhaul.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_pillage_carcass_of_mittelafrika"
+		texturefile = "gfx/interface/goals/SPR_pillage_carcass_of_mittelafrika.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_regional_identities_Jaime"
+		texturefile = "gfx/interface/goals/SPR_regional_identities_Jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_renovacion_to_young_officers"
+		texturefile = "gfx/interface/goals/SPR_renovacion_to_young_officers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_republican_wealth_to_spain_poor"
+		texturefile = "gfx/interface/goals/SPR_republican_wealth_to_spain_poor.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_resurrection_of_christian_spain"
+		texturefile = "gfx/interface/goals/SPR_resurrection_of_christian_spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_reunion_of_dynastic_branches"
+		texturefile = "gfx/interface/goals/SPR_reunion_of_dynastic_branches.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_rural_reconstruction"
+		texturefile = "gfx/interface/goals/SPR_rural_reconstruction.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_scientific_supremacy_of_hispanic_man"
+		texturefile = "gfx/interface/goals/SPR_scientific_supremacy_of_hispanic_man.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Shelter_economy_jaime"
+		texturefile = "gfx/interface/goals/SPR_Shelter_economy_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_social_And_corporate_Realm"
+		texturefile = "gfx/interface/goals/SPR_social_And_corporate_Realm.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Spain_Free_of_vermin"
+		texturefile = "gfx/interface/goals/SPR_Spain_Free_of_vermin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Strangle_crimson_menace_albinana"
+		texturefile = "gfx/interface/goals/SPR_Strangle_crimson_menace_albinana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_strength_of_propagandists_jaime"
+		texturefile = "gfx/interface/goals/SPR_strength_of_propagandists_jaime.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_third_arm_of_monarchism"
+		texturefile = "gfx/interface/goals/SPR_third_arm_of_monarchism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Total_church_devotion"
+		texturefile = "gfx/interface/goals/SPR_Total_church_devotion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_traditionalist_mass_action"
+		texturefile = "gfx/interface/goals/SPR_traditionalist_mass_action.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Union_forged_through_shared_ideas"
+		texturefile = "gfx/interface/goals/SPR_Union_forged_through_shared_ideas.png"
+	}
+	
+	### SPR Mil Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_rebuild_command"
+		texturefile = "gfx/interface/goals/SPR_rebuild_command.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_mobile_army"
+		texturefile = "gfx/interface/goals/SPR_mobile_army.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_upgrade_the_trubias"
+		texturefile = "gfx/interface/goals/SPR_upgrade_the_trubias.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_army_innovation"
+		texturefile = "gfx/interface/goals/SPR_army_innovation.png"
+	}
+	
+	### SPR Air Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_air_academy"
+		texturefile = "gfx/interface/goals/SPR_air_academy.png"
+	}
+	
+	### SPR Navy Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SPR_new_armada"
+		texturefile = "gfx/interface/goals/SPR_new_armada.png"
+	}
+	
+	#CAT
+	SpriteType = {
+		name = "GFX_goal_CAT_Capt_Balls_raises_the_black_banner"
+		texturefile = "gfx/interface/goals/CAT_Capt_Balls_raises_the_black_banner.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_catalanism_under_one_party"
+		texturefile = "gfx/interface/goals/CAT_catalanism_under_one_party.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Cleave_off_the_head_of_Nosotros"
+		texturefile = "gfx/interface/goals/CAT_Cleave_off_the_head_of_Nosotros.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Corporatism_over_socialism"
+		texturefile = "gfx/interface/goals/CAT_Corporatism_over_socialism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Horrors_from_the_sewers"
+		texturefile = "gfx/interface/goals/CAT_Horrors_from_the_sewers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Inspiration_from_foreign_comrades"
+		texturefile = "gfx/interface/goals/CAT_Inspiration_from_foreign_comrades.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_New_escamot_army"
+		texturefile = "gfx/interface/goals/CAT_New_escamot_army.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Nurture_youthful_roots"
+		texturefile = "gfx/interface/goals/CAT_Nurture_youthful_roots.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Paramilitary_dictatorship"
+		texturefile = "gfx/interface/goals/CAT_Paramilitary_dictatorship.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Rally_the_holy_brohood"
+		texturefile = "gfx/interface/goals/CAT_Rally_the_holy_brohood.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Shed_false_red_skin_foot"
+		texturefile = "gfx/interface/goals/CAT_Shed_false_red_skin_foot.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Delegating_power_to_loyal_civilians"
+		texturefile = "gfx/interface/goals/CAT_Delegating_power_to_loyal_civilians.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Companys_mistakes_laid_bare"
+		texturefile = "gfx/interface/goals/CAT_Companys_mistakes_laid_bare.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Dignified_fairer_sex"
+		texturefile = "gfx/interface/goals/CAT_Dignified_fairer_sex.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Hispanic_officers_oust_Batet"
+		texturefile = "gfx/interface/goals/CAT_Hispanic_officers_oust_Batet.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Hispano_catalanism"
+		texturefile = "gfx/interface/goals/CAT_Hispano_catalanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Hovels_to_haciendas"
+		texturefile = "gfx/interface/goals/CAT_Hovels_to_haciendas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Iron_fist_shrouded_in_shadows"
+		texturefile = "gfx/interface/goals/CAT_Iron_fist_shrouded_in_shadows.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Monarchy_and_labour"
+		texturefile = "gfx/interface/goals/CAT_Monarchy_and_labour.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Piety_of_the_proletariat"
+		texturefile = "gfx/interface/goals/CAT_Piety_of_the_proletariat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Pressing_Liga_into_the_fold"
+		texturefile = "gfx/interface/goals/CAT_Pressing_Liga_into_the_fold.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Strangle_snake_of_cynicism"
+		texturefile = "gfx/interface/goals/CAT_Strangle_snake_of_cynicism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Suffocating_the_fire_of_Catalanism"
+		texturefile = "gfx/interface/goals/CAT_Suffocating_the_fire_of_Catalanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Temporary_red_beret_allies"
+		texturefile = "gfx/interface/goals/CAT_Temporary_red_beret_allies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_The_monarcho_labourites"
+		texturefile = "gfx/interface/goals/CAT_The_monarcho_labourites.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_The_political_chamelion"
+		texturefile = "gfx/interface/goals/CAT_The_political_chamelion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Avoid_bloodshed"
+		texturefile = "gfx/interface/goals/CAT_Avoid_bloodshed.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Army_free_of_agitators"
+		texturefile = "gfx/interface/goals/CAT_Army_free_of_agitators.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Admin_staffed_by_moderates"
+		texturefile = "gfx/interface/goals/CAT_Admin_staffed_by_moderates.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_No_room_for_paramilitaries"
+		texturefile = "gfx/interface/goals/CAT_No_room_for_paramilitaries.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Militarism_born_from_pacifism"
+		texturefile = "gfx/interface/goals/CAT_Militarism_born_from_pacifism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Manhunt_for_captain_balls"
+		texturefile = "gfx/interface/goals/CAT_Manhunt_for_captain_balls.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Expel_communard_vermin"
+		texturefile = "gfx/interface/goals/CAT_Expel_communard_vermin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Exercit_popular_restores_order"
+		texturefile = "gfx/interface/goals/CAT_Exercit_popular_restores_order.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Evac_corridors_out_of_Barcelona"
+		texturefile = "gfx/interface/goals/CAT_Evac_corridors_out_of_Barcelona.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Decapitate_escamot_leadership"
+		texturefile = "gfx/interface/goals/CAT_Decapitate_escamot_leadership.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Republic_with_temp_strongman"
+		texturefile = "gfx/interface/goals/CAT_Republic_with_temp_strongman.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Retvrn_to_democracy"
+		texturefile = "gfx/interface/goals/CAT_Retvrn_to_democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Stomp_out_anarchists"
+		texturefile = "gfx/interface/goals/CAT_Stomp_out_anarchists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Sorelianism_without_french_delusions"
+		texturefile = "gfx/interface/goals/CAT_Sorelianism_without_french_delusions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Overbearing_state"
+		texturefile = "gfx/interface/goals/CAT_Overbearing_state.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Orthodox_EC"
+		texturefile = "gfx/interface/goals/CAT_Orthodox_EC.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_No_Spaniards_below_pyrenees"
+		texturefile = "gfx/interface/goals/CAT_No_Spaniards_below_pyrenees.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Nationalist_totalitarians_victorious"
+		texturefile = "gfx/interface/goals/CAT_Nationalist_totalitarians_victorious.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Nationalism_from_extremism"
+		texturefile = "gfx/interface/goals/CAT_Nationalism_from_extremism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Liberation_of_occitania"
+		texturefile = "gfx/interface/goals/CAT_Liberation_of_occitania.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_True_believers_among_Nosaltres_Sols"
+		texturefile = "gfx/interface/goals/CAT_True_believers_among_Nosaltres_Sols.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Euthanize_the_rotting_corpse"
+		texturefile = "gfx/interface/goals/CAT_Euthanize_the_rotting_corpse.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Escamot_surviellance"
+		texturefile = "gfx/interface/goals/CAT_Escamot_surviellance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Dream_of_totalitarian_catalonia"
+		texturefile = "gfx/interface/goals/CAT_Dream_of_totalitarian_catalonia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Dismantle_pretenders_to_Macia_legacy"
+		texturefile = "gfx/interface/goals/CAT_Dismantle_pretenders_to_Macia_legacy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Cult_of_ideal_catalan"
+		texturefile = "gfx/interface/goals/CAT_Cult_of_ideal_catalan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Charterist_brotherhood"
+		texturefile = "gfx/interface/goals/CAT_Charterist_brotherhood.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Celebrate_Catalan_youth"
+		texturefile = "gfx/interface/goals/CAT_Celebrate_Catalan_youth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalonia_under_EC"
+		texturefile = "gfx/interface/goals/CAT_Catalonia_under_EC.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Inferiority_of_spanish_blood"
+		texturefile = "gfx/interface/goals/CAT_Inferiority_of_spanish_blood.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Everything_for_warriors"
+		texturefile = "gfx/interface/goals/CAT_Everything_for_warriors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Anarcho_Pacifism"
+		texturefile = "gfx/interface/goals/CAT_Anarcho_Pacifism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Beautiful_Madness"
+		texturefile = "gfx/interface/goals/CAT_Beautiful_Madness.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Dreamers_to_Posessors"
+		texturefile = "gfx/interface/goals/CAT_Dreamers_to_Posessors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Flesh_Aspiring_for_Freedom"
+		texturefile = "gfx/interface/goals/CAT_Flesh_Aspiring_for_Freedom.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Individualist_FAAI"
+		texturefile = "gfx/interface/goals/CAT_Individualist_FAAI.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Man_Creator_of_Cosmos"
+		texturefile = "gfx/interface/goals/CAT_Man_Creator_of_Cosmos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Marx_Moses_Wotan"
+		texturefile = "gfx/interface/goals/CAT_Marx_Moses_Wotan.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Stirner_Child_of_Time"
+		texturefile = "gfx/interface/goals/CAT_Stirner_Child_of_Time.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Utopia_of_the_Unique"
+		texturefile = "gfx/interface/goals/CAT_Utopia_of_the_Unique.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Winds_of_Intellect"
+		texturefile = "gfx/interface/goals/CAT_Winds_of_Intellect.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Overtures_to_left_wing_Catalans"
+		texturefile = "gfx/interface/goals/CAT_Overtures_to_left_wing_Catalans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Past_or_future_allies"
+		texturefile = "gfx/interface/goals/CAT_Past_or_future_allies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_per_la_patria"
+		texturefile = "gfx/interface/goals/CAT_per_la_patria.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Prosperity_of_protectionism"
+		texturefile = "gfx/interface/goals/CAT_Prosperity_of_protectionism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Protectora_model"
+		texturefile = "gfx/interface/goals/CAT_Protectora_model.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Popular_Front_Question"
+		texturefile = "gfx/interface/goals/CAT_Popular_Front_Question.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Restore_catalan_volunteers"
+		texturefile = "gfx/interface/goals/CAT_Restore_catalan_volunteers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_safeguard_convents_and_synagogues"
+		texturefile = "gfx/interface/goals/CAT_safeguard_convents_and_synagogues.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Salvaging_prat_de_riba"
+		texturefile = "gfx/interface/goals/CAT_Salvaging_prat_de_riba.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Second_Catalan_renaissance"
+		texturefile = "gfx/interface/goals/CAT_Second_Catalan_renaissance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Smite_traitors"
+		texturefile = "gfx/interface/goals/CAT_Smite_traitors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Shield_against_sectarian_violence"
+		texturefile = "gfx/interface/goals/CAT_Shield_against_sectarian_violence.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_The_underdog_rises"
+		texturefile = "gfx/interface/goals/CAT_The_underdog_rises.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Throw_collabs_under_the_bus"
+		texturefile = "gfx/interface/goals/CAT_Throw_collabs_under_the_bus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Torch_of_the_bourgoise"
+		texturefile = "gfx/interface/goals/CAT_Torch_of_the_bourgoise.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Towards_bulwark_of_tradition"
+		texturefile = "gfx/interface/goals/CAT_Towards_bulwark_of_tradition.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Transformation_of_liga"
+		texturefile = "gfx/interface/goals/CAT_Transformation_of_liga.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Trial_of_robber_barons"
+		texturefile = "gfx/interface/goals/CAT_Trial_of_robber_barons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_True_heroes_of_independence"
+		texturefile = "gfx/interface/goals/CAT_True_heroes_of_independence.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Vibrants_vision"
+		texturefile = "gfx/interface/goals/CAT_Vibrants_vision.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Victory_in_la_batalla"
+		texturefile = "gfx/interface/goals/CAT_Victory_in_la_batalla.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_World_struggle_for_liberty"
+		texturefile = "gfx/interface/goals/CAT_World_struggle_for_liberty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Alliance_with_Rabassaires"
+		texturefile = "gfx/interface/goals/CAT_Alliance_with_Rabassaires.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Alone_in_vipers_pit"
+		texturefile = "gfx/interface/goals/CAT_Alone_in_vipers_pit.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Alternative_to_pious_toiler"
+		texturefile = "gfx/interface/goals/CAT_Alternative_to_pious_toiler.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Bend_estat_catala_to_peace"
+		texturefile = "gfx/interface/goals/CAT_Bend_estat_catala_to_peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Bridging_blue_sea"
+		texturefile = "gfx/interface/goals/CAT_Bridging_blue_sea.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalanism_into_an_inferno"
+		texturefile = "gfx/interface/goals/CAT_Catalanism_into_an_inferno.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalonia_under_christ"
+		texturefile = "gfx/interface/goals/CAT_Catalonia_under_christ.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalonias_Bismarck"
+		texturefile = "gfx/interface/goals/CAT_Catalonias_Bismarck.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catholicism_and_republicanism"
+		texturefile = "gfx/interface/goals/CAT_Catholicism_and_republicanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Committee_of_culture"
+		texturefile = "gfx/interface/goals/CAT_Committee_of_culture.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Common_front_with_basques"
+		texturefile = "gfx/interface/goals/CAT_Common_front_with_basques.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Conscious_liberal_economy"
+		texturefile = "gfx/interface/goals/CAT_Conscious_liberal_economy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Crimes_of_liga"
+		texturefile = "gfx/interface/goals/CAT_Crimes_of_liga.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Deal_with_inferior_hispanics"
+		texturefile = "gfx/interface/goals/CAT_Deal_with_inferior_hispanics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Democracy_guided_by_experts"
+		texturefile = "gfx/interface/goals/CAT_Democracy_guided_by_experts.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Develop_noucentisme"
+		texturefile = "gfx/interface/goals/CAT_Develop_noucentisme.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Doom_of_landlords"
+		texturefile = "gfx/interface/goals/CAT_Doom_of_landlords.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Eject_troublemakers"
+		texturefile = "gfx/interface/goals/CAT_Eject_troublemakers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Emergency_catalan_nationalism"
+		texturefile = "gfx/interface/goals/CAT_Emergency_catalan_nationalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_End_atheist_anathema"
+		texturefile = "gfx/interface/goals/CAT_End_atheist_anathema.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Federalization_of_greater_catalonia"
+		texturefile = "gfx/interface/goals/CAT_Federalization_of_greater_catalonia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Freedom_from_religion"
+		texturefile = "gfx/interface/goals/CAT_Freedom_from_religion.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Fresh_outlook_on_traditionalism"
+		texturefile = "gfx/interface/goals/CAT_Fresh_outlook_on_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_From_barcelona_to_india"
+		texturefile = "gfx/interface/goals/CAT_From_barcelona_to_india.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_From_individual_to_state"
+		texturefile = "gfx/interface/goals/CAT_From_individual_to_state.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_From_rhone_to_balerics"
+		texturefile = "gfx/interface/goals/CAT_From_rhone_to_balerics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Guerrillas_to_global_liberators"
+		texturefile = "gfx/interface/goals/CAT_Guerrillas_to_global_liberators.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Holding_steadfast"
+		texturefile = "gfx/interface/goals/CAT_Holding_steadfast.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Homeland_of_all_catalans"
+		texturefile = "gfx/interface/goals/CAT_Homeland_of_all_catalans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_La_publicitat"
+		texturefile = "gfx/interface/goals/CAT_La_publicitat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_League_of_oppressed_states"
+		texturefile = "gfx/interface/goals/CAT_League_of_oppressed_states.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Lift_peasants_from_poverty"
+		texturefile = "gfx/interface/goals/CAT_Lift_peasants_from_poverty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Monarchism_or_republicanism"
+		texturefile = "gfx/interface/goals/CAT_Monarchism_or_republicanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Natural_conservative_catalanism"
+		texturefile = "gfx/interface/goals/CAT_Natural_conservative_catalanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Negotiate_with_proletarian_nationalists"
+		texturefile = "gfx/interface/goals/CAT_Negotiate_with_proletarian_nationalists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Neuter_nationalist_loose_cannons"
+		texturefile = "gfx/interface/goals/CAT_Neuter_nationalist_loose_cannons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_New_mancomunitat_programs"
+		texturefile = "gfx/interface/goals/CAT_New_mancomunitat_programs.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Our_ethics_untainted_by_foreigners"
+		texturefile = "gfx/interface/goals/CAT_Our_ethics_untainted_by_foreigners.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalanize_local_officers"
+		texturefile = "gfx/interface/goals/CAT_Catalanize_local_officers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Catalans_across_the_border"
+		texturefile = "gfx/interface/goals/CAT_Catalans_across_the_border.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Close_ranks_with_anarchists"
+		texturefile = "gfx/interface/goals/CAT_Close_ranks_with_anarchists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_commission_of_war_industries"
+		texturefile = "gfx/interface/goals/CAT_commission_of_war_industries.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Els_segadors"
+		texturefile = "gfx/interface/goals/CAT_Els_segadors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_First_free_breath"
+		texturefile = "gfx/interface/goals/CAT_First_free_breath.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Homage_to_catalonia"
+		texturefile = "gfx/interface/goals/CAT_Homage_to_catalonia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Imprison_traitors"
+		texturefile = "gfx/interface/goals/CAT_Imprison_traitors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_La_Estaca"
+		texturefile = "gfx/interface/goals/CAT_La_Estaca.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Militarize_mossos"
+		texturefile = "gfx/interface/goals/CAT_Militarize_mossos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Unio_Democratia"
+		texturefile = "gfx/interface/goals/CAT_Unio_Democratia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Unio_Catalanista"
+		texturefile = "gfx/interface/goals/CAT_Unio_Catalanista.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Nosaltres_Sols"
+		texturefile = "gfx/interface/goals/CAT_Nosaltres_Sols.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Liga_Regionalista"
+		texturefile = "gfx/interface/goals/CAT_Liga_Regionalista.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_ERC"
+		texturefile = "gfx/interface/goals/CAT_ERC.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Accio_Catalana"
+		texturefile = "gfx/interface/goals/CAT_Accio_Catalana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Recruit_kingslayers"
+		texturefile = "gfx/interface/goals/CAT_Recruit_kingslayers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Som_i_serem"
+		texturefile = "gfx/interface/goals/CAT_Som_i_serem.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_CAT_Tiznaos_to_the_streets"
+		texturefile = "gfx/interface/goals/CAT_Tiznaos_to_the_streets.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Control_Corruption_Countryside"
+		texturefile = "gfx/interface/goals/SPR_Control_Corruption_Countryside.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Caciquismo_Partido_Fusionista_Games_System"
+		texturefile = "gfx/interface/goals/SPR_Caciquismo_Partido_Fusionista_Games_System.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Inherent_Supremacy_Hispanic_Spirit"
+		texturefile = "gfx/interface/goals/SPR_Inherent_Supremacy_Hispanic_Spirit.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Accion_Espanola_Ignites_Hispanist_Fervour"
+		texturefile = "gfx/interface/goals/SPR_Accion_Espanola_Ignites_Hispanist_Fervour.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Legionaries_Doctor_Albinana_Seize_Control"
+		texturefile = "gfx/interface/goals/SPR_Legionaries_Doctor_Albinana_Seize_Control.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Memories_Dictablanda"
+		texturefile = "gfx/interface/goals/SPR_Memories_Dictablanda.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Landholders_Partido_Agrario_Lead_Way"
+		texturefile = "gfx/interface/goals/SPR_Landholders_Partido_Agrario_Lead_Way.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Renovacion_Espanola_Brings_Maurrasisme_Iberia"
+		texturefile = "gfx/interface/goals/SPR_Renovacion_Espanola_Brings_Maurrasisme_Iberia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Caudillo_Sanjurjo_Clique_Returns_Rule"
+		texturefile = "gfx/interface/goals/SPR_Caudillo_Sanjurjo_Clique_Returns_Rule.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Los_Justicieros"
+		texturefile = "gfx/interface/goals/BAS_Los_Justicieros.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Caciquismo_Partido_Fusionista_Games_System"
+		texturefile = "gfx/interface/goals/SPR_Caciquismo_Partido_Fusionista_Games_System.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Kasi_Milicianas"
+		texturefile = "gfx/interface/goals/BAS_Kasi_Milicianas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Anarcho_abertzalism"
+		texturefile = "gfx/interface/goals/BAS_Anarcho_abertzalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Standardized_basque"
+		texturefile = "gfx/interface/goals/BAS_Standardized_basque.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Death_throes_of_carlism"
+		texturefile = "gfx/interface/goals/BAS_Death_throes_of_carlism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Serpent_and_axe"
+		texturefile = "gfx/interface/goals/BAS_Serpent_and_axe.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Scythes_hammers_harpoons"
+		texturefile = "gfx/interface/goals/BAS_Scythes_hammers_harpoons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Liberate_ancient_professions"
+		texturefile = "gfx/interface/goals/BAS_Liberate_ancient_professions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Industrial_cooperatives"
+		texturefile = "gfx/interface/goals/BAS_Industrial_cooperatives.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Heart_of_euskal_herria"
+		texturefile = "gfx/interface/goals/BAS_Heart_of_euskal_herria.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Crimson_storm_washes"
+		texturefile = "gfx/interface/goals/BAS_Crimson_storm_washes.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_True_freedom_of_basque_homeland"
+		texturefile = "gfx/interface/goals/BAS_True_freedom_of_basque_homeland.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Alfa_group_coops"
+		texturefile = "gfx/interface/goals/BAS_Alfa_group_coops.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Basque_golden_era"
+		texturefile = "gfx/interface/goals/BAS_Basque_golden_era.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Citadel_of_reaction"
+		texturefile = "gfx/interface/goals/BAS_Citadel_of_reaction.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Cleansing_Euskadi"
+		texturefile = "gfx/interface/goals/BAS_Cleansing_Euskadi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Clergy_free_of_hispanic"
+		texturefile = "gfx/interface/goals/BAS_Clergy_free_of_hispanic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Compassionate_secularization"
+		texturefile = "gfx/interface/goals/BAS_Compassionate_secularization.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Convert_Spanish_unions"
+		texturefile = "gfx/interface/goals/BAS_Convert_Spanish_unions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Cordial_relations_with_Arana"
+		texturefile = "gfx/interface/goals/BAS_Cordial_relations_with_Arana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Crimson_patriotism_leads_Euskadi"
+		texturefile = "gfx/interface/goals/BAS_Crimson_patriotism_leads_Euskadi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Devout_homeland"
+		texturefile = "gfx/interface/goals/BAS_Devout_homeland.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_EAE_victory"
+		texturefile = "gfx/interface/goals/BAS_EAE_victory.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_EAS_wins"
+		texturefile = "gfx/interface/goals/BAS_EAS_wins.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Euskadi_free_of_racism"
+		texturefile = "gfx/interface/goals/BAS_Euskadi_free_of_racism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Euskaran_reforms"
+		texturefile = "gfx/interface/goals/BAS_Euskaran_reforms.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Expel_yellow_socialists"
+		texturefile = "gfx/interface/goals/BAS_Expel_yellow_socialists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Extend_hand_to_abertzalists"
+		texturefile = "gfx/interface/goals/BAS_Extend_hand_to_abertzalists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_First_nationalists"
+		texturefile = "gfx/interface/goals/BAS_First_nationalists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Flirt_with_internationale"
+		texturefile = "gfx/interface/goals/BAS_Flirt_with_internationale.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Forge_welfare_state"
+		texturefile = "gfx/interface/goals/BAS_Forge_welfare_state.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Giants_of_nationalism"
+		texturefile = "gfx/interface/goals/BAS_Giants_of_nationalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Glimmer_of_emerald_isle"
+		texturefile = "gfx/interface/goals/BAS_Glimmer_of_emerald_isle.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Hardliner_aranaists"
+		texturefile = "gfx/interface/goals/BAS_Hardliner_aranaists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Hegemon_remains"
+		texturefile = "gfx/interface/goals/BAS_Hegemon_remains.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Hegemonic_EAJ"
+		texturefile = "gfx/interface/goals/BAS_Hegemonic_EAJ.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Ikurrina_waved_by_basque_worker"
+		texturefile = "gfx/interface/goals/BAS_Ikurrina_waved_by_basque_worker.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Lingering_maketos"
+		texturefile = "gfx/interface/goals/BAS_Lingering_maketos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Mend_autonomist_schism"
+		texturefile = "gfx/interface/goals/BAS_Mend_autonomist_schism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_No_crown_traditionalism"
+		texturefile = "gfx/interface/goals/BAS_No_crown_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_No_quarter_to_carlists"
+		texturefile = "gfx/interface/goals/BAS_No_quarter_to_carlists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Other_half"
+		texturefile = "gfx/interface/goals/BAS_Other_half.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Paternal_welfare"
+		texturefile = "gfx/interface/goals/BAS_Paternal_welfare.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Pious_ikastolaks"
+		texturefile = "gfx/interface/goals/BAS_Pious_ikastolaks.png" 
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Pluralist_patriotism"
+		texturefile = "gfx/interface/goals/BAS_Pluralist_patriotism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Popular_front"
+		texturefile = "gfx/interface/goals/BAS_Popular_front.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Pure_blood_of_sons"
+		texturefile = "gfx/interface/goals/BAS_Pure_blood_of_sons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Redemption_of_communists"
+		texturefile = "gfx/interface/goals/BAS_Redemption_of_communists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Reject_racism"
+		texturefile = "gfx/interface/goals/BAS_Reject_racism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Shrine_to_republic"
+		texturefile = "gfx/interface/goals/BAS_Shrine_to_republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Solidarist_alliance"
+		texturefile = "gfx/interface/goals/BAS_Solidarist_alliance.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Splinter_party_no_longer"
+		texturefile = "gfx/interface/goals/BAS_Splinter_party_no_longer.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Capitalist_pilferers"
+		texturefile = "gfx/interface/goals/BAS_Capitalist_pilferers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Comprahensive_ikastolak"
+		texturefile = "gfx/interface/goals/BAS_Comprahensive_ikastolak.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Ikusi_Mendizaleaki"
+		texturefile = "gfx/interface/goals/BAS_Ikusi_Mendizaleaki.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Just_and_pious_republic"
+		texturefile = "gfx/interface/goals/BAS_Just_and_pious_republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Left_wing_nationalism"
+		texturefile = "gfx/interface/goals/BAS_Left_wing_nationalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Modern_aranaism"
+		texturefile = "gfx/interface/goals/BAS_Modern_aranaism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Nationalization_respect_and_dignity"
+		texturefile = "gfx/interface/goals/BAS_Nationalization_respect_and_dignity.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_New_heights"
+		texturefile = "gfx/interface/goals/BAS_New_heights.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Only_through_sacrifice"
+		texturefile = "gfx/interface/goals/BAS_Only_through_sacrifice.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_The_mountaineers"
+		texturefile = "gfx/interface/goals/BAS_The_mountaineers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Young_Erreketes_rule_of_Christ"
+		texturefile = "gfx/interface/goals/BAS_Young_Erreketes_rule_of_Christ.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Aranaism_true_roots"
+		texturefile = "gfx/interface/goals/BAS_Aranaism_true_roots.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Carlism_no_traditionalism"
+		texturefile = "gfx/interface/goals/BAS_Carlism_no_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Communalize_nation"
+		texturefile = "gfx/interface/goals/BAS_Communalize_nation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Foreign_examples"
+		texturefile = "gfx/interface/goals/BAS_Foreign_examples.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_King_question"
+		texturefile = "gfx/interface/goals/BAS_King_question.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Left_Carl_truimph"
+		texturefile = "gfx/interface/goals/BAS_Left_Carl_truimph.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Red_federalism"
+		texturefile = "gfx/interface/goals/BAS_Red_federalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Restore_social_radicalism"
+		texturefile = "gfx/interface/goals/BAS_Restore_social_radicalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Basque_eden"
+		texturefile = "gfx/interface/goals/BAS_Basque_eden.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Call_to_action"
+		texturefile = "gfx/interface/goals/BAS_Call_to_action.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Carlist_revolution"
+		texturefile = "gfx/interface/goals/BAS_Carlist_revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Carloclavismo_debate"
+		texturefile = "gfx/interface/goals/BAS_Carloclavismo_debate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Communion_orthodoxy"
+		texturefile = "gfx/interface/goals/BAS_Communion_orthodoxy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Carlism_no_traditionalism"
+		texturefile = "gfx/interface/goals/BAS_Carlism_no_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Eta_tira_beltzari"
+		texturefile = "gfx/interface/goals/BAS_Eta_tira_beltzari.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Grandees_of_grain"
+		texturefile = "gfx/interface/goals/BAS_Grandees_of_grain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Heal_psychosis"
+		texturefile = "gfx/interface/goals/BAS_Heal_psychosis.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Library_in_every_town"
+		texturefile = "gfx/interface/goals/BAS_Library_in_every_town.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Red_federalism"
+		texturefile = "gfx/interface/goals/BAS_Red_federalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Millenarian_spiritualism"
+		texturefile = "gfx/interface/goals/BAS_Millenarian_spiritualism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_New_virilized_traditionalism"
+		texturefile = "gfx/interface/goals/BAS_New_virilized_traditionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Purified_sorelian_economics"
+		texturefile = "gfx/interface/goals/BAS_Purified_sorelian_economics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Repayment_in_bombs"
+		texturefile = "gfx/interface/goals/BAS_Repayment_in_bombs.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Saints_of_violence"
+		texturefile = "gfx/interface/goals/BAS_Saints_of_violence.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Social_radicalism"
+		texturefile = "gfx/interface/goals/BAS_Social_radicalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_The_final_struggle"
+		texturefile = "gfx/interface/goals/BAS_The_final_struggle.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Tree_of_Gernika"
+		texturefile = "gfx/interface/goals/BAS_Tree_of_Gernika.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Abertzales_One_Glorious_Cause"
+		texturefile = "gfx/interface/goals/BAS_Abertzales_One_Glorious_Cause.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Amuategi_Battalion_Youth"
+		texturefile = "gfx/interface/goals/BAS_Amuategi_Battalion_Youth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Baserri_Etxea_Natural_Collective"
+		texturefile = "gfx/interface/goals/BAS_Baserri_Etxea_Natural_Collective.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Catholic_Clergy_Crimson_Coat"
+		texturefile = "gfx/interface/goals/BAS_Catholic_Clergy_Crimson_Coat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Collective_Dream_Federaztios_Unionists"
+		texturefile = "gfx/interface/goals/BAS_Collective_Dream_Federaztios_Unionists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Defusing_Dynamiters_Likiniano"
+		texturefile = "gfx/interface/goals/BAS_Defusing_Dynamiters_Likiniano.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Communism_Without_Orthodox_Puritanism"
+		texturefile = "gfx/interface/goals/BAS_Communism_Without_Orthodox_Puritanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Detritus_Broken_Red_Spain"
+		texturefile = "gfx/interface/goals/BAS_Detritus_Broken_Red_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Escalate_Class_Warfare_Euskadi"
+		texturefile = "gfx/interface/goals/BAS_Escalate_Class_Warfare_Euskadi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Euskadi_Damocles_Guillotine"
+		texturefile = "gfx/interface/goals/BAS_Euskadi_Damocles_Guillotine.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Finalised_Vision_Lenin_Iberian_Soil"
+		texturefile = "gfx/interface/goals/BAS_Finalised_Vision_Lenin_Iberian_Soil.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Fortitude_Party_Line"
+		texturefile = "gfx/interface/goals/BAS_Fortitude_Party_Line.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Gobierno_Campesinos_Obreros"
+		texturefile = "gfx/interface/goals/BAS_Gobierno_Campesinos_Obreros.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Iberian_Cult_Reason"
+		texturefile = "gfx/interface/goals/BAS_Iberian_Cult_Reason.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Nation_Centralized_Under_Party"
+		texturefile = "gfx/interface/goals/BAS_Nation_Centralized_Under_Party.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Paris_Clique_Basque_Soil"
+		texturefile = "gfx/interface/goals/BAS_Paris_Clique_Basque_Soil.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Proletarian_Unionism_Federacion_Vasco_Navarra"
+		texturefile = "gfx/interface/goals/BAS_Proletarian_Unionism_Federacion_Vasco_Navarra.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Red_Lehendakari_Crimson_Chairman"
+		texturefile = "gfx/interface/goals/BAS_Red_Lehendakari_Crimson_Chairman.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Request_Aid_Our_French_Benefactors"
+		texturefile = "gfx/interface/goals/BAS_Request_Aid_Our_French_Benefactors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Spectre_Communism_Over_Iberia"
+		texturefile = "gfx/interface/goals/BAS_Spectre_Communism_Over_Iberia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Strike_Steelworks"
+		texturefile = "gfx/interface/goals/BAS_Strike_Steelworks.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Sweep_Away_Residual_Requete"
+		texturefile = "gfx/interface/goals/BAS_Sweep_Away_Residual_Requete.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_True_Revolution_Arrives_Iberia"
+		texturefile = "gfx/interface/goals/BAS_True_Revolution_Arrives_Iberia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Truly_Nationalized_Industry_Euskadi"
+		texturefile = "gfx/interface/goals/BAS_Truly_Nationalized_Industry_Euskadi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Expulsion_Madridian_Robbers"
+		texturefile = "gfx/interface/goals/BAS_Expulsion_Madridian_Robbers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Feudal_Confederalism_Seven_Provinces"
+		texturefile = "gfx/interface/goals/BAS_Feudal_Confederalism_Seven_Provinces.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Final_Step_Towards_Secularisation"
+		texturefile = "gfx/interface/goals/BAS_Final_Step_Towards_Secularisation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_First_Election"
+		texturefile = "gfx/interface/goals/BAS_First_Election.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Fueros_New_Cornerstone_Carlism"
+		texturefile = "gfx/interface/goals/BAS_Fueros_New_Cornerstone_Carlism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Gizarte_Langileen_Unibertsitateao"
+		texturefile = "gfx/interface/goals/BAS_Gizarte_Langileen_Unibertsitateao.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Humble_Humanist_Euskal_Nationalism"
+		texturefile = "gfx/interface/goals/BAS_Humble_Humanist_Euskal_Nationalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Jeltzales_Second_Golden_Era"
+		texturefile = "gfx/interface/goals/BAS_Jeltzales_Second_Golden_Era.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Jose_Antonio_Aguire_Elected"
+		texturefile = "gfx/interface/goals/BAS_Jose_Antonio_Aguire_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Liberal_Utopia_Fundamentalist_North"
+		texturefile = "gfx/interface/goals/BAS_Liberal_Utopia_Fundamentalist_North.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Luis_Arana_Elected"
+		texturefile = "gfx/interface/goals/BAS_Luis_Arana_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Marcelino_Oreja_Elosegui_Elected"
+		texturefile = "gfx/interface/goals/BAS_Marcelino_Oreja_Elosegui_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Mariano_Anso_Elected"
+		texturefile = "gfx/interface/goals/BAS_Mariano_Anso_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Medinabeitias_Efforts_Finalized"
+		texturefile = "gfx/interface/goals/BAS_Medinabeitias_Efforts_Finalized.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Modernity_Through_Mondragon_Model"
+		texturefile = "gfx/interface/goals/BAS_Modernity_Through_Mondragon_Model.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Muralist_Avant_Gardism"
+		texturefile = "gfx/interface/goals/BAS_Muralist_Avant_Gardism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Nationalisation_Base_Needs"
+		texturefile = "gfx/interface/goals/BAS_Nationalisation_Base_Needs.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_New_Life_Lasalles_Vision"
+		texturefile = "gfx/interface/goals/BAS_New_Life_Lasalles_Vision.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_New_Workers_Culture_Pizkundia"
+		texturefile = "gfx/interface/goals/BAS_New_Workers_Culture_Pizkundia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Oak_Cross_Laurak_Bat"
+		texturefile = "gfx/interface/goals/BAS_Oak_Cross_Laurak_Bat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Obrascons_Corporatist_Construction"
+		texturefile = "gfx/interface/goals/BAS_Obrascons_Corporatist_Construction.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Pamplonas_Braze_Business_Boom"
+		texturefile = "gfx/interface/goals/BAS_Pamplonas_Braze_Business_Boom.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Patriotic_Proletarian_Catholics"
+		texturefile = "gfx/interface/goals/BAS_Patriotic_Proletarian_Catholics.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Protohistorian_Views_Basque_Past"
+		texturefile = "gfx/interface/goals/BAS_Protohistorian_Views_Basque_Past.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Regime_Social_Justice"
+		texturefile = "gfx/interface/goals/BAS_Regime_Social_Justice.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Republicanism_Through_Confessionalism"
+		texturefile = "gfx/interface/goals/BAS_Republicanism_Through_Confessionalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Rightful_Place_Navarre_Helm"
+		texturefile = "gfx/interface/goals/BAS_Rightful_Place_Navarre_Helm.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Santiago_Aznar_Elected"
+		texturefile = "gfx/interface/goals/BAS_Santiago_Aznar_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Santiago_Meabe_Elected"
+		texturefile = "gfx/interface/goals/BAS_Santiago_Meabe_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Scientific_Patriotism_Eusko_Ikaskuntza"
+		texturefile = "gfx/interface/goals/BAS_Scientific_Patriotism_Eusko_Ikaskuntza.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Second_Election"
+		texturefile = "gfx/interface/goals/BAS_Second_Election.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Secure_Nekazari_Support"
+		texturefile = "gfx/interface/goals/BAS_Secure_Nekazari_Support.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Seduce_Solidarists_Our_Side"
+		texturefile = "gfx/interface/goals/BAS_Seduce_Solidarists_Our_Side.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Sole_Drivers_Euskadian_Unitarianism"
+		texturefile = "gfx/interface/goals/BAS_Sole_Drivers_Euskadian_Unitarianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Solidarity_Before_Paternalism_Marxism"
+		texturefile = "gfx/interface/goals/BAS_Solidarity_Before_Paternalism_Marxism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Sons_Sabino_Together_Once_More"
+		texturefile = "gfx/interface/goals/BAS_Sons_Sabino_Together_Once_More.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Tomas_Bilbao_Hospitalet_Elected"
+		texturefile = "gfx/interface/goals/BAS_Tomas_Bilbao_Hospitalet_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Transpartisan_Aberzalism"
+		texturefile = "gfx/interface/goals/BAS_Transpartisan_Aberzalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Truly_Basque_Revolution"
+		texturefile = "gfx/interface/goals/BAS_Truly_Basque_Revolution.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Unity_Between_Democratic_Legions"
+		texturefile = "gfx/interface/goals/BAS_Unity_Between_Democratic_Legions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Vanguard_Catholic_Europeanism"
+		texturefile = "gfx/interface/goals/BAS_Vanguard_Catholic_Europeanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Worker_Brotherhoods_Union_Cerrajera"
+		texturefile = "gfx/interface/goals/BAS_Worker_Brotherhoods_Union_Cerrajera.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Elias_Gallastegi_Elected"
+		texturefile = "gfx/interface/goals/BAS_Elias_Gallastegi_Elected.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Christ_Crimson_Heart"
+		texturefile = "gfx/interface/goals/BAS_Christ_Crimson_Heart.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Eibarian_Arsenal_Socialism"
+		texturefile = "gfx/interface/goals/BAS_Eibarian_Arsenal_Socialism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Biskaian_Heart_Europeanism"
+		texturefile = "gfx/interface/goals/BAS_Biskaian_Heart_Europeanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Crush_Solidarist_Shackles"
+		texturefile = "gfx/interface/goals/BAS_Crush_Solidarist_Shackles.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Clean_Streets_Carlist_Detritus"
+		texturefile = "gfx/interface/goals/BAS_Clean_Streets_Carlist_Detritus.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Enact_Navarran_Fueros_Once_More"
+		texturefile = "gfx/interface/goals/BAS_Enact_Navarran_Fueros_Once_More.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Cultural_Leap_Euskaltzaleen_Biltzarra"
+		texturefile = "gfx/interface/goals/BAS_Cultural_Leap_Euskaltzaleen_Biltzarra.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Crossing_Pyrenees_Euskadi_Irratiko"
+		texturefile = "gfx/interface/goals/BAS_Crossing_Pyrenees_Euskadi_Irratiko.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Basque_Future_Lurgorris_Shoulders"
+		texturefile = "gfx/interface/goals/BAS_Basque_Future_Lurgorris_Shoulders.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Ancient_Auzolan_Better_Society"
+		texturefile = "gfx/interface/goals/BAS_Ancient_Auzolan_Better_Society.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Celtic_Gateway"
+		texturefile = "gfx/interface/goals/BAS_Celtic_Gateway.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Casual_Politicking_Through_Batzokija"
+		texturefile = "gfx/interface/goals/BAS_Casual_Politicking_Through_Batzokija.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Euskadi_Under_Gods_Eternal_Grace"
+		texturefile = "gfx/interface/goals/BAS_Euskadi_Under_Gods_Eternal_Grace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Erect_Banner_Anti_Colonialism"
+		texturefile = "gfx/interface/goals/BAS_Erect_Banner_Anti_Colonialism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Between_Two_Vows_Gernika"
+		texturefile = "gfx/interface/goals/BAS_Between_Two_Vows_Gernika.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Basque_Air_Force"
+		texturefile = "gfx/interface/goals/BAS_Basque_Air_Force.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Battle_Bikers_Ertzana"
+		texturefile = "gfx/interface/goals/BAS_Battle_Bikers_Ertzana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Benefits_Mendigoixale_Culture"
+		texturefile = "gfx/interface/goals/BAS_Benefits_Mendigoixale_Culture.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Bilbaos_Gauntlet_Steel"
+		texturefile = "gfx/interface/goals/BAS_Bilbaos_Gauntlet_Steel.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Centralisation_Euzko_Aberkoi_Batza"
+		texturefile = "gfx/interface/goals/BAS_Centralisation_Euzko_Aberkoi_Batza.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Eibars_Master_Weaponsmiths"
+		texturefile = "gfx/interface/goals/BAS_Eibars_Master_Weaponsmiths.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Eusko_Gudariak"
+		texturefile = "gfx/interface/goals/BAS_Eusko_Gudariak.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Eusko_Itsas_Gudarostea"
+		texturefile = "gfx/interface/goals/BAS_Eusko_Itsas_Gudarostea.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Footsteps_Wolf_Las_Amezcoas"
+		texturefile = "gfx/interface/goals/BAS_Footsteps_Wolf_Las_Amezcoas.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Glorification_Gudari"
+		texturefile = "gfx/interface/goals/BAS_Glorification_Gudari.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Iron_Ring_Hardened_Once_More"
+		texturefile = "gfx/interface/goals/BAS_Iron_Ring_Hardened_Once_More.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Memory_Txapelgorri"
+		texturefile = "gfx/interface/goals/BAS_Memory_Txapelgorri.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Mobile_Warfare_Lantzariak"
+		texturefile = "gfx/interface/goals/BAS_Mobile_Warfare_Lantzariak.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Sacred_Sentinels_Gernikas_Tree"
+		texturefile = "gfx/interface/goals/BAS_Sacred_Sentinels_Gernikas_Tree.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Sanchos_Sons_Warpath_Once_Again"
+		texturefile = "gfx/interface/goals/BAS_Sanchos_Sons_Warpath_Once_Again.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Arsenal_Fit_Abertzales"
+		texturefile = "gfx/interface/goals/BAS_Arsenal_Fit_Abertzales.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Cry_Freedom_Euskadi"
+		texturefile = "gfx/interface/goals/BAS_Cry_Freedom_Euskadi.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Emergency_Expansion_Iron_Ring"
+		texturefile = "gfx/interface/goals/BAS_Emergency_Expansion_Iron_Ring.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Examine_Cantabrian_Sea_Fleet"
+		texturefile = "gfx/interface/goals/BAS_Examine_Cantabrian_Sea_Fleet.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Example_Amuategui_Shocktroopers"
+		texturefile = "gfx/interface/goals/BAS_Example_Amuategui_Shocktroopers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Ferrocarriles_Vascongados"
+		texturefile = "gfx/interface/goals/BAS_Ferrocarriles_Vascongados.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Generational_Experience_Arrantzales"
+		texturefile = "gfx/interface/goals/BAS_Generational_Experience_Arrantzales.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Great_Enemy_Falters"
+		texturefile = "gfx/interface/goals/BAS_Great_Enemy_Falters.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Iron_Ring_Bilbo"
+		texturefile = "gfx/interface/goals/BAS_Iron_Ring_Bilbo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Lethal_Weapons_Llama_Star"
+		texturefile = "gfx/interface/goals/BAS_Lethal_Weapons_Llama_Star.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Minas_Rodalquilar"
+		texturefile = "gfx/interface/goals/BAS_Minas_Rodalquilar.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Nationalize_Deustuko_Unibertsitatea"
+		texturefile = "gfx/interface/goals/BAS_Nationalize_Deustuko_Unibertsitatea.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Ramon_Sotas_Bounty"
+		texturefile = "gfx/interface/goals/BAS_Ramon_Sotas_Bounty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Set_Up_Defense_Juntas_Bilbo"
+		texturefile = "gfx/interface/goals/BAS_Set_Up_Defense_Juntas_Bilbo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_BAS_Thin_Line_Ertzana"
+		texturefile = "gfx/interface/goals/BAS_Thin_Line_Ertzana.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Control_Corruption_Countryside"
+		texturefile = "gfx/interface/goals/SPR_Control_Corruption_Countryside.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Marching_onwards"
+		texturefile = "gfx/interface/goals/SPR_Marching_onwards.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Develop_loyal_regions"
+		texturefile = "gfx/interface/goals/SPR_Develop_loyal_regions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Organic_democracy"
+		texturefile = "gfx/interface/goals/SPR_Organic_democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Generation_of_98"
+		texturefile = "gfx/interface/goals/SPR_Generation_of_98.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Euthanize_republicanism"
+		texturefile = "gfx/interface/goals/SPR_Euthanize_republicanism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Serving_his_majesty"
+		texturefile = "gfx/interface/goals/SPR_Serving_his_majesty.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Leaving_elitism_behind"
+		texturefile = "gfx/interface/goals/SPR_Leaving_elitism_behind.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Struggle_against_tyranny"
+		texturefile = "gfx/interface/goals/SPR_Struggle_against_tyranny.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Nudge_masses_to_monarchy"
+		texturefile = "gfx/interface/goals/SPR_Nudge_masses_to_monarchy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Marching_onwards"
+		texturefile = "gfx/interface/goals/SPR_Marching_onwards.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Invisible_hand_unbound"
+		texturefile = "gfx/interface/goals/SPR_Invisible_hand_unbound.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Allure_Windsors"
+		texturefile = "gfx/interface/goals/FIN_Allure_Windsors.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_God_Heaven_Matti_Earth"
+		texturefile = "gfx/interface/goals/FIN_God_Heaven_Matti_Earth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Authentic_Finnish_Aristocracy"
+		texturefile = "gfx/interface/goals/FIN_Authentic_Finnish_Aristocracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Legitimate_House_Klemettila"
+		texturefile = "gfx/interface/goals/FIN_Legitimate_House_Klemettila.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Second_Gustavian_Era"
+		texturefile = "gfx/interface/goals/FIN_Second_Gustavian_Era.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Patriotic_Protectionism_Prosperity"
+		texturefile = "gfx/interface/goals/FIN_Patriotic_Protectionism_Prosperity.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Unity_Through_Eccentric_Gentleman"
+		texturefile = "gfx/interface/goals/FIN_Unity_Through_Eccentric_Gentleman.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Desert_Firewater"
+		texturefile = "gfx/interface/goals/FIN_Desert_Firewater.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Regal_Progressive_Ruralism"
+		texturefile = "gfx/interface/goals/FIN_Regal_Progressive_Ruralism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Cabinet_National_Salvation"
+		texturefile = "gfx/interface/goals/FIN_Cabinet_National_Salvation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Matti_Apostle_Peace"
+		texturefile = "gfx/interface/goals/FIN_Matti_Apostle_Peace.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_King_Aether"
+		texturefile = "gfx/interface/goals/FIN_King_Aether.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Finalizing_Alkios_Vision_Europe"
+		texturefile = "gfx/interface/goals/FIN_Finalizing_Alkios_Vision_Europe.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Fourth_Clover_Leaf_Nordic_Monarchies"
+		texturefile = "gfx/interface/goals/FIN_Fourth_Clover_Leaf_Nordic_Monarchies.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Orphan_Lord_His_Loyal_Agrarians"
+		texturefile = "gfx/interface/goals/FIN_Orphan_Lord_His_Loyal_Agrarians.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_FIN_Unlikely_Coronation"
+		texturefile = "gfx/interface/goals/FIN_Unlikely_Coronation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_true_democratic_monarchists"
+		texturefile = "gfx/interface/goals/SPR_The_true_democratic_monarchists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Stable_ship"
+		texturefile = "gfx/interface/goals/SPR_Stable_ship.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_A_new_spain_emerges"
+		texturefile = "gfx/interface/goals/SPR_A_new_spain_emerges.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Cultural_reimagination"
+		texturefile = "gfx/interface/goals/SPR_Cultural_reimagination.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Individual_through_nation"
+		texturefile = "gfx/interface/goals/SPR_Individual_through_nation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Popular_action_vs_obscurantism"
+		texturefile = "gfx/interface/goals/SPR_Popular_action_vs_obscurantism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Rationalism_ousts_rejuvenation"
+		texturefile = "gfx/interface/goals/SPR_Rationalism_ousts_rejuvenation.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_One_and_multiple"
+		texturefile = "gfx/interface/goals/SPR_One_and_multiple.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Deal_with_the_crown"
+		texturefile = "gfx/interface/goals/SPR_Deal_with_the_crown.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Progressive_Spain"
+		texturefile = "gfx/interface/goals/SPR_Progressive_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Stable_ship"
+		texturefile = "gfx/interface/goals/SPR_Stable_ship.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Spirit_of_31"
+		texturefile = "gfx/interface/goals/SPR_Spirit_of_31.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Church_out_of_schools"
+		texturefile = "gfx/interface/goals/SPR_Church_out_of_schools.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Gentle_hand_with_minorities"
+		texturefile = "gfx/interface/goals/SPR_Gentle_hand_with_minorities.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Sweep_away_officers"
+		texturefile = "gfx/interface/goals/SPR_Sweep_away_officers.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_The_monster_wakes"
+		texturefile = "gfx/interface/goals/SPR_The_monster_wakes.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Champions_of_popular_front"
+		texturefile = "gfx/interface/goals/SPR_Champions_of_popular_front.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Social_security"
+		texturefile = "gfx/interface/goals/SPR_Social_security.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Progressive_Spain"
+		texturefile = "gfx/interface/goals/SPR_Progressive_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Monarchist_Spain"
+		texturefile = "gfx/interface/goals/SPR_Monarchist_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Judgement_day_to_carlists"
+		texturefile = "gfx/interface/goals/SPR_Judgement_day_to_carlists.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Our_holy_benefactor"
+		texturefile = "gfx/interface/goals/SPR_Our_holy_benefactor.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Beyond_social_catholicism"
+		texturefile = "gfx/interface/goals/SPR_Beyond_social_catholicism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Moderate_greenshirt_actions"
+		texturefile = "gfx/interface/goals/SPR_Moderate_greenshirt_actions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Dismantle_big_tent"
+		texturefile = "gfx/interface/goals/SPR_Dismantle_big_tent.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Woo_radicals_and_agrarians"
+		texturefile = "gfx/interface/goals/SPR_Woo_radicals_and_agrarians.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Social_Catholicism"
+		texturefile = "gfx/interface/goals/SPR_Social_Catholicism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Bulwark_of_monarchism"
+		texturefile = "gfx/interface/goals/SPR_Bulwark_of_monarchism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Moderate_Spain"
+		texturefile = "gfx/interface/goals/SPR_Moderate_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Iberian_prison_of_nations"
+		texturefile = "gfx/interface/goals/SPR_Iberian_prison_of_nations.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Economic_democratization"
+		texturefile = "gfx/interface/goals/SPR_Economic_democratization.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Monarchism_redeemed"
+		texturefile = "gfx/interface/goals/SPR_Monarchism_redeemed.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Moderate_center_saves_Spain"
+		texturefile = "gfx/interface/goals/SPR_Moderate_center_saves_Spain.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Purge_firebrands"
+		texturefile = "gfx/interface/goals/SPR_Purge_firebrands.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Bring_Maurist_sons_home"
+		texturefile = "gfx/interface/goals/SPR_Bring_Maurist_sons_home.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_True_Moderate_Catholic_Party"
+		texturefile = "gfx/interface/goals/SPR_True_Moderate_Catholic_Party.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_SPR_Take_notes_of_disaster"
+		texturefile = "gfx/interface/goals/SPR_Take_notes_of_disaster.png"
+	}
+	
+	### Joint Civil War Tree ###
+	
+	SpriteType = {
+		name = "GFX_goal_SCW_Joint_the_final_fall"
+		texturefile = "gfx/interface/goals/SCW_Joint_the_final_fall.png"
+	}
+	
+	### Rif ###
+	
+	SpriteType = {
+		name = "GFX_goal_RIF_The_Protectorate"
+		texturefile = "gfx/interface/goals/RIF_The_Protectorate.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_RIF_True_Loyalties"
+		texturefile = "gfx/interface/goals/RIF_True_Loyalties.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_RIF_True_Loyalties_Kill_CNT"
+		texturefile = "gfx/interface/goals/RIF_True_Loyalties_Kill_CNT.png"
+	}
+	
+	### Galicia ###
+	
+	SpriteType = {
+		name = "GFX_goal_GLC_Aesthetic_totalism"
+		texturefile = "gfx/interface/goals/GLC_Aesthetic_totalism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Against_communards"
+		texturefile = "gfx/interface/goals/GLC_Against_communards.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Agrarianism_and_laborism"
+		texturefile = "gfx/interface/goals/GLC_Agrarianism_and_laborism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Agrarians_of_PRA"
+		texturefile = "gfx/interface/goals/GLC_Agrarians_of_PRA.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Aristocratic_and_populist"
+		texturefile = "gfx/interface/goals/GLC_Aristocratic_and_populist.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Atlantic_future_celtic_past"
+		texturefile = "gfx/interface/goals/GLC_Atlantic_future_celtic_past.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Balance_regional_committees"
+		texturefile = "gfx/interface/goals/GLC_Balance_regional_committees.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Bastion_of_PRNG"
+		texturefile = "gfx/interface/goals/GLC_Bastion_of_PRNG.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Bergson_Hegel"
+		texturefile = "gfx/interface/goals/GLC_Bergson_Hegel.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Catholic_workers_action"
+		texturefile = "gfx/interface/goals/GLC_Catholic_workers_action.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Celto_german_blood"
+		texturefile = "gfx/interface/goals/GLC_Celto_german_blood.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Conservative_concordat"
+		texturefile = "gfx/interface/goals/GLC_Conservative_concordat.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Cooperative_economy"
+		texturefile = "gfx/interface/goals/GLC_Cooperative_economy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Corporatist_democracy"
+		texturefile = "gfx/interface/goals/GLC_Corporatist_democracy.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Defenders_of_dionysos"
+		texturefile = "gfx/interface/goals/GLC_Defenders_of_dionysos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Eject_extremists_from_culture"
+		texturefile = "gfx/interface/goals/GLC_Eject_extremists_from_culture.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Emerald_green_galicia"
+		texturefile = "gfx/interface/goals/GLC_Emerald_green_galicia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Federal_and_liberal_paradise"
+		texturefile = "gfx/interface/goals/GLC_Federal_and_liberal_paradise.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Federalists_of_ORGA_victory"
+		texturefile = "gfx/interface/goals/GLC_Federalists_of_ORGA_victory.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Free_market_reaches_Galicia"
+		texturefile = "gfx/interface/goals/GLC_Free_market_reaches_Galicia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Freedom_for_unconditional_slaves"
+		texturefile = "gfx/interface/goals/GLC_Freedom_for_unconditional_slaves.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Galician_in_art_spanish_in_politico"
+		texturefile = "gfx/interface/goals/GLC_Galician_in_art_spanish_in_politico.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Galicianized_church"
+		texturefile = "gfx/interface/goals/GLC_Galicianized_church.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Heralds_of_galicianism"
+		texturefile = "gfx/interface/goals/GLC_Heralds_of_galicianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Ignite_souls"
+		texturefile = "gfx/interface/goals/GLC_Ignite_souls.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Libertade_patea"
+		texturefile = "gfx/interface/goals/GLC_Libertade_patea.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Lusitania_dreaming"
+		texturefile = "gfx/interface/goals/GLC_Lusitania_dreaming.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Moderate_risco_bros"
+		texturefile = "gfx/interface/goals/GLC_Moderate_risco_bros.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Nationalist_federalist_canyon"
+		texturefile = "gfx/interface/goals/GLC_Nationalist_federalist_canyon.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_New_lords_of_earth"
+		texturefile = "gfx/interface/goals/GLC_New_lords_of_earth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_No_political_playboys"
+		texturefile = "gfx/interface/goals/GLC_No_political_playboys.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_No_secular_subversions"
+		texturefile = "gfx/interface/goals/GLC_No_secular_subversions.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_O_meson_dos_ermos"
+		texturefile = "gfx/interface/goals/GLC_O_meson_dos_ermos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Os_caminhos"
+		texturefile = "gfx/interface/goals/GLC_Os_caminhos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Patriarchs_choice"
+		texturefile = "gfx/interface/goals/GLC_Patriarchs_choice.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Pious_sons"
+		texturefile = "gfx/interface/goals/GLC_Pious_sons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Purge_spanish_pariah_status"
+		texturefile = "gfx/interface/goals/GLC_Purge_spanish_pariah_status.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Rationalism_of_galicia"
+		texturefile = "gfx/interface/goals/GLC_Rationalism_of_galicia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Red_chief"
+		texturefile = "gfx/interface/goals/GLC_Red_chief.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Red_shade"
+		texturefile = "gfx/interface/goals/GLC_Red_shade.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Regal_coalition"
+		texturefile = "gfx/interface/goals/GLC_Regal_coalition.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Sanctifiers_of_land"
+		texturefile = "gfx/interface/goals/GLC_Sanctifiers_of_land.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Schism_of_bases"
+		texturefile = "gfx/interface/goals/GLC_Schism_of_bases.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Scientific_seminario"
+		texturefile = "gfx/interface/goals/GLC_Scientific_seminario.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Shelter_wayward_sons"
+		texturefile = "gfx/interface/goals/GLC_Shelter_wayward_sons.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Shield_of_the_right"
+		texturefile = "gfx/interface/goals/GLC_Shield_of_the_right.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Speartip_of_maximism"
+		texturefile = "gfx/interface/goals/GLC_Speartip_of_maximism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_VNG_takes_lead"
+		texturefile = "gfx/interface/goals/GLC_VNG_takes_lead.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Woo_sons_of_carlos"
+		texturefile = "gfx/interface/goals/GLC_Woo_sons_of_carlos.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Wow_more_catholic_corporatism_thanks_to_DG"
+		texturefile = "gfx/interface/goals/GLC_Wow_more_catholic_corporatism_thanks_to_DG.png"
+	}
+	
+	SpriteType = {
+		name = "GFX_goal_GLC_End_of_seculos_escuros"
+		texturefile = "gfx/interface/goals/GLC_End_of_seculos_escuros.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_New_Batallon_Literario"
+		texturefile = "gfx/interface/goals/GLC_New_Batallon_Literario.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Cuban_diaspora_returns"
+		texturefile = "gfx/interface/goals/GLC_Cuban_diaspora_returns.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Crown_of_atlantic_coast"
+		texturefile = "gfx/interface/goals/GLC_Crown_of_atlantic_coast.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Haven_of_exiled_Republicans"
+		texturefile = "gfx/interface/goals/GLC_Haven_of_exiled_Republicans.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Carcass_of_castilian_imperialism"
+		texturefile = "gfx/interface/goals/GLC_Carcass_of_castilian_imperialism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Guardias_out_of_spanish_control"
+		texturefile = "gfx/interface/goals/GLC_Guardias_out_of_spanish_control.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Flames_of_galicianism"
+		texturefile = "gfx/interface/goals/GLC_Flames_of_galicianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Second_rexurdimento"
+		texturefile = "gfx/interface/goals/GLC_Second_rexurdimento.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Irmandinos_ride_to_ruin"
+		texturefile = "gfx/interface/goals/GLC_Irmandinos_ride_to_ruin.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Brothers_at_the_end_of_earth"
+		texturefile = "gfx/interface/goals/GLC_Brothers_at_the_end_of_earth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Action_as_engine"
+		texturefile = "gfx/interface/goals/GLC_Action_as_engine.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Big_Tent_pg_remains"
+		texturefile = "gfx/interface/goals/GLC_Big_Tent_pg_remains.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Challenge_invasive_tongue"
+		texturefile = "gfx/interface/goals/GLC_Challenge_invasive_tongue.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Eliminate_racism"
+		texturefile = "gfx/interface/goals/GLC_Eliminate_racism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_End_foro_contract"
+		texturefile = "gfx/interface/goals/GLC_End_foro_contract.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Hegemony_of_progress"
+		texturefile = "gfx/interface/goals/GLC_Hegemony_of_progress.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Kindling_mocedades_fire"
+		texturefile = "gfx/interface/goals/GLC_Kindling_mocedades_fire.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_pluralist_utopia"
+		texturefile = "gfx/interface/goals/GLC_pluralist_utopia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Torch_of_nationalism_never_dims"
+		texturefile = "gfx/interface/goals/GLC_Torch_of_nationalism_never_dims.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Voice_of_galicianism"
+		texturefile = "gfx/interface/goals/GLC_Voice_of_galicianism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Atone_for_lerrouxismo"
+		texturefile = "gfx/interface/goals/GLC_Atone_for_lerrouxismo.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Cleansed_of_literary_elitism"
+		texturefile = "gfx/interface/goals/GLC_Cleansed_of_literary_elitism.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_humble_nationalism_of_galicia"
+		texturefile = "gfx/interface/goals/GLC_humble_nationalism_of_galicia.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Peasants_of_many_forms"
+		texturefile = "gfx/interface/goals/GLC_Peasants_of_many_forms.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_PRAG_wins"
+		texturefile = "gfx/interface/goals/GLC_PRAG_wins.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Redeemers_of_earth"
+		texturefile = "gfx/interface/goals/GLC_Redeemers_of_earth.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Remove_leeches"
+		texturefile = "gfx/interface/goals/GLC_Remove_leeches.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Rise_of_green_republic"
+		texturefile = "gfx/interface/goals/GLC_Rise_of_green_republic.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Teis_directory"
+		texturefile = "gfx/interface/goals/GLC_Teis_directory.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Venerate_martyrs"
+		texturefile = "gfx/interface/goals/GLC_Venerate_martyrs.png"
+	}
+	SpriteType = {
+		name = "GFX_goal_GLC_Nos_Nomeamonos"
+		texturefile = "gfx/interface/goals/GLC_Nos_Nomeamonos.png"
+	}
+}

@@ -1,0 +1,467 @@
+﻿###########################
+# German Mitteleuropa and Zollverein Events
+###########################
+# By Zarasophos and Zankoas
+###########################
+
+add_namespace = germit
+
+country_event = { #Leaving Mitteleuropa
+	id = germit.4
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.4" }
+	title = germit.4.t
+
+	desc = {
+		text = germit.4.d.GER_is_dead
+		trigger = {
+			NOT = { country_exists = GER }
+		}
+	}
+	desc = {
+		text = germit.4.d.socialist
+		trigger = {
+			country_exists = GER
+			AND = {
+				has_socialist_government = yes
+				NOT = { tag = SPR }
+			}
+		}
+	}
+	desc = {
+		text = germit.4.d.war_with_GER
+		trigger = {
+			has_socialist_government = no
+			has_war_with = GER
+		}
+	}
+	desc = {
+		text = germit.4.d.allied_with_rival
+		trigger = {
+			has_socialist_government = no
+			NOT = { has_war_with = GER }
+			AND = {
+				is_in_faction = yes
+				NOT = { is_in_faction_with = GER }
+			}
+		}
+	}
+	desc = {
+		text = germit.4.d.left_mitteleuropa
+		trigger = {
+			has_socialist_government = no
+			NOT = {
+				has_war_with = GER
+				has_country_flag = GER_kicked_from_mitteleuropa
+			}
+			is_in_faction = no
+		}
+	}
+	desc = {
+		text = germit.4.d.kicked_out
+		trigger = {
+			has_country_flag = GER_kicked_from_mitteleuropa
+		}
+	}
+
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	trigger = {
+		GER_is_in_mitteleuropa = yes
+	}
+
+	option = {
+		name = germit.4.a
+		GER_remove_from_mitteleuropa = yes
+		if = {
+			limit = {
+				NOT = {
+					has_war_with = GER
+					has_country_flag = GER_kicked_from_mitteleuropa
+				}
+			}
+			GER = { country_event = germit.5 }
+		}
+		clr_country_flag = GER_kicked_from_mitteleuropa
+	}
+}
+
+country_event = { #FROM Leaves Mitteleuropa!
+	id = germit.5
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.5" }
+	title = germit.5.t
+
+	desc = {
+		text = germit.5.d.socialist
+		trigger = {
+			FROM = { has_socialist_government = yes }
+		}
+	}
+	desc = {
+		text = germit.5.d.allied_with_rival
+		trigger = {
+			FROM = {
+				has_socialist_government = no
+				AND = {
+					is_in_faction = yes
+					NOT = { is_in_faction_with = GER }
+				}
+			}
+		}
+	}
+	desc = {
+		text = germit.5.d.left_mitteleuropa
+		trigger = {
+			FROM = {
+				has_socialist_government = no
+				is_in_faction = no
+			}
+		}
+	}
+
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Yes
+		name = germit.5.a
+		if = {
+			limit = {
+				FROM = { has_socialist_government = yes }
+			}
+			add_opinion_modifier = {
+				target = FROM
+				modifier = KR_outraged
+			}
+		}
+		else = {
+			add_opinion_modifier = {
+				target = FROM
+				modifier = KR_hates_govt
+			}
+		}
+	}
+}
+
+country_event = { #Join Mitteleuropa?
+	id = germit.6
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.6" }
+	title = germit.6.t
+
+	desc = {
+		text = germit.6.d.independent
+		trigger = { is_subject = no }
+	}
+	desc = {
+		text = germit.6.d.subject
+		trigger = { is_subject = yes }
+	}
+
+	picture = GFX_report_event_generic_read_write
+
+	trigger = {
+		is_in_faction_with = GER
+		GER_is_in_mitteleuropa = no
+		NOT = {
+			has_country_flag = GER_kicked_from_mitteleuropa
+			has_country_flag = UKR_has_left_mitteleuropa
+			any_enemy_country = { is_ally_with = GER }
+		}
+	}
+
+	is_triggered_only = yes
+
+	option = { # Yes
+		name = germit.6.a
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = GER_mitteleuropa
+					option = GER_MITTELEUROPA_NOT_STONKS
+				}
+			}
+			modifier = {
+				factor = 0
+				tag = ROM
+				is_subject = no
+			}
+		}
+		add_political_power = -25
+		GER_add_to_mitteleuropa = yes
+		if = {
+			limit = { is_subject = no }
+			GER = {
+				country_event = { id = germit.7 days = 1 }
+			}
+		}
+		hidden_effect = {
+			every_subject_country = { country_event = germit.6 }
+		}
+	}
+
+	option = { # No
+		name = germit.6.b
+		trigger = { is_subject = no }
+		ai_chance = {
+			factor = 20
+			modifier = {
+				factor = 0
+				ic_ratio = { tag = GER ratio < 0.1 }
+			}
+			modifier = {
+				factor = 0
+				tag = HOL
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = {
+					rule = GER_mitteleuropa
+					option = GER_MITTELEUROPA_STONKS
+				}
+			}
+		}
+		add_political_power = 25
+		GER = {
+			country_event = { id = germit.8 days = 1 }
+		}
+	}
+}
+
+country_event = { #FROM accepts
+	id = germit.7
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.7" }
+	title = germit.7.t
+	desc = germit.7.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Yes
+		name = germit.7.a
+		add_opinion_modifier = {
+			target = FROM
+			modifier = KR_pleased
+		}
+	}
+}
+
+country_event = { #FROM does not accept
+	id = germit.8
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.8" }
+	title = germit.8.t
+	desc = germit.8.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+
+	option = { # Yes
+		name = germit.8.a
+		add_opinion_modifier = {
+			target = FROM
+			modifier = KR_disapproves_of_govt
+		}
+	}
+}
+
+#country_event = { # Lithuanian Air Lines Unique Investment
+#	id = germit.20
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.20" }
+#	title = germit.20.t
+#	desc = germit.20.d
+#	picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = { # Nice
+#		name = germit.20.a
+#		add_political_power = 10
+#	}
+#}
+
+#country_event = { # Naumann Event
+#	id = germit.21
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.21" }
+#	title = germit.21.t
+#	desc = germit.21.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = { # Nice
+#		name = germit.21.a
+#		add_political_power = 10
+#	}
+#}
+
+country_event = { # Tariff Event
+	id = germit.22
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.22" }
+	title = germit.22.t
+	desc = germit.22.d
+	picture = GFX_report_event_GER_Tarif
+
+	is_triggered_only = yes
+
+	option = { # Keep them
+		name = germit.22.a
+		custom_effect_tooltip = GER_decrease_mittel_buff_tt
+		custom_effect_tooltip = GER_high_tariffs_tooltip
+		set_country_flag = GER_mitteleuropa_high_tariffs
+		hidden_effect = {
+			GER_decrease_mitteleuropa_buff = yes
+			GER_recalculate_mitteleuropa_effects = yes
+		}
+		add_political_power = -40
+	}
+	
+	option = { # Lower them
+		name = germit.22.b
+		set_country_flag = GER_mitteleuropa_modest_tariffs
+		custom_effect_tooltip = GER_modest_tariffs_tooltip
+		add_political_power = -25
+		hidden_effect = {
+			GER_recalculate_mitteleuropa_effects = yes
+		}
+	}
+	
+	option = { # Slash them
+		name = germit.22.c
+		custom_effect_tooltip = GER_increase_mittel_buff_tt
+		custom_effect_tooltip = GER_low_tariffs_tooltip
+		set_country_flag = GER_mitteleuropa_low_tariffs
+		hidden_effect = {
+			GER_increase_mitteleuropa_buff = yes
+			GER_recalculate_mitteleuropa_effects = yes
+		}
+		add_political_power = -70
+	}
+}
+
+#country_event = { # Targeted Investment WIP
+#	id = germit.23
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.23" }
+#	title = germit.23.t
+#	desc = germit.23.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = { # Keep them
+#		name = germit.23.a
+#	}
+#}
+
+#country_event = { # Mitteleuropan Army WIP
+#	id = germit.24
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.24" }
+#	title = germit.24.t
+#	desc = germit.24.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = { # Keep them
+#		name = germit.24.a
+#	}
+#}
+
+#country_event = { # Palast Europas
+#	id = germit.25
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.25" }
+#	title = germit.25.t
+#	desc = germit.25.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = { # Neo-Baroque
+#		name = germit.25.a
+#		activate_decision = GER_neobaroque_palast
+#	}
+#	
+#	option = { # Neo-Romanesque
+#		name = germit.25.b
+#		activate_decision = GER_neoromanesque_palast
+#	}
+#	
+#	option = { # Bauhaus
+#		name = germit.25.c
+#		activate_decision = GER_bauhaus_palast
+#	}
+#}
+
+#country_event = { # Palast Europas - Neo Baroque
+#	id = germit.26
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.26" }
+#	title = germit.26.t
+#	desc = germit.26.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = {
+#		name = germit.26.a
+#		activate_decision = GER_neobaroque_palast
+#	}
+#}
+
+#country_event = { # Palast Europas - Neo Romanesque
+#	id = germit.27
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.27" }
+#	title = germit.27.t
+#	desc = germit.27.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = {
+#		name = germit.27.a
+#		activate_decision = GER_neoromanesque_palast
+#	}
+#}
+
+#country_event = { # Palast Europas - Bauhaus
+#	id = germit.28
+#	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.28" }
+#	title = germit.28.t
+#	desc = germit.28.d
+#####picture = GFX_report_event_LIT_Lithuanian_Air_Lines
+#
+#	is_triggered_only = yes
+#
+#	option = {
+#		name = germit.28.a
+#		activate_decision = GER_bauhaus_palast
+#	}
+#}
+
+country_event = { # KWS Investments in the Country
+	id = germit.29
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.29" }
+	title = germit.29.t
+	desc = germit.29.d
+	picture = GFX_report_event_GER_KWS_Medal
+
+	is_triggered_only = yes
+
+	option = {
+		name = germit.29.a
+	}
+}
+
+country_event = { # Bismarckian Paternalism in the Country
+	id = germit.30
+	immediate = { log = "[GetDateText]: [Root.GetName]: event germit.30" }
+	title = germit.30.t
+	desc = germit.30.d
+	picture = GFX_report_event_GER_Bismarck_Hat
+
+	is_triggered_only = yes
+
+	option = {
+		name = germit.30.a
+	}
+}

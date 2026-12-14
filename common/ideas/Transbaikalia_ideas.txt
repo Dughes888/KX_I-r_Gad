@@ -1,0 +1,199 @@
+### Russian Minors ideas by soclib 
+
+ideas = {
+	country = {
+		### Buryatia ###
+		TRB_Militant_Atheists_Resistance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Militant_Atheists_Resistance"}
+			picture = BRY_Militant_Atheists_Resistance_idea
+			allowed = { always = no }
+			available = {
+				NOT = { has_government = totalist }
+			}
+			modifier = {
+				totalist_drift = 0.05
+				stability_weekly_factor = -0.0015
+				war_support_weekly_factor = -0.0015
+			}
+		}
+		TRB_Cossacks_Resistance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Cossacks_Resistance"}
+			picture = TRM_semyenov_loyalists
+			allowed = { always = no }
+            modifier = {
+				stability_factor = -0.13
+				war_support_factor = -0.3
+			}
+		}
+		TRB_Buryat_Resistance = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Buryat_Resistance"}
+			picture = BRY_Buryat_Resistance_idea
+			allowed = { always = no }
+            modifier = {
+				stability_factor = -0.3
+				war_support_factor = -0.13
+			}
+		}
+		TRB_Military_District = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Military_District"}
+			picture = BRY_Military_District_idea
+			available = {
+				is_subject_of = TRM
+			}
+			allowed = { always = no }
+            modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.15
+			}
+		}		
+		TRB_Cossack_Parliament = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Cossack_Parliament"}
+			picture = HOL_workplace_democracy
+			allowed = { always = no }
+            allowed = { always = no }
+			available = {
+				NOT = { has_government = totalist }
+			}
+			modifier = {
+				stability_weekly_factor = 0.0015
+				political_power_gain = 0.25
+			}
+		}
+		TRB_Cossack_Army_1 = { #initial
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Cossack_Army_1"}
+			name = TRB_Cossack_Army
+			available = {
+				NOT = { has_government = totalist }
+			}
+			picture = ETH_national_studs
+			allowed = { always = no }
+            modifier = {
+				unit_limit_bonus = 15
+				army_core_attack_factor = 0.025
+				army_core_defence_factor = 0.025
+				modifier_army_sub_unit_category_mobile_infantry_attack_factor = 0.1
+				modifier_army_sub_unit_category_mobile_infantry_defence_factor = 0.1
+			}
+		}
+		TRB_Cossack_Army_2 = { #spendings
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Cossack_Army_2"}
+			name = TRB_Cossack_Army
+			available = {
+				NOT = { has_government = totalist }
+			}
+			picture = ETH_national_studs
+			allowed = { always = no }
+            modifier = {
+				unit_limit_bonus = 15
+				army_core_attack_factor = 0.025
+				army_core_defence_factor = 0.025
+				modifier_army_sub_unit_category_mobile_infantry_attack_factor = 0.03
+				modifier_army_sub_unit_category_mobile_infantry_defence_factor = 0.03
+				production_speed_arms_factory_factor = 0.1
+				production_speed_infrastructure_factor = 0.07
+			}
+		}
+		TRB_Cossack_Army_3 = { #improve cavalry
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Cossack_Army_3"}
+			name = TRB_Cossack_Army
+			available = {
+				NOT = { has_government = totalist }
+			}
+			picture = ETH_national_studs
+			allowed = { always = no }
+            modifier = {
+				unit_limit_bonus = 15
+				army_core_attack_factor = 0.025
+				army_core_defence_factor = 0.025
+				modifier_army_sub_unit_category_mobile_infantry_attack_factor = 0.07
+				modifier_army_sub_unit_category_mobile_infantry_defence_factor = 0.07
+				production_speed_arms_factory_factor = 0.1
+				production_speed_infrastructure_factor = 0.07
+			}
+		}			
+		TRB_lessons_siberia = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_lessons_siberia"}
+			picture = TRM_Siberian_Army
+			name = BRY_lessons_siberia
+			available = {
+				NOT = { has_government = totalist }
+			}
+			allowed = { always = no }
+            modifier = {
+				acclimatization_cold_climate_gain_factor = 0.15
+				winter_attrition_factor = -0.1
+				attrition = -0.1
+				army_org_factor = 0.04
+				out_of_supply_factor = -0.05
+			}
+		}
+		TRB_Socialist_Army_1 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Socialist_Army_1"}
+			picture = BRY_nra_idea
+			name = TRB_Socialist_Army_idea
+			allowed = { always = no }
+            modifier = {
+				army_org_factor = -0.1
+				army_morale_factor = -0.1
+				experience_gain_army_factor = 0.15
+			}
+		}
+		TRB_Socialist_Army_2 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Socialist_Army_2"}
+			picture = BRY_nra_idea
+			name = TRB_Socialist_Army_idea
+			allowed = { always = no }
+            modifier = {
+				experience_gain_army_factor = 0.15
+				max_planning = 0.20
+				planning_speed = 0.20
+				army_org_factor = 0.05
+			}
+		}
+		TRB_Socialist_Army_3 = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: add idea TRB_Socialist_Army_3"}
+			picture = BRY_nra_idea
+			name = TRB_Socialist_Army_idea
+			allowed = { always = no }
+            modifier = {
+				experience_gain_army_factor = 0.15
+				max_planning = 0.20
+				planning_speed = 0.20
+				army_org_factor = 0.05
+				dig_in_speed_factor = 0.1
+				recon_factor_while_entrenched = 0.2
+				army_defence_factor = 0.1
+			}
+		}
+		
+	}
+	#############
+	# Companies #
+	#############
+	
+	#### General ####
+	industrial_concern = {
+		
+	}
+	tank_manufacturer = {
+		designer = yes
+		
+		
+	}
+	
+	materiel_manufacturer = {
+		designer = yes
+		
+				
+	}
+	#### Naval Manufacturer ####
+	naval_manufacturer = {
+		designer = yes
+		
+			
+	}
+	aircraft_manufacturer = {
+		designer = yes
+		
+	}
+}

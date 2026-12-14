@@ -1,0 +1,241 @@
+﻿# Ghana
+add_namespace = ghana
+
+country_event = { #what do
+	id = ghana.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event ghana.1" }
+	title = ghana.1.t
+	desc = ghana.1.d
+	
+	fire_only_once = yes
+
+	trigger = {
+		tag = GHA
+		is_subject = no
+	}
+
+	option = { #syndie
+		ai_chance = {
+			factor = 15
+		}
+		name = ghana.1.a
+		set_politics = {
+			ruling_party = syndicalist
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = syndicalist
+			popularity = 0.2
+		}
+		AFR_open_political_tree = yes
+		AFR_open_economy_tree = yes
+	}
+	
+	option = { #radsoc
+		name = ghana.1.b
+		ai_chance = {
+			factor = 50
+		}
+		AFR_open_political_tree = yes
+		AFR_open_economy_tree = yes
+	}
+	
+	option = { #tot
+		name = ghana.1.c
+		ai_chance = {
+			factor = 35
+		}
+		set_politics = {
+			ruling_party = totalist
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = totalist
+			popularity = 0.3
+		}
+		hidden_effect = {
+			country_event = {
+				id = ghana.2
+				days = 24
+			}
+		}
+	}
+}
+
+country_event = { #coup
+	id = ghana.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event ghana.2" }
+	title = ghana.2.t
+	desc = ghana.2.d
+	
+	fire_only_once = yes
+
+	is_triggered_only = yes
+
+	option = { #pataut
+		ai_chance = {
+			factor = 75
+		}
+		name = ghana.2.a
+		set_politics = {
+			ruling_party = paternal_autocrat
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = paternal_autocrat
+			popularity = 0.2
+		}
+		AFR_open_political_tree = yes
+		AFR_open_economy_tree = yes
+	}
+	
+	option = { #tot
+		name = ghana.2.b
+		ai_chance = {
+			factor = 25
+		}
+		AFR_open_political_tree = yes
+		AFR_open_economy_tree = yes
+	}
+}
+
+country_event = {
+	id = ghana.100
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ghana.100"}
+	title = ghana.100.t
+	desc = ghana.100.d
+	picture = GFX_report_event_LIB_refugee_crisis_debate
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		tag = GHA
+		has_government = social_conservative
+		is_subject = yes
+	}
+
+	option = {
+		name = ghana.100.a
+		ai_chance = {
+			factor = 70
+		}
+	}
+	
+	option = {
+		name = ghana.100.b
+		ai_chance = {
+			factor = 30
+		}
+		create_country_leader = {
+			name = "Nii Amaa Ollennu"
+			picture = "gfx/leaders/GHA/Portrait_GHA_Nii_Amaa_Ollennu.png"
+			expire = "1.1.1"
+			ideology = soccon_kritarchy_subtype
+		}
+	}
+}
+
+country_event = {
+	id = ghana.101
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ghana.101"}
+	title = ghana.101.t
+	desc = ghana.101.d
+	picture = GFX_report_event_LIB_refugee_crisis_debate
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		tag = GHA
+		has_government = social_democrat
+		is_subject = yes
+	}
+
+	option = {
+		name = ghana.101.a
+		ai_chance = {
+			factor = 60
+		}
+	}
+	
+	option = {
+		name = ghana.101.b
+		ai_chance = {
+			factor = 40
+		}
+		create_country_leader = {
+			name = "Joe Appiah"
+			picture = "gfx/leaders/GHA/Portrait_GHA_Joe_Appiah.png"
+			expire = "1.1.1"
+			ideology = socdem_radical_progressivism_subtype
+		}
+		set_party_name = {
+			ideology = social_democrat
+			name = GHA_social_democrat2_party
+			long_name = GHA_social_democrat2_party_long
+		}
+	}
+}
+
+country_event = {
+	id = ghana.102
+	immediate = {log = "[GetDateText]: [Root.GetName]: event ghana.102"}
+	title = ghana.102.t
+	desc = ghana.102.d
+	picture = GFX_report_event_LIB_refugee_crisis_debate
+
+	fire_only_once = yes
+	hidden = yes
+
+	trigger = {
+		tag = GHA
+		OR = {
+			has_government = totalist
+			has_government = syndicalist
+		}
+		is_subject = yes
+	}
+
+	option = {
+		name = ghana.102.a
+		ai_chance = {
+			factor = 80
+		}
+	}
+	
+	option = {
+		name = ghana.102.b
+		ai_chance = {
+			factor = 20
+		}
+		if = {
+			limit = { has_government = totalist }
+			create_country_leader = {
+				name = "Bankole Awoonor-Renner"
+				picture = "gfx/leaders/GHA/Portrait_GHA_Bankole_Awoonor_Renner.png"
+				expire = "1.1.1"
+				ideology = broad_communism_subtype
+			}
+			set_party_name = {
+				ideology = totalist
+				name = GHA_totalist2_party
+				long_name = GHA_totalist2_party_long
+			}
+		}
+		else_if = {
+			limit = { has_government = syndicalist }
+			create_country_leader = {
+				name = "Bankole Awoonor-Renner"
+				picture = "gfx/leaders/GHA/Portrait_GHA_Bankole_Awoonor_Renner.png"
+				expire = "1.1.1"
+				ideology = syn_islamic_socialism_subtype
+			}
+			set_party_name = {
+				ideology = syndicalist
+				name = GHA_syndicalist2_party
+				long_name = GHA_syndicalist2_party_long
+			}
+		}
+	}
+}
